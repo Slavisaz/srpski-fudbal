@@ -1,8 +1,22 @@
 {
-  "azurirano": "2026-11-29T12:46:05.739711+00:00",
-  "azurirano_sr": "29. 11. 2026. у 13:46",
+  "azurirano": "2026-11-29T20:56:57.688647+00:00",
+  "azurirano_sr": "29. 11. 2026. у 21:56",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Ivić osvojio osmi trofej u karijeri i ostavio Nemanju Maksimovića praznih šaka",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ivic-osvojio-osmi-trofej-u-karijeri-i-ostavio-nemanju-maksimovica-praznih-saka/560056",
+      "izvor": "Мозарт Спорт",
+      "datum": "29. 11. 2026. у 20:41",
+      "slika": null
+    },
+    {
+      "naslov": "Ovo nije samo do trenera, Fjorentina je ozbiljna skalamerija od tima (VIDEO)",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ovo-nije-samo-do-trenera-fjorentina-je-ozbiljna-skalamerija-od-tima-video/560016",
+      "izvor": "Мозарт Спорт",
+      "datum": "29. 11. 2026. у 15:29",
+      "slika": null
+    },
     {
       "naslov": "Kovač neće o trci sa Bajernom, gol mašina iz Leverkuzena preti Milionerima",
       "url": "https://www.mozzartsport.com/fudbal/vesti/kovac-nece-o-trci-sa-bajernom-gol-masina-iz-leverkuzena-preti-milionerima/560011",
@@ -18,59 +32,45 @@
       "slika": null
     },
     {
-      "naslov": "MVP Mozzart Sporta: Biramo najboljeg srpskog fudbalera u 2026. godini",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/mvp-mozzart-sporta-biramo-najboljeg-srpskog-fudbalera-u-2026-godini/559995",
-      "izvor": "Мозарт Спорт",
-      "datum": "29. 11. 2026. у 11:11",
-      "slika": null
-    },
-    {
-      "naslov": "Samo vi njega pljujte, on nastavlja da štanca trofeje",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/samo-vi-njega-pljujte-on-nastavlja-da-stanca-trofeje/559988",
-      "izvor": "Мозарт Спорт",
-      "datum": "29. 11. 2026. у 11:00",
-      "slika": null
-    },
-    {
-      "naslov": "Dinčić uoči duela protiv Kine: Na Svetskom prvenstvu nema slabih ekipa, očekuje nas kvalitetan meč",
-      "url": "https://www.tanjug.rs/sport/fudbal/301951/dincic-uoci-duela-protiv-kine-na-svetskom-prvenstvu-nema-slabih-ekipa-ocekuje-nas-kvalitetan-mec/vest",
+      "naslov": "Fudbaleri Arsenala uz pomoć VAR-a do boda protiv Mančester Sitija",
+      "url": "https://www.tanjug.rs/sport/fudbal/302036/fudbaleri-arsenala-uz-pomoc-var-a-do-boda-protiv-mancester-sitija/vest",
       "izvor": "Танјуг",
-      "datum": "29. 11. 2026. у 12:37",
+      "datum": "29. 11. 2026. у 19:40",
       "slika": null
     },
     {
-      "naslov": "Fudbaler Bajerna Konrad Lajmer mora na operaciju skočnog zgloba",
-      "url": "https://www.tanjug.rs/sport/fudbal/301937/fudbaler-bajerna-konrad-lajmer-mora-na-operaciju-skocnog-zgloba/vest",
+      "naslov": "Fudbaleri Železničara pobedili OFK Beograd u Superligi Srbije",
+      "url": "https://www.tanjug.rs/sport/fudbal/302034/fudbaleri-zeleznicara-pobedili-ofk-beograd-u-superligi-srbije/vest",
       "izvor": "Танјуг",
-      "datum": "29. 11. 2026. у 11:39",
+      "datum": "29. 11. 2026. у 19:33",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Palmeirasa osvojili titulu šampiona Kopa Libertadores",
-      "url": "https://www.tanjug.rs/sport/fudbal/301864/fudbaleri-palmeirasa-osvojili-titulu-sampiona-kopa-libertadores/vest",
+      "naslov": "Fudbaleri Barselone ubedljivo savladali Deportivo, het-trik Rafinje",
+      "url": "https://www.tanjug.rs/sport/fudbal/302026/fudbaleri-barselone-ubedljivo-savladali-deportivo-het-trik-rafinje/vest",
       "izvor": "Танјуг",
-      "datum": "28. 11. 2026. у 23:13",
+      "datum": "29. 11. 2026. у 18:33",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Alavesa savladali Real i prekinuli niz od 10 uzastopnih pobeda Madriđana",
-      "url": "https://www.tanjug.rs/sport/fudbal/301863/fudbaleri-alavesa-savladali-real-i-prekinuli-niz-od-10-uzastopnih-pobeda-madridana/vest",
+      "naslov": "Rijera: Odigrali smo fantastičan meč, zato je izgledalo da je bilo lako",
+      "url": "https://www.tanjug.rs/sport/fudbal/302022/rijera-odigrali-smo-fantastican-mec-zato-je-izgledalo-da-je-bilo-lako/vest",
       "izvor": "Танјуг",
-      "datum": "28. 11. 2026. у 23:12",
+      "datum": "29. 11. 2026. у 18:24",
       "slika": null
     },
     {
-      "naslov": "Albert Rijera na meti Galatasaraja – turski velikan ostavlja Zvezdu bez trenera?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/289056/trener-crvene-zvezde-albert-rijera-na-meti-galatasaraja/vest",
+      "naslov": "Vidić otkrio pod kojim uslovima bi preuzeo FSS",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/289174/nemanja-vidic-o-kandidaturi-za-predsednika-fss/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "29. 11. 2026. у 12:30",
+      "datum": "29. 11. 2026. у 20:14",
       "slika": null
     },
     {
-      "naslov": "Stadion zavejan pred duel sa Zvezdom – Novi Pazar zove navijače u pomoć FOTO",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/289060/novi-pazar-zove-navijace-u-pomoc-stadion-zavejan-pred-duel-sa-zvezdom/vest",
+      "naslov": "Železničar je nezaustavljiv",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/289175/zeleznicar-je-nezaustavljiv/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "29. 11. 2026. у 12:15",
+      "datum": "29. 11. 2026. у 18:57",
       "slika": null
     }
   ]
