@@ -1,34 +1,48 @@
 {
-  "azurirano": "2026-11-29T03:55:19.314339+00:00",
-  "azurirano_sr": "29. 11. 2026. у 04:55",
+  "azurirano": "2026-11-29T12:46:05.739711+00:00",
+  "azurirano_sr": "29. 11. 2026. у 13:46",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Emotivni Stanojević: Utakmica sa Teleoptikom anomalija srpskog fudbala, stavljaju nam omču oko vrata",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/emotivni-stanojevic-utakmica-sa-teleoptikom-anomalija-srpskog-fudbala-stavljaju-nam-omcu-oko-vrata/559966",
+      "naslov": "Kovač neće o trci sa Bajernom, gol mašina iz Leverkuzena preti Milionerima",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/kovac-nece-o-trci-sa-bajernom-gol-masina-iz-leverkuzena-preti-milionerima/560011",
       "izvor": "Мозарт Спорт",
-      "datum": "28. 11. 2026. у 22:45",
+      "datum": "29. 11. 2026. у 13:52",
       "slika": null
     },
     {
-      "naslov": "Tvrdo u Čempionšipu: Na devet od 10 utakmica došlo 0-2",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/tvrdo-u-cempionsipu-na-devet-od-10-utakmica-doslo-02/559965",
+      "naslov": "MVP Mozzart Sporta: Biramo najbolju srpsku fudbalerku u 2026. godini",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/mvp-mozzart-sporta-biramo-najbolju-srpsku-fudbalerku-u-2026-godini/559997",
       "izvor": "Мозарт Спорт",
-      "datum": "28. 11. 2026. у 22:05",
+      "datum": "29. 11. 2026. у 13:23",
       "slika": null
     },
     {
-      "naslov": "Švabama izmiče Liga šampiona (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/svabama-izmice-liga-sampiona-video/559959",
+      "naslov": "MVP Mozzart Sporta: Biramo najboljeg srpskog fudbalera u 2026. godini",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/mvp-mozzart-sporta-biramo-najboljeg-srpskog-fudbalera-u-2026-godini/559995",
       "izvor": "Мозарт Спорт",
-      "datum": "28. 11. 2026. у 21:57",
+      "datum": "29. 11. 2026. у 11:11",
       "slika": null
     },
     {
-      "naslov": "Partizan konačno našao lošijeg od sebe, Čumić nema šta ni da slavi",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/partizan-konacno-nasao-losijeg-od-sebe-cumic-nema-sta-ni-da-slavi/559957",
+      "naslov": "Samo vi njega pljujte, on nastavlja da štanca trofeje",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/samo-vi-njega-pljujte-on-nastavlja-da-stanca-trofeje/559988",
       "izvor": "Мозарт Спорт",
-      "datum": "28. 11. 2026. у 21:22",
+      "datum": "29. 11. 2026. у 11:00",
+      "slika": null
+    },
+    {
+      "naslov": "Dinčić uoči duela protiv Kine: Na Svetskom prvenstvu nema slabih ekipa, očekuje nas kvalitetan meč",
+      "url": "https://www.tanjug.rs/sport/fudbal/301951/dincic-uoci-duela-protiv-kine-na-svetskom-prvenstvu-nema-slabih-ekipa-ocekuje-nas-kvalitetan-mec/vest",
+      "izvor": "Танјуг",
+      "datum": "29. 11. 2026. у 12:37",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaler Bajerna Konrad Lajmer mora na operaciju skočnog zgloba",
+      "url": "https://www.tanjug.rs/sport/fudbal/301937/fudbaler-bajerna-konrad-lajmer-mora-na-operaciju-skocnog-zgloba/vest",
+      "izvor": "Танјуг",
+      "datum": "29. 11. 2026. у 11:39",
       "slika": null
     },
     {
@@ -46,31 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Intera ubedljivi protiv Đenove u 13. kolu Serije A",
-      "url": "https://www.tanjug.rs/sport/fudbal/301855/fudbaleri-intera-ubedljivi-protiv-denove-u-13-kolu-serije-a/vest",
-      "izvor": "Танјуг",
-      "datum": "28. 11. 2026. у 22:42",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri PSŽ-a nadigrali Lorijen u francuskom prvenstvu",
-      "url": "https://www.tanjug.rs/sport/fudbal/301854/fudbaleri-psz-a-nadigrali-lorijen-u-francuskom-prvenstvu/vest",
-      "izvor": "Танјуг",
-      "datum": "28. 11. 2026. у 22:41",
-      "slika": null
-    },
-    {
-      "naslov": "Partizanov jedan, ali tri boda vredan; Stanojević: &quot;Bili smo preplašeni&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/288919/uzivo-partizan-radnicki-lajv-prenos/vest",
+      "naslov": "Albert Rijera na meti Galatasaraja – turski velikan ostavlja Zvezdu bez trenera?",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/289056/trener-crvene-zvezde-albert-rijera-na-meti-galatasaraja/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "28. 11. 2026. у 21:02",
+      "datum": "29. 11. 2026. у 12:30",
       "slika": null
     },
     {
-      "naslov": "Stanojević zagrmeo zbog Teleoptik – Partizan: &quot;Nenormalno!&quot; VIDEO",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/288971/aleksandar-stanojevic-o-partizan-teleoptik-u-kupu-nije-normalno/vest",
+      "naslov": "Stadion zavejan pred duel sa Zvezdom – Novi Pazar zove navijače u pomoć FOTO",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/289060/novi-pazar-zove-navijace-u-pomoc-stadion-zavejan-pred-duel-sa-zvezdom/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "28. 11. 2026. у 20:54",
+      "datum": "29. 11. 2026. у 12:15",
       "slika": null
     }
   ]
