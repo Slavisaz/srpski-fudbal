@@ -1,6 +1,6 @@
 {
-  "azurirano": "2026-11-29T20:56:57.688647+00:00",
-  "azurirano_sr": "29. 11. 2026. у 21:56",
+  "azurirano": "2026-11-30T02:22:30.691230+00:00",
+  "azurirano_sr": "30. 11. 2026. у 03:22",
   "vesti_24h": 10,
   "vesti": [
     {
@@ -32,6 +32,13 @@
       "slika": null
     },
     {
+      "naslov": "Fudbaleri Koma pobedili Juventus, Kolo Muani isključen u petom minutu",
+      "url": "https://www.tanjug.rs/sport/fudbal/302062/fudbaleri-koma-pobedili-juventus-kolo-muani-iskljucen-u-petom-minutu/vest",
+      "izvor": "Танјуг",
+      "datum": "29. 11. 2026. у 22:42",
+      "slika": null
+    },
+    {
       "naslov": "Fudbaleri Arsenala uz pomoć VAR-a do boda protiv Mančester Sitija",
       "url": "https://www.tanjug.rs/sport/fudbal/302036/fudbaleri-arsenala-uz-pomoc-var-a-do-boda-protiv-mancester-sitija/vest",
       "izvor": "Танјуг",
@@ -50,13 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/302026/fudbaleri-barselone-ubedljivo-savladali-deportivo-het-trik-rafinje/vest",
       "izvor": "Танјуг",
       "datum": "29. 11. 2026. у 18:33",
-      "slika": null
-    },
-    {
-      "naslov": "Rijera: Odigrali smo fantastičan meč, zato je izgledalo da je bilo lako",
-      "url": "https://www.tanjug.rs/sport/fudbal/302022/rijera-odigrali-smo-fantastican-mec-zato-je-izgledalo-da-je-bilo-lako/vest",
-      "izvor": "Танјуг",
-      "datum": "29. 11. 2026. у 18:24",
       "slika": null
     },
     {
