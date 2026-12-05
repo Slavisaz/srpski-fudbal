@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-04T17:39:02.329862+00:00",
-  "azurirano_sr": "4. 12. 2026. у 18:39",
+  "azurirano": "2026-12-05T00:09:37.096293+00:00",
+  "azurirano_sr": "5. 12. 2026. у 01:09",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Matić i igrači jednoglasni: Časno smo se borili, Srbija ima budućnost",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/matic-i-igraci-jednoglasni-casno-smo-se-borili-srbija-ima-buducnost/560473",
+      "izvor": "Мозарт Спорт",
+      "datum": "4. 12. 2026. у 22:58",
+      "slika": null
+    },
     {
       "naslov": "Tragičan kraj i suze utučenih Orlića: Francuzi golom u nadoknadi srušili snove naših kadeta",
       "url": "https://www.mozzartsport.com/fudbal/vesti/tragican-kraj-i-suze-utucenih-orlica-francuzi-golom-u-nadoknadi-srusili-snove-nasih-kadeta/560451",
@@ -25,10 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "Prvoligaši prebacili celo kolo za 2027.",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/prvoligasi-prebacili-celo-kolo-za-2027/560437",
-      "izvor": "Мозарт Спорт",
-      "datum": "4. 12. 2026. у 14:59",
+      "naslov": "Igor Matić: Ponosan sam na igrače, vratili smo Srbiju na svetsku fudbalsku mapu",
+      "url": "https://www.tanjug.rs/sport/fudbal/303587/igor-matic-ponosan-sam-na-igrace-vratili-smo-srbiju-na-svetsku-fudbalsku-mapu/vest",
+      "izvor": "Танјуг",
+      "datum": "4. 12. 2026. у 20:10",
       "slika": null
     },
     {
@@ -46,31 +53,24 @@
       "slika": null
     },
     {
-      "naslov": "FK Partizan od 7. decembra pokreće turu oblaska stadiona u Humskoj",
-      "url": "https://www.tanjug.rs/sport/fudbal/303528/fk-partizan-od-7-decembra-pokrece-turu-oblaska-stadiona-u-humskoj/vest",
+      "naslov": "FK Partizan od 7. decembra pokreće turu obilaska stadiona u Humskoj",
+      "url": "https://www.tanjug.rs/sport/fudbal/303528/fk-partizan-od-7-decembra-pokrece-turu-obilaska-stadiona-u-humskoj/vest",
       "izvor": "Танјуг",
       "datum": "4. 12. 2026. у 16:10",
       "slika": null
     },
     {
-      "naslov": "Trej Nioni potpisao novi višegodišnji ugovor sa Liverpulom",
-      "url": "https://www.tanjug.rs/sport/fudbal/303517/trej-nioni-potpisao-novi-visegodisnji-ugovor-sa-liverpulom/vest",
-      "izvor": "Танјуг",
-      "datum": "4. 12. 2026. у 16:05",
+      "naslov": "&quot;Srbija ima fudbalsku budućnost&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/290750/izjava-igora-matica-posle-meca-srbija-francuska-01-na-sp-u17/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "4. 12. 2026. у 20:46",
       "slika": null
     },
     {
-      "naslov": "Tragedija Srbije na Mundijalitu! VIDEO",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/290598/uzivo-prenos-svetsko-prvenstvo-u17-srbija-francuska-01-izvestaj/vest",
+      "naslov": "FSS se oglasio posle bolnog poraza: &quot;Glavu gore, Srbija je uz vas!&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/290749/fudbalski-savez-srbije-nakon-poraza-u17-selekcije-u-osmini-finala-sp/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "4. 12. 2026. у 17:50",
-      "slika": null
-    },
-    {
-      "naslov": "Lalatović žustro odbrusio Rijeri! VIDEO",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/290699/lalatovic-odbrusio-rijeri/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "4. 12. 2026. у 16:36",
+      "datum": "4. 12. 2026. у 20:07",
       "slika": null
     }
   ]
