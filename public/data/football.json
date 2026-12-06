@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-06T03:31:17.665328+00:00",
-  "azurirano_sr": "6. 12. 2026. у 04:31",
+  "azurirano": "2026-12-06T12:26:18.833319+00:00",
+  "azurirano_sr": "6. 12. 2026. у 13:26",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "NAJAVA DANA (nedelja, 6. decembar): Derbiji Severnog Londona i Rura, Kralj međ Baskima, Srbija na ledu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-nedelja-6-decembar-derbiji-severnog-londona-i-rura-kralj-me-baskima-srbija-na-ledu/560534",
+      "izvor": "Мозарт Спорт",
+      "datum": "6. 12. 2026. у 08:50",
+      "slika": null
+    },
     {
       "naslov": "Morate vi još da pijete mleka: Pariz počeo da krizira, Le Man došao da ubije fudbal i uzeo bod",
       "url": "https://www.mozzartsport.com/fudbal/vesti/morate-vi-jos-da-pijete-mleka-pariz-poceo-da-krizira-le-man-dosao-da-ubije-fudbal-i-uzeo-bod/560572",
@@ -25,10 +32,17 @@
       "slika": null
     },
     {
-      "naslov": "Prvoligaška jesen Bora – totalni cirkus: Bez rezervnog golmana u Zrenjaninu, 40 minuta branio igrač",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/prvoligaska-jesen-bora-totalni-cirkus-bez-rezervnog-golmana-u-zrenjaninu-40-minuta-branio-igrac/560542",
-      "izvor": "Мозарт Спорт",
-      "datum": "5. 12. 2026. у 18:29",
+      "naslov": "Odložena utakmica između Radničkog i Partizana igraće se u četvrtak u Kragujevcu",
+      "url": "https://www.tanjug.rs/sport/fudbal/303907/odlozena-utakmica-izmedu-radnickog-i-partizana-igrace-se-u-cetvrtak-u-kragujevcu/vest",
+      "izvor": "Танјуг",
+      "datum": "6. 12. 2026. у 12:49",
+      "slika": null
+    },
+    {
+      "naslov": "Žreb kvalifikacija za EURO od 18 sati u Belfastu, fudbaleri Srbije u drugom šeširu",
+      "url": "https://www.tanjug.rs/sport/fudbal/303837/zreb-kvalifikacija-za-euro-od-18-sati-u-belfastu-fudbaleri-srbije-u-drugom-sesiru/vest",
+      "izvor": "Танјуг",
+      "datum": "6. 12. 2026. у 07:00",
       "slika": null
     },
     {
@@ -46,31 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Intera gubili 4:1, pa u nadoknadi osvojili bod protiv Frozinonea",
-      "url": "https://www.tanjug.rs/sport/fudbal/303790/fudbaleri-intera-gubili-41-pa-u-nadoknadi-osvojili-bod-protiv-frozinonea/vest",
-      "izvor": "Танјуг",
-      "datum": "5. 12. 2026. у 20:30",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Mančester Junajteda bolji od Koventrija za prvi trijumf posle tri meseca",
-      "url": "https://www.tanjug.rs/sport/fudbal/303784/fudbaleri-mancester-junajteda-bolji-od-koventrija-za-prvi-trijumf-posle-tri-meseca/vest",
-      "izvor": "Танјуг",
-      "datum": "5. 12. 2026. у 20:08",
-      "slika": null
-    },
-    {
-      "naslov": "Koković: &quot;Bili smo u egalu sa Zvezdom, a primili smo dva gola iz dva šuta na gol&quot; VIDEO",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/290967/izjava-radomira-kokovica-nakon-poraza-od-zvezde/vest",
+      "naslov": "Zvanično: Poznat novi termin Radnički - Partizan",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/291080/radnicki-1923-i-partizan-dobili-novi-termin-za-utakmicu/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "5. 12. 2026. у 19:21",
+      "datum": "6. 12. 2026. у 12:45",
       "slika": null
     },
     {
-      "naslov": "Zvezda osvojila 52 od mogućih 54 bodova; Rijera: &quot;Nije loše&quot; VIDEO",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/290965/izjava-alberta-rijere-nakon-trijumfa-nad-zeleznicarom-30/vest",
+      "naslov": "&quot;Želimo da prekinemo dominaciju Zvezde – Srbija ima mnogo Vlahovića&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/291038/vladimir-jugovic-izjava-o-vojvodini-i-prekidu-dominacije-crvene-zvezde/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "5. 12. 2026. у 19:09",
+      "datum": "6. 12. 2026. у 11:30",
       "slika": null
     }
   ]
