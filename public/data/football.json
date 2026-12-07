@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-06T20:46:07.962022+00:00",
-  "azurirano_sr": "6. 12. 2026. у 21:46",
+  "azurirano": "2026-12-07T02:04:51.551987+00:00",
+  "azurirano_sr": "7. 12. 2026. у 03:04",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Meč sezone - fudbal kakav želimo da gledamo: Od 2:0 do 5:6 u 90+9!",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/mec-sezone-fudbal-kakav-zelimo-da-gledamo-od-20-do-56-u-909/560688",
+      "izvor": "Мозарт Спорт",
+      "datum": "7. 12. 2026. у 00:08",
+      "slika": null
+    },
     {
       "naslov": "Lalatovićeva želja Novosađanima: Da osvojite Kup i skinete moju sliku, da ljudima više ne skače pritisak",
       "url": "https://www.mozzartsport.com/fudbal/vesti/lalatoviceva-zelja-novosaanima-da-osvojite-kup-i-skinete-moju-sliku-da-ljudima-vise-ne-skace-pritisak/560666",
@@ -25,10 +32,24 @@
       "slika": null
     },
     {
-      "naslov": "KRAJ: Žreb kvalifikacija za EP u fudbalu - Orlovi na Norvešku ili Englesku, Izrael i Estoniju",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/kraj-zreb-kvalifikacija-za-ep-u-fudbalu-orlovi-na-norvesku-ili-englesku-izrael-i-estoniju/560650",
-      "izvor": "Мозарт Спорт",
-      "datum": "6. 12. 2026. у 18:29",
+      "naslov": "Goleada u Madridu, fudbaleri Betisa kao gosti pobedili Atletiko 6:5 u La Ligi",
+      "url": "https://www.tanjug.rs/sport/fudbal/304035/goleada-u-madridu-fudbaleri-betisa-kao-gosti-pobedili-atletiko-65-u-la-ligi/vest",
+      "izvor": "Танјуг",
+      "datum": "6. 12. 2026. у 23:13",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaleri Milana savladali Parmu u Seriji A",
+      "url": "https://www.tanjug.rs/sport/fudbal/304032/fudbaleri-milana-savladali-parmu-u-seriji-a/vest",
+      "izvor": "Танјуг",
+      "datum": "6. 12. 2026. у 22:41",
+      "slika": null
+    },
+    {
+      "naslov": "Tuhel: Nadam se da nećemo ponovo da igramo protiv Srbije",
+      "url": "https://www.tanjug.rs/sport/fudbal/304020/tuhel-nadam-se-da-necemo-ponovo-da-igramo-protiv-srbije/vest",
+      "izvor": "Танјуг",
+      "datum": "6. 12. 2026. у 21:43",
       "slika": null
     },
     {
@@ -36,27 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/304012/zivkovic-strelac-za-paok-u-pobedi-protiv-volosa/vest",
       "izvor": "Танјуг",
       "datum": "6. 12. 2026. у 20:57",
-      "slika": null
-    },
-    {
-      "naslov": "Paunović posle žreba u Belfastu: Dobro za nas što ćemo igrati u grupi od četiri ekipe",
-      "url": "https://www.tanjug.rs/sport/fudbal/304007/paunovic-posle-zreba-u-belfastu-dobro-za-nas-sto-cemo-igrati-u-grupi-od-cetiri-ekipe/vest",
-      "izvor": "Танјуг",
-      "datum": "6. 12. 2026. у 20:32",
-      "slika": null
-    },
-    {
-      "naslov": "Remi fudbalera Totenhema i Arsenala u Premijer ligi",
-      "url": "https://www.tanjug.rs/sport/fudbal/303998/remi-fudbalera-totenhema-i-arsenala-u-premijer-ligi/vest",
-      "izvor": "Танјуг",
-      "datum": "6. 12. 2026. у 19:54",
-      "slika": null
-    },
-    {
-      "naslov": "Tadić: Dosta dobra grupa, neće biti lako, ali znamo cilj, želimo da se plasiramo na Evropsko prvenstvo",
-      "url": "https://www.tanjug.rs/sport/fudbal/303995/tadic-dosta-dobra-grupa-nece-biti-lako-ali-znamo-cilj-zelimo-da-se-plasiramo-na-evropsko-prvenstvo/vest",
-      "izvor": "Танјуг",
-      "datum": "6. 12. 2026. у 19:36",
       "slika": null
     },
     {
