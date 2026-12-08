@@ -1,8 +1,22 @@
 {
-  "azurirano": "2026-12-08T00:35:49.382811+00:00",
-  "azurirano_sr": "8. 12. 2026. у 01:35",
+  "azurirano": "2026-12-08T11:12:28.442579+00:00",
+  "azurirano_sr": "8. 12. 2026. у 12:12",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Čolo i Atletiko i kraj avanture u Diznilendu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/colo-i-atletiko-i-kraj-avanture-u-diznilendu/560782",
+      "izvor": "Мозарт Спорт",
+      "datum": "8. 12. 2026. у 09:23",
+      "slika": null
+    },
+    {
+      "naslov": "NAJAVA DANA (utorak, 8. decembar): Liga šampiona se uz Mozzart RELAX oprašta od 2026.",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-utorak-8-decembar-liga-sampiona-se-uz-mozzart-relax-oprasta-od-2026/560745",
+      "izvor": "Мозарт Спорт",
+      "datum": "8. 12. 2026. у 08:57",
+      "slika": null
+    },
     {
       "naslov": "Radomir Koković: Mi smo narod koji ne voli fudbal! Brazil ne bi preživeo šta smo mi u poslednjih 30 godina",
       "url": "https://www.mozzartsport.com/fudbal/vesti/radomir-kokovic-mi-smo-narod-koji-ne-voli-fudbal-brazil-ne-bi-preziveo-sta-smo-mi-u-poslednjih-30-godina/560760",
@@ -18,59 +32,45 @@
       "slika": null
     },
     {
-      "naslov": "Čas fudbala doktora Penje: OFK preživeo dve stative pa razneo Čukarički (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/cas-fudbala-doktora-penje-ofk-preziveo-dve-stative-pa-razneo-cukaricki-video/560749",
-      "izvor": "Мозарт Спорт",
-      "datum": "7. 12. 2026. у 20:06",
-      "slika": null
-    },
-    {
-      "naslov": "MVP Mozzart Sport - fudbal: Strahinja Pavlović „smenio“ Blekija, Nina Matejić odbranila krunu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/mvp-mozzart-sport-fudbal-strahinja-pavlovic-smenio-blekija-nina-matejic-odbranila-krunu/560735",
-      "izvor": "Мозарт Спорт",
-      "datum": "7. 12. 2026. у 20:00",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Čelsija dočekuju Mančester junajted u trećem kolu FA kupa",
-      "url": "https://www.tanjug.rs/sport/fudbal/304372/fudbaleri-celsija-docekuju-mancester-junajted-u-trecem-kolu-fa-kupa/vest",
+      "naslov": "Mesi: Odluku o završetku karijere donosiću iz godine u godinu",
+      "url": "https://www.tanjug.rs/sport/fudbal/304468/mesi-odluku-o-zavrsetku-karijere-donosicu-iz-godine-u-godinu/vest",
       "izvor": "Танјуг",
-      "datum": "7. 12. 2026. у 23:52",
+      "datum": "8. 12. 2026. у 11:15",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Sevilje pobedili Malagu sa 6:1 u španskom prvenstvu",
-      "url": "https://www.tanjug.rs/sport/fudbal/304359/fudbaleri-sevilje-pobedili-malagu-sa-61-u-spanskom-prvenstvu/vest",
+      "naslov": "Danilo Nikolić sudi meč između fudbalera Orhusa i Tventea u Ligi konferencije",
+      "url": "https://www.tanjug.rs/sport/fudbal/304462/danilo-nikolic-sudi-mec-izmedu-fudbalera-orhusa-i-tventea-u-ligi-konferencije/vest",
       "izvor": "Танјуг",
-      "datum": "7. 12. 2026. у 22:58",
+      "datum": "8. 12. 2026. у 10:50",
       "slika": null
     },
     {
-      "naslov": "FK Crvena zvezda: Tradicionalna akcija dobrovoljnog davanja krvi 14. i 15. decembra",
-      "url": "https://www.tanjug.rs/sport/fudbal/304337/fk-crvena-zvezda-tradicionalna-akcija-dobrovoljnog-davanja-krvi-14-i-15-decembra/vest",
+      "naslov": "Čeh Marek Radina sudi meč između fudbalera Iberije i Crvene zvezde u Ligi konferencije",
+      "url": "https://www.tanjug.rs/sport/fudbal/304448/ceh-marek-radina-sudi-mec-izmedu-fudbalera-iberije-i-crvene-zvezde-u-ligi-konferencije/vest",
       "izvor": "Танјуг",
-      "datum": "7. 12. 2026. у 21:35",
+      "datum": "8. 12. 2026. у 10:23",
       "slika": null
     },
     {
-      "naslov": "OFK Beograd savladao Čukarički za prvu pobedu u Superligi posle više od tri meseca",
-      "url": "https://www.tanjug.rs/sport/fudbal/304304/ofk-beograd-savladao-cukaricki-za-prvu-pobedu-u-superligi-posle-vise-od-tri-meseca/vest",
+      "naslov": "Maraja Keri peva američku himnu uoči Superboula u februaru 2027. godine",
+      "url": "https://www.tanjug.rs/sport/fudbal/304445/maraja-keri-peva-americku-himnu-uoci-superboula-u-februaru-2027-godine/vest",
       "izvor": "Танјуг",
-      "datum": "7. 12. 2026. у 19:10",
+      "datum": "8. 12. 2026. у 10:11",
       "slika": null
     },
     {
-      "naslov": "&quot;Crveno-bela krv&quot; 37. put na Marakani",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/291551/akcija-davanja-krvi-crveno-bela-krv14-i-15-decembra-2026-na-marakani/vest",
+      "naslov": "Zvezda pre 35 godina bila na krovu sveta",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/291594/crvena-zvezda-pre-35-godina-postala-prvak-sveta-u-fudbalu/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "7. 12. 2026. у 23:55",
+      "datum": "8. 12. 2026. у 09:26",
       "slika": null
     },
     {
-      "naslov": "Zvezda po oprobanom receptu pronašla napadača",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/291545/crvena-zvezda-dovodi-jakubu-siluea-iz-ofk-beograda/vest",
+      "naslov": "&quot;Sviđa mi se ovo što radi Zvezda&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/291582/radomir-kokovic-o-zvezdi-i-partizanu-rijera-znacajan-za-srpski-fudbal/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "7. 12. 2026. у 21:40",
+      "datum": "8. 12. 2026. у 08:37",
       "slika": null
     }
   ]
