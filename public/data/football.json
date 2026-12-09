@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-08T22:21:58.980338+00:00",
-  "azurirano_sr": "8. 12. 2026. у 23:21",
+  "azurirano": "2026-12-09T06:49:50.345585+00:00",
+  "azurirano_sr": "9. 12. 2026. у 07:49",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Trener Slavije posle čuda: Fudbal nema logiku, izgubite od Sabaha, pa date pet golova Bajernu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/trener-slavije-posle-cuda-fudbal-nema-logiku-izgubite-od-sabaha-pa-date-pet-golova-bajernu/560853",
+      "izvor": "Мозарт Спорт",
+      "datum": "9. 12. 2026. у 08:17",
+      "slika": null
+    },
     {
       "naslov": "KRAJ - LIGA ŠAMPIONA: AEK-ov spas u 92. minutu!",
       "url": "https://www.mozzartsport.com/fudbal/vesti/kraj-liga-sampiona-aekov-spas-u-92-minutu/560819",
@@ -25,10 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "Da Depor ponovo postane super - španski milijarder hoće da gradi porodični klub",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/da-depor-ponovo-postane-super-spanski-milijarder-hoce-da-gradi-porodicni-klub/560824",
-      "izvor": "Мозарт Спорт",
-      "datum": "8. 12. 2026. у 19:06",
+      "naslov": "Luka Jović strelac iz penala za AEK u remiju kod kuće od Galatasaraja",
+      "url": "https://www.tanjug.rs/sport/fudbal/304701/luka-jovic-strelac-iz-penala-za-aek-u-remiju-kod-kuce-od-galatasaraja/vest",
+      "izvor": "Танјуг",
+      "datum": "8. 12. 2026. у 23:35",
       "slika": null
     },
     {
@@ -50,13 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/304589/fudbalski-klub-roma-duguje-229-miliona-evra-preti-izbacivanje-iz-evrope/vest",
       "izvor": "Танјуг",
       "datum": "8. 12. 2026. у 16:18",
-      "slika": null
-    },
-    {
-      "naslov": "Arteta: Murinjo je jedan od najboljih trenera u istoriji fudbala",
-      "url": "https://www.tanjug.rs/sport/fudbal/304568/arteta-murinjo-je-jedan-od-najboljih-trenera-u-istoriji-fudbala/vest",
-      "izvor": "Танјуг",
-      "datum": "8. 12. 2026. у 15:26",
       "slika": null
     },
     {
