@@ -1,34 +1,55 @@
 {
-  "azurirano": "2026-12-09T21:47:30.807822+00:00",
-  "azurirano_sr": "9. 12. 2026. у 22:47",
+  "azurirano": "2026-12-10T09:58:42.439384+00:00",
+  "azurirano_sr": "10. 12. 2026. у 10:58",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Gde je nestao Silvester Džasper? U Srbiji u timu sezone, u Belgiji mu preispituju inteligenciju",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/gde-je-nestao-silvester-dzasper-u-srbiji-u-timu-sezone-u-belgiji-mu-preispituju-inteligenciju/560909",
+      "naslov": "Srbija će imati predstavnika u polufinalu Mundijalita",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/srbija-ce-imati-predstavnika-u-polufinalu-mundijalita/560938",
       "izvor": "Мозарт Спорт",
-      "datum": "9. 12. 2026. у 20:58",
+      "datum": "10. 12. 2026. у 11:02",
       "slika": null
     },
     {
-      "naslov": "Kurtoa: Transferi su ludi! Englezi su u finansijskoj prednosti, Realu i Barsi nije lako da drže korak",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/kurtoa-transferi-su-ludi-englezi-su-u-finansijskoj-prednosti-realu-i-barsi-nije-lako-da-drze-korak/560908",
+      "naslov": "Iberija na skeneru: Zvezdo, napadni poslednju liniju i pazi se krilnih napadača",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/iberija-na-skeneru-zvezdo-napadni-poslednju-liniju-i-pazi-se-krilnih-napadaca/560805",
       "izvor": "Мозарт Спорт",
-      "datum": "9. 12. 2026. у 20:54",
+      "datum": "10. 12. 2026. у 10:08",
       "slika": null
     },
     {
-      "naslov": "Platite 1.200 dinara da gledate fudbalsku magiju u Beogradu (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/platite-1200-dinara-da-gledate-fudbalsku-magiju-u-beogradu-video/560907",
+      "naslov": "LUDI TIKET, četvrtak, 148.823,92: Azijska Liga šampiona darežljivija je od evropske",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-cetvrtak-14882392-azijska-liga-sampiona-darezljivija-je-od-evropske/560930",
       "izvor": "Мозарт Спорт",
-      "datum": "9. 12. 2026. у 20:44",
+      "datum": "10. 12. 2026. у 09:18",
       "slika": null
     },
     {
-      "naslov": "Snima se film o Stevi Koski: Pasoš u 80. godini, pa put u Solun",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/snima-se-film-o-stevi-koski-pasos-u-80-godini-pa-put-u-solun/560903",
+      "naslov": "LUDILO!!! Ovo je fudbal! Arsenal plašljivica, Real moćan, Embape je sila i to je to",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ludilo-ovo-je-fudbal-arsenal-plasljivica-real-mocan-embape-je-sila-i-to-je-to/560920",
       "izvor": "Мозарт Спорт",
-      "datum": "9. 12. 2026. у 19:25",
+      "datum": "9. 12. 2026. у 23:53",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaleri Crvene zvezde večeras igraju protiv Iberije u Tbilisiju u Ligi konferencije",
+      "url": "https://www.tanjug.rs/sport/fudbal/305079/fudbaleri-crvene-zvezde-veceras-igraju-protiv-iberije-u-tbilisiju-u-ligi-konferencije/vest",
+      "izvor": "Танјуг",
+      "datum": "10. 12. 2026. у 09:46",
+      "slika": null
+    },
+    {
+      "naslov": "Vrhovni sud Španije potvrdio oslobađajuću presudu bivšem fudbaleru Daniju Alvesu",
+      "url": "https://www.tanjug.rs/sport/fudbal/304895/vrhovni-sud-spanije-potvrdio-oslobadajucu-presudu-bivsem-fudbaleru-daniju-alvesu/vest",
+      "izvor": "Танјуг",
+      "datum": "9. 12. 2026. у 23:15",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaleri Reala pobedili Arsenal, Mbape oborio rekord Mesija u Ligi šampiona",
+      "url": "https://www.tanjug.rs/sport/fudbal/304974/fudbaleri-reala-pobedili-arsenal-mbape-oborio-rekord-mesija-u-ligi-sampiona/vest",
+      "izvor": "Танјуг",
+      "datum": "9. 12. 2026. у 23:03",
       "slika": null
     },
     {
@@ -39,24 +60,10 @@
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Šahtjora pobedili Slovan, Betis i Komo odigrali bez golova u Ligi šampiona",
-      "url": "https://www.tanjug.rs/sport/fudbal/304974/fudbaleri-sahtjora-pobedili-slovan-betis-i-komo-odigrali-bez-golova-u-ligi-sampiona/vest",
-      "izvor": "Танјуг",
-      "datum": "9. 12. 2026. у 20:42",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Palmeirasa pobedili Toluku u \"Derbiju Amerike\"",
-      "url": "https://www.tanjug.rs/sport/fudbal/304965/fudbaleri-palmeirasa-pobedili-toluku-u-derbiju-amerike/vest",
-      "izvor": "Танјуг",
-      "datum": "9. 12. 2026. у 20:10",
-      "slika": null
-    },
-    {
-      "naslov": "Nebojša Petrović: Selektor Paunović već počeo analizu protivnika u kvalifikacijama za Evropsko prvenstvo 2028.",
-      "url": "https://www.tanjug.rs/sport/fudbal/304955/nebojsa-petrovic-selektor-paunovic-vec-poceo-analizu-protivnika-u-kvalifikacijama-za-evropsko-prvenstvo-2028/vest",
-      "izvor": "Танјуг",
-      "datum": "9. 12. 2026. у 19:31",
+      "naslov": "Podatak koji deluje nestvarno",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292264/partizanu-nije-dosudjen-nijedan-penal/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "10. 12. 2026. у 10:12",
       "slika": null
     },
     {
@@ -64,13 +71,6 @@
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292126/dragoslav-stepanovic-o-reprezentaciji-srbije-tadicu-i-vlahovicu/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "9. 12. 2026. у 18:00",
-      "slika": null
-    },
-    {
-      "naslov": "Partizan sprema veliki remont!",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292096/fk-partizan-zeli-cetiri-pojacanja-u-januaru/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "9. 12. 2026. у 16:05",
       "slika": null
     }
   ]
