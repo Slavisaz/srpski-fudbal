@@ -1,62 +1,76 @@
 {
-  "azurirano": "2026-12-11T03:01:33.965175+00:00",
-  "azurirano_sr": "11. 12. 2026. у 04:01",
+  "azurirano": "2026-12-11T19:14:29.994036+00:00",
+  "azurirano_sr": "11. 12. 2026. у 20:14",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Rijera: Spremam ekipu za nešto mnogo veće, da smo na vreme dali gol bilo bi 5:0",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/rijera-spremam-ekipu-za-nesto-mnogo-vece-da-smo-na-vreme-dali-gol-bilo-bi-50/561010",
+      "naslov": "De Brujneu je dosta Alegrijevog fudbala, hoće iz Napolija: PSV dobio zeleno svetlo za januarsku ofanzivu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/de-brujneu-je-dosta-alegrijevog-fudbala-hoce-iz-napolija-psv-dobio-zeleno-svetlo-za-januarsku-ofanzivu/561074",
       "izvor": "Мозарт Спорт",
-      "datum": "10. 12. 2026. у 22:09",
+      "datum": "11. 12. 2026. у 19:17",
       "slika": null
     },
     {
-      "naslov": "Olise stigao Embapea, Musijali cena pala za 90.000.000 i gde su Maksa i Andrej",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/olise-stigao-embapea-musijali-cena-pala-za-90000000-i-gde-su-maksa-i-andrej/560979",
+      "naslov": "Bogosavac predao papire da dobije ruski pasoš",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/bogosavac-predao-papire-da-dobije-ruski-pasos/561062",
       "izvor": "Мозарт Спорт",
-      "datum": "10. 12. 2026. у 18:55",
+      "datum": "11. 12. 2026. у 15:20",
       "slika": null
     },
     {
-      "naslov": "Ozbiljan šamar 'najjačoj' ligi na svetu: Premijerligaši bez pobede u Ligi šampiona",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ozbiljan-samar-najjacoj-ligi-na-svetu-premijerligasi-bez-pobede-u-ligi-sampiona/560983",
+      "naslov": "Nema kraja agoniji premijerligaša: Posle LŠ, bez pobede i u Ligi Evrope i Ligi konferencije",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/nema-kraja-agoniji-premijerligasa-posle-ls-bez-pobede-i-u-ligi-evrope-i-ligi-konferencije/561035",
       "izvor": "Мозарт Спорт",
-      "datum": "10. 12. 2026. у 18:27",
+      "datum": "11. 12. 2026. у 11:22",
       "slika": null
     },
     {
-      "naslov": "Strah je promenio stranu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/strah-je-promenio-stranu/560943",
+      "naslov": "LUDI TIKET(-), petak, 2.210.609,12: Mogu i Holanđani da podbace sa golovima, ali zašto baš juče?",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-petak-221060912-mogu-i-holanani-da-podbace-sa-golovima-ali-zasto-bas-juce/561034",
       "izvor": "Мозарт Спорт",
-      "datum": "10. 12. 2026. у 11:33",
+      "datum": "11. 12. 2026. у 09:28",
       "slika": null
     },
     {
-      "naslov": "Pobede fudbalera Milana, Bajer Leverkuzena, Benfike i Salcburga u Ligi Evrope",
-      "url": "https://www.tanjug.rs/sport/fudbal/305333/pobede-fudbalera-milana-bajer-leverkuzena-benfike-i-salcburga-u-ligi-evrope/vest",
+      "naslov": "Fudbaler Atletika Aleks Baena zbog povrede van terena od tri do četiri nedelje",
+      "url": "https://www.tanjug.rs/sport/fudbal/305617/fudbaler-atletika-aleks-baena-zbog-povrede-van-terena-od-tri-do-cetiri-nedelje/vest",
       "izvor": "Танјуг",
-      "datum": "10. 12. 2026. у 23:52",
+      "datum": "11. 12. 2026. у 18:40",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Borca poraženi od Hartsa, remi Brajtona i Monaka u Ligi konferencije",
-      "url": "https://www.tanjug.rs/sport/fudbal/305332/fudbaleri-borca-porazeni-od-hartsa-remi-brajtona-i-monaka-u-ligi-konferencije/vest",
+      "naslov": "FK Crvena zvezda: Karte za Trabzon od ponedeljka u prodaji na blagajnama",
+      "url": "https://www.tanjug.rs/sport/fudbal/305586/fk-crvena-zvezda-karte-za-trabzon-od-ponedeljka-u-prodaji-na-blagajnama/vest",
       "izvor": "Танјуг",
-      "datum": "10. 12. 2026. у 23:20",
+      "datum": "11. 12. 2026. у 17:07",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Zvezde pobedili Iberiju i obezbedili plasman u narednu fazu takmičenja u Ligi konferencije",
-      "url": "https://www.tanjug.rs/sport/fudbal/305079/fudbaleri-zvezde-pobedili-iberiju-i-obezbedili-plasman-u-narednu-fazu-takmicenja-u-ligi-konferencije/vest",
+      "naslov": "Upravni odbor Fudbalskog kluba Partizan pružio podršku Stanojeviću i prihvatio predlog za četiri pojačanja",
+      "url": "https://www.tanjug.rs/sport/fudbal/305579/upravni-odbor-fudbalskog-kluba-partizan-pruzio-podrsku-stanojevicu-i-prihvatio-predlog-za-cetiri-pojacanja/vest",
       "izvor": "Танјуг",
-      "datum": "10. 12. 2026. у 23:09",
+      "datum": "11. 12. 2026. у 16:40",
       "slika": null
     },
     {
-      "naslov": "Autobus sa srpskim novinarima kamenovan na putu prema hotelu u Tbilisiju",
-      "url": "https://www.tanjug.rs/sport/fudbal/305361/autobus-sa-srpskim-novinarima-kamenovan-na-putu-prema-hotelu-u-tbilisiju/vest",
+      "naslov": "Telegraf: Infantino po nalogu Trampove administracije otpustio visokog zvaničnika Svetskog prvenstva",
+      "url": "https://www.tanjug.rs/sport/fudbal/305535/telegraf-infantino-po-nalogu-trampove-administracije-otpustio-visokog-zvanicnika-svetskog-prvenstva/vest",
       "izvor": "Танјуг",
-      "datum": "10. 12. 2026. у 23:02",
+      "datum": "11. 12. 2026. у 14:33",
+      "slika": null
+    },
+    {
+      "naslov": "Zasedao UO Partizana – Stanojeviću odobrena četiri pojačanja",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292741/zakljucak-sednice-uo-partizana-stanojevicu-podrska-ali-mora-bolje/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "11. 12. 2026. у 16:30",
+      "slika": null
+    },
+    {
+      "naslov": "Partizan na istorijskom minimumu – šta dalje?",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292670/analiza-fudbalskog-kluba-partizan-na-kraju-2026-godine/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "11. 12. 2026. у 13:26",
       "slika": null
     },
     {
@@ -64,13 +78,6 @@
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292400/fedja-dudic-izjava-posle-poraza-od-partizana/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "10. 12. 2026. у 15:40",
-      "slika": null
-    },
-    {
-      "naslov": "Partizanov trijumfalni kraj polusezone – pao i Radnički u Kragujevcu VIDEO",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292304/uzivo-radnicki-1923-partizan-lajv-prenos/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "10. 12. 2026. у 15:10",
       "slika": null
     }
   ]
