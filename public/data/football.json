@@ -1,8 +1,22 @@
 {
-  "azurirano": "2026-12-11T19:14:29.994036+00:00",
-  "azurirano_sr": "11. 12. 2026. у 20:14",
+  "azurirano": "2026-12-12T10:07:09.520843+00:00",
+  "azurirano_sr": "12. 12. 2026. у 11:07",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Beograd možda ne vidi Salaha na delu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/beograd-mozda-ne-vidi-salaha-na-delu/561085",
+      "izvor": "Мозарт Спорт",
+      "datum": "11. 12. 2026. у 21:52",
+      "slika": null
+    },
+    {
+      "naslov": "Rešenje Arsenalovih napadačkih problema se krije u Nemačkoj: Nusa prvi pik u zimskom prelaznom roku",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/resenje-arsenalovih-napadackih-problema-se-krije-u-nemackoj-nusa-prvi-pik-u-zimskom-prelaznom-roku/561083",
+      "izvor": "Мозарт Спорт",
+      "datum": "11. 12. 2026. у 21:21",
+      "slika": null
+    },
     {
       "naslov": "De Brujneu je dosta Alegrijevog fudbala, hoće iz Napolija: PSV dobio zeleno svetlo za januarsku ofanzivu",
       "url": "https://www.mozzartsport.com/fudbal/vesti/de-brujneu-je-dosta-alegrijevog-fudbala-hoce-iz-napolija-psv-dobio-zeleno-svetlo-za-januarsku-ofanzivu/561074",
@@ -18,17 +32,24 @@
       "slika": null
     },
     {
-      "naslov": "Nema kraja agoniji premijerligaša: Posle LŠ, bez pobede i u Ligi Evrope i Ligi konferencije",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/nema-kraja-agoniji-premijerligasa-posle-ls-bez-pobede-i-u-ligi-evrope-i-ligi-konferencije/561035",
-      "izvor": "Мозарт Спорт",
-      "datum": "11. 12. 2026. у 11:22",
+      "naslov": "Julen Lopetegi nije više selektor fudbalske reprezentacije Katara",
+      "url": "https://www.tanjug.rs/sport/fudbal/305667/julen-lopetegi-nije-vise-selektor-fudbalske-reprezentacije-katara/vest",
+      "izvor": "Танјуг",
+      "datum": "11. 12. 2026. у 21:49",
       "slika": null
     },
     {
-      "naslov": "LUDI TIKET(-), petak, 2.210.609,12: Mogu i Holanđani da podbace sa golovima, ali zašto baš juče?",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-petak-221060912-mogu-i-holanani-da-podbace-sa-golovima-ali-zasto-bas-juce/561034",
-      "izvor": "Мозарт Спорт",
-      "datum": "11. 12. 2026. у 09:28",
+      "naslov": "Održan žreb za Svetsko prvenstvo za fudbalerke, Španija u grupi sa Argentinom, Australijom i Malavima",
+      "url": "https://www.tanjug.rs/sport/fudbal/305654/odrzan-zreb-za-svetsko-prvenstvo-za-fudbalerke-spanija-u-grupi-sa-argentinom-australijom-i-malavima/vest",
+      "izvor": "Танјуг",
+      "datum": "11. 12. 2026. у 20:47",
+      "slika": null
+    },
+    {
+      "naslov": "Francuski fudbalski golman Igo Loris završio igračku karijeru",
+      "url": "https://www.tanjug.rs/sport/fudbal/305648/francuski-fudbalski-golman-igo-loris-zavrsio-igracku-karijeru/vest",
+      "izvor": "Танјуг",
+      "datum": "11. 12. 2026. у 19:59",
       "slika": null
     },
     {
@@ -39,45 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "FK Crvena zvezda: Karte za Trabzon od ponedeljka u prodaji na blagajnama",
-      "url": "https://www.tanjug.rs/sport/fudbal/305586/fk-crvena-zvezda-karte-za-trabzon-od-ponedeljka-u-prodaji-na-blagajnama/vest",
-      "izvor": "Танјуг",
-      "datum": "11. 12. 2026. у 17:07",
-      "slika": null
-    },
-    {
-      "naslov": "Upravni odbor Fudbalskog kluba Partizan pružio podršku Stanojeviću i prihvatio predlog za četiri pojačanja",
-      "url": "https://www.tanjug.rs/sport/fudbal/305579/upravni-odbor-fudbalskog-kluba-partizan-pruzio-podrsku-stanojevicu-i-prihvatio-predlog-za-cetiri-pojacanja/vest",
-      "izvor": "Танјуг",
-      "datum": "11. 12. 2026. у 16:40",
-      "slika": null
-    },
-    {
-      "naslov": "Telegraf: Infantino po nalogu Trampove administracije otpustio visokog zvaničnika Svetskog prvenstva",
-      "url": "https://www.tanjug.rs/sport/fudbal/305535/telegraf-infantino-po-nalogu-trampove-administracije-otpustio-visokog-zvanicnika-svetskog-prvenstva/vest",
-      "izvor": "Танјуг",
-      "datum": "11. 12. 2026. у 14:33",
-      "slika": null
-    },
-    {
-      "naslov": "Zasedao UO Partizana – Stanojeviću odobrena četiri pojačanja",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292741/zakljucak-sednice-uo-partizana-stanojevicu-podrska-ali-mora-bolje/vest",
+      "naslov": "Zemun ogrejalo sunce iz Nikšića: Svi nas sada gledaju drugačije... Vučinić kao selektor? Neobično!",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292823/b92sport-intervju-miso-dubljanic-fk-zemun-fudbal/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "11. 12. 2026. у 16:30",
+      "datum": "12. 12. 2026. у 11:01",
       "slika": null
     },
     {
-      "naslov": "Partizan na istorijskom minimumu – šta dalje?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292670/analiza-fudbalskog-kluba-partizan-na-kraju-2026-godine/vest",
+      "naslov": "Lalatović: &quot;80 posto...&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292798/nenad-lalatovic-o-ostanku-u-novom-pazaru/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "11. 12. 2026. у 13:26",
-      "slika": null
-    },
-    {
-      "naslov": "Dudić posle poraza od Partizana: &quot;Čestitke što se ova utakmica uopšte odigrala&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/292400/fedja-dudic-izjava-posle-poraza-od-partizana/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "10. 12. 2026. у 15:40",
+      "datum": "11. 12. 2026. у 20:24",
       "slika": null
     }
   ]
