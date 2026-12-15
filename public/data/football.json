@@ -1,34 +1,55 @@
 {
-  "azurirano": "2026-12-14T23:31:06.372928+00:00",
-  "azurirano_sr": "15. 12. 2026. у 00:31",
+  "azurirano": "2026-12-15T16:56:59.439600+00:00",
+  "azurirano_sr": "15. 12. 2026. у 17:56",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Torino izviždao Juve i još jedno užasno izdanje - Liga šampiona baš daleko (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/torino-izvizdao-juve-i-jos-jedno-uzasno-izdanje-liga-sampiona-bas-daleko-video/561336",
+      "naslov": "Prvi ikada koji vredi četvrt milijarde evra: Lamin Jamal podigao plafon Transfermarkta",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/prvi-ikada-koji-vredi-cetvrt-milijarde-evra-lamin-jamal-podigao-plafon-transfermarkta/561391",
       "izvor": "Мозарт Спорт",
-      "datum": "14. 12. 2026. у 23:51",
+      "datum": "15. 12. 2026. у 16:49",
       "slika": null
     },
     {
-      "naslov": "Mitar stao, stala čitava ekipa: Ništa od 12. trofeja za Srbina u karijeri",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/mitar-stao-stala-citava-ekipa-nista-od-12-trofeja-za-srbina-u-karijeri/561332",
+      "naslov": "Silue potvrdio da pregovara sa Zvezdom: Čast je zaigrati za takvu instituciju",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/silue-potvrdio-da-pregovara-sa-zvezdom-cast-je-zaigrati-za-takvu-instituciju/561387",
       "izvor": "Мозарт Спорт",
-      "datum": "14. 12. 2026. у 22:30",
+      "datum": "15. 12. 2026. у 16:14",
       "slika": null
     },
     {
-      "naslov": "Možda nisu vrhunska klasa, ali rešetaju kao da jesu: Hrvatski 'četverac' spakovao 119 golova",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/mozda-nisu-vrhunska-klasa-ali-resetaju-kao-da-jesu-hrvatski-cetverac-spakovao-119-golova/561318",
+      "naslov": "Posle dve decenije javio se Apatin i doveo Levante u srpski fudbal",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/posle-dve-decenije-javio-se-apatin-i-doveo-levante-u-srpski-fudbal/561377",
       "izvor": "Мозарт Спорт",
-      "datum": "14. 12. 2026. у 19:25",
+      "datum": "15. 12. 2026. у 14:41",
       "slika": null
     },
     {
-      "naslov": "Povratak Kondora",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/povratak-kondora/561312",
+      "naslov": "Možda je lud, ali veruje – Barselona posle 13 godina u Saragosi",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/mozda-je-lud-ali-veruje-barselona-posle-13-godina-u-saragosi/561376",
       "izvor": "Мозарт Спорт",
-      "datum": "14. 12. 2026. у 17:28",
+      "datum": "15. 12. 2026. у 14:19",
+      "slika": null
+    },
+    {
+      "naslov": "FK Zvezda: Ivanić na pragu rekorda po broju mečeva u Evropi koji dele Rodić i Borjan",
+      "url": "https://www.tanjug.rs/sport/fudbal/306682/fk-zvezda-ivanic-na-pragu-rekorda-po-broju-meceva-u-evropi-koji-dele-rodic-i-borjan/vest",
+      "izvor": "Танјуг",
+      "datum": "15. 12. 2026. у 11:41",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbalski sudija Srđan Jovanović završio karijeru",
+      "url": "https://www.tanjug.rs/sport/fudbal/306654/fudbalski-sudija-srdan-jovanovic-zavrsio-karijeru/vest",
+      "izvor": "Танјуг",
+      "datum": "15. 12. 2026. у 10:39",
+      "slika": null
+    },
+    {
+      "naslov": "Portugalac Luis Godinjo sudi meč između fudbalera Crvene zvezde i Trabzona u Ligi konferencije",
+      "url": "https://www.tanjug.rs/sport/fudbal/306644/portugalac-luis-godinjo-sudi-mec-izmedu-fudbalera-crvene-zvezde-i-trabzona-u-ligi-konferencije/vest",
+      "izvor": "Танјуг",
+      "datum": "15. 12. 2026. у 10:14",
       "slika": null
     },
     {
@@ -39,38 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Monce posle preokreta pobedili Juventus u 15. kolu Serije A",
-      "url": "https://www.tanjug.rs/sport/fudbal/306558/fudbaleri-monce-posle-preokreta-pobedili-juventus-u-15-kolu-serije-a/vest",
-      "izvor": "Танјуг",
-      "datum": "14. 12. 2026. у 23:12",
-      "slika": null
-    },
-    {
-      "naslov": "Italijanski fudbaler Frančesko Ačerbi završio igračku karijeru",
-      "url": "https://www.tanjug.rs/sport/fudbal/306555/italijanski-fudbaler-francesko-acerbi-zavrsio-igracku-karijeru/vest",
-      "izvor": "Танјуг",
-      "datum": "14. 12. 2026. у 22:53",
-      "slika": null
-    },
-    {
-      "naslov": "FK Crvena zvezda organizuje prikupljanje knjiga za školu u Bariču",
-      "url": "https://www.tanjug.rs/sport/fudbal/306541/fk-crvena-zvezda-organizuje-prikupljanje-knjiga-za-skolu-u-baricu/vest",
-      "izvor": "Танјуг",
-      "datum": "14. 12. 2026. у 21:26",
-      "slika": null
-    },
-    {
-      "naslov": "Filip Mladenović već napustio Lučane",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293578/filip-mladenovic-napustio-mladost-iz-lucana/vest",
+      "naslov": "Važan apel sa &quot;Marakane&quot;: Zvezda prikuplja knjige za decu iz Bariča",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293844/crvena-zvezda-pokrenula-akciju-za-skolu-u-baricu-evo-gde-i-kada-mozete-donirati-knjige/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "14. 12. 2026. у 20:15",
+      "datum": "15. 12. 2026. у 17:26",
       "slika": null
     },
     {
-      "naslov": "Partizan spremio trojici nove ugovore",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293579/partizan-nudi-nove-ugovore-mariju-jurcevicu-bogdanu-kosticu-i-samsonu-nvuluu/vest",
+      "naslov": "Lalatović odbio unosnu ponudu – ostaje u Novom Pazaru",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293849/nenad-lalatovic-ostaje-u-novom-pazaru/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "14. 12. 2026. у 19:37",
+      "datum": "15. 12. 2026. у 17:25",
       "slika": null
     }
   ]
