@@ -1,34 +1,55 @@
 {
-  "azurirano": "2026-12-15T16:56:59.439600+00:00",
-  "azurirano_sr": "15. 12. 2026. у 17:56",
+  "azurirano": "2026-12-16T07:50:15.940519+00:00",
+  "azurirano_sr": "16. 12. 2026. у 08:50",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Prvi ikada koji vredi četvrt milijarde evra: Lamin Jamal podigao plafon Transfermarkta",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/prvi-ikada-koji-vredi-cetvrt-milijarde-evra-lamin-jamal-podigao-plafon-transfermarkta/561391",
+      "naslov": "Srbija traži protivnike za jun i pregovara sa Makedonijom i Bugarskom",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/srbija-trazi-protivnike-za-jun-i-pregovara-sa-makedonijom-i-bugarskom/561429",
       "izvor": "Мозарт Спорт",
-      "datum": "15. 12. 2026. у 16:49",
+      "datum": "16. 12. 2026. у 09:29",
       "slika": null
     },
     {
-      "naslov": "Silue potvrdio da pregovara sa Zvezdom: Čast je zaigrati za takvu instituciju",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/silue-potvrdio-da-pregovara-sa-zvezdom-cast-je-zaigrati-za-takvu-instituciju/561387",
+      "naslov": "NAJAVA DANA (sreda, 16. decembar): Zvezda na velikom iskušenju u Atini, širom meridijana fudbalski kup mečevi",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-sreda-16-decembar-zvezda-na-velikom-iskusenju-u-atini-sirom-meridijana-fudbalski-kup-mecevi/561380",
       "izvor": "Мозарт Спорт",
-      "datum": "15. 12. 2026. у 16:14",
+      "datum": "16. 12. 2026. у 07:19",
       "slika": null
     },
     {
-      "naslov": "Posle dve decenije javio se Apatin i doveo Levante u srpski fudbal",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/posle-dve-decenije-javio-se-apatin-i-doveo-levante-u-srpski-fudbal/561377",
+      "naslov": "Penal drama za nova čuda u Španiji: Viljareal ispao od Antekera, Sevilja se jedva provukla",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/penal-drama-za-nova-cuda-u-spaniji-viljareal-ispao-od-antekera-sevilja-se-jedva-provukla/561426",
       "izvor": "Мозарт Спорт",
-      "datum": "15. 12. 2026. у 14:41",
+      "datum": "16. 12. 2026. у 01:29",
       "slika": null
     },
     {
-      "naslov": "Možda je lud, ali veruje – Barselona posle 13 godina u Saragosi",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/mozda-je-lud-ali-veruje-barselona-posle-13-godina-u-saragosi/561376",
+      "naslov": "Ludilo u Kupu Italije: Skorupski kao Brando Gagić - odbranio četiri penala i poslao Bolonju u četvrtfinale",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ludilo-u-kupu-italije-skorupski-kao-brando-gagic-odbranio-cetiri-penala-i-poslao-bolonju-u-cetvrtfinale/561413",
       "izvor": "Мозарт Спорт",
-      "datum": "15. 12. 2026. у 14:19",
+      "datum": "16. 12. 2026. у 00:19",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaleri Mančester Sitija prvi polufinalisti engleskog Liga Kupa",
+      "url": "https://www.tanjug.rs/sport/fudbal/306873/fudbaleri-mancester-sitija-prvi-polufinalisti-engleskog-liga-kupa/vest",
+      "izvor": "Танјуг",
+      "datum": "15. 12. 2026. у 22:55",
+      "slika": null
+    },
+    {
+      "naslov": "Na utakmici Zvezde i Trabzona prikupljaće se humanitarna pomoć za Srbe na KiM",
+      "url": "https://www.tanjug.rs/sport/fudbal/306848/na-utakmici-zvezde-i-trabzona-prikupljace-se-humanitarna-pomoc-za-srbe-na-kim/vest",
+      "izvor": "Танјуг",
+      "datum": "15. 12. 2026. у 20:50",
+      "slika": null
+    },
+    {
+      "naslov": "Lionel Mesi treću godinu uzastopno najkorisniji igrač MLS lige",
+      "url": "https://www.tanjug.rs/sport/fudbal/306810/lionel-mesi-trecu-godinu-uzastopno-najkorisniji-igrac-mls-lige/vest",
+      "izvor": "Танјуг",
+      "datum": "15. 12. 2026. у 18:06",
       "slika": null
     },
     {
@@ -39,38 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Fudbalski sudija Srđan Jovanović završio karijeru",
-      "url": "https://www.tanjug.rs/sport/fudbal/306654/fudbalski-sudija-srdan-jovanovic-zavrsio-karijeru/vest",
-      "izvor": "Танјуг",
-      "datum": "15. 12. 2026. у 10:39",
-      "slika": null
-    },
-    {
-      "naslov": "Portugalac Luis Godinjo sudi meč između fudbalera Crvene zvezde i Trabzona u Ligi konferencije",
-      "url": "https://www.tanjug.rs/sport/fudbal/306644/portugalac-luis-godinjo-sudi-mec-izmedu-fudbalera-crvene-zvezde-i-trabzona-u-ligi-konferencije/vest",
-      "izvor": "Танјуг",
-      "datum": "15. 12. 2026. у 10:14",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Hala savladali Totenhem u 15. kolu Premijer lige",
-      "url": "https://www.tanjug.rs/sport/fudbal/306560/fudbaleri-hala-savladali-totenhem-u-15-kolu-premijer-lige/vest",
-      "izvor": "Танјуг",
-      "datum": "14. 12. 2026. у 23:14",
-      "slika": null
-    },
-    {
-      "naslov": "Važan apel sa &quot;Marakane&quot;: Zvezda prikuplja knjige za decu iz Bariča",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293844/crvena-zvezda-pokrenula-akciju-za-skolu-u-baricu-evo-gde-i-kada-mozete-donirati-knjige/vest",
+      "naslov": "Poznato ko preuzima traku ako ode Simić",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293726/milan-vukotic-novi-kapiten-ako-ode-nikola-simic/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "15. 12. 2026. у 17:26",
+      "datum": "15. 12. 2026. у 18:56",
       "slika": null
     },
     {
-      "naslov": "Lalatović odbio unosnu ponudu – ostaje u Novom Pazaru",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293849/nenad-lalatovic-ostaje-u-novom-pazaru/vest",
+      "naslov": "Partizan ugovorio utakmice na pripremama",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293767/partizan-zna-rivale-na-pripremama/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "15. 12. 2026. у 17:25",
+      "datum": "15. 12. 2026. у 18:23",
       "slika": null
     }
   ]
