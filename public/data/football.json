@@ -1,8 +1,29 @@
 {
-  "azurirano": "2026-12-17T18:24:21.869811+00:00",
-  "azurirano_sr": "17. 12. 2026. у 19:24",
+  "azurirano": "2026-12-17T22:17:51.418419+00:00",
+  "azurirano_sr": "17. 12. 2026. у 23:17",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Nije to ni zla sreća ni fudbalska nepravda, to je, prosto, Hajduk - ispao na gol razliku devet minuta pre kraja",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/nije-to-ni-zla-sreca-ni-fudbalska-nepravda-to-je-prosto-hajduk-ispao-na-gol-razliku-devet-minuta-pre-kraja/561587",
+      "izvor": "Мозарт Спорт",
+      "datum": "18. 12. 2026. у 00:11",
+      "slika": null
+    },
+    {
+      "naslov": "Odlazak najvećeg fudbalskog mecene: Ditmar Hop vratio klubu akcije uz poklon od 70.000.000!",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/odlazak-najveceg-fudbalskog-mecene-ditmar-hop-vratio-klubu-akcije-uz-poklon-od-70000000/561588",
+      "izvor": "Мозарт Спорт",
+      "datum": "17. 12. 2026. у 21:31",
+      "slika": null
+    },
+    {
+      "naslov": "Srpski vezista nije zadovoljio nakon transfera od 500.000 evra",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/srpski-vezista-nije-zadovoljio-nakon-transfera-od-500000-evra/561585",
+      "izvor": "Мозарт Спорт",
+      "datum": "17. 12. 2026. у 21:13",
+      "slika": null
+    },
     {
       "naslov": "Zoran Laković: U fudbal me je uvukla utakmica Zvezda – Hajduk 4:0",
       "url": "https://www.mozzartsport.com/fudbal/vesti/zoran-lakovic-u-fudbal-me-je-uvukla-utakmica-zvezda-hajduk-40/561574",
@@ -11,24 +32,17 @@
       "slika": null
     },
     {
-      "naslov": "Junajted sprema preko 50.000.000 evra, Poketino pronašao spas za odbranu kod Kristijana Ronalda",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/junajted-sprema-preko-50000000-evra-poketino-pronasao-spas-za-odbranu-kod-kristijana-ronalda/561572",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 18:09",
+      "naslov": "Fudbaleri Crvene zvezde preokretom do pobede protiv Trabzona u Ligi konferencije",
+      "url": "https://www.tanjug.rs/sport/fudbal/307438/fudbaleri-crvene-zvezde-preokretom-do-pobede-protiv-trabzona-u-ligi-konferencije/vest",
+      "izvor": "Танјуг",
+      "datum": "17. 12. 2026. у 22:55",
       "slika": null
     },
     {
-      "naslov": "Zvanično: Bogdan Kostić još tri godine u Humskoj",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/zvanicno-bogdan-kostic-jos-tri-godine-u-humskoj/561569",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 17:29",
-      "slika": null
-    },
-    {
-      "naslov": "Pazarci u Turskoj protiv Lehije iz Gdanjska, Sarajeva, Fakela i Navbahora",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/pazarci-u-turskoj-protiv-lehije-iz-gdanjska-sarajeva-fakela-i-navbahora/561554",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 14:02",
+      "naslov": "Sergej Milinković-Savić doneo pobedu Al Hilalu protiv Abhe",
+      "url": "https://www.tanjug.rs/sport/fudbal/307428/sergej-milinkovic-savic-doneo-pobedu-al-hilalu-protiv-abhe/vest",
+      "izvor": "Танјуг",
+      "datum": "17. 12. 2026. у 19:32",
       "slika": null
     },
     {
@@ -43,20 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/307381/fudbaler-reala-raul-asensio-uspesno-operisan/vest",
       "izvor": "Танјуг",
       "datum": "17. 12. 2026. у 17:16",
-      "slika": null
-    },
-    {
-      "naslov": "Bogdan Kostić produžio ugovor sa Partizanom",
-      "url": "https://www.tanjug.rs/sport/fudbal/307365/bogdan-kostic-produzio-ugovor-sa-partizanom/vest",
-      "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 16:38",
-      "slika": null
-    },
-    {
-      "naslov": "IO FSS: Dragiša Zečević ponovo selektor ženske A reprezentacije Srbije",
-      "url": "https://www.tanjug.rs/sport/fudbal/307352/io-fss-dragisa-zecevic-ponovo-selektor-zenske-a-reprezentacije-srbije/vest",
-      "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 16:09",
       "slika": null
     },
     {
