@@ -1,34 +1,34 @@
 {
-  "azurirano": "2026-12-17T06:16:10.950222+00:00",
-  "azurirano_sr": "17. 12. 2026. у 07:16",
-  "vesti_24h": 8,
+  "azurirano": "2026-12-17T13:12:10.536870+00:00",
+  "azurirano_sr": "17. 12. 2026. у 14:12",
+  "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Podno Vezuva kao u ringu: Tuča Mektominija i Vijerija zasenila odbrane De Hee",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/podno-vezuva-kao-u-ringu-tuca-mektominija-i-vijerija-zasenila-odbrane-de-hee/561517",
+      "naslov": "Pazarci u Turskoj protiv Lehije iz Gdanjska, Sarajeva, Fakela i Navbahora",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/pazarci-u-turskoj-protiv-lehije-iz-gdanjska-sarajeva-fakela-i-navbahora/561554",
       "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 00:20",
+      "datum": "17. 12. 2026. у 14:02",
       "slika": null
     },
     {
-      "naslov": "Enfild dugo nije uživao kao večeras: Video remek-delo budućeg oslonca i riđokosog Španca u drugačijoj ulozi",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/enfild-dugo-nije-uzivao-kao-veceras-video-remekdelo-buduceg-oslonca-i-riokosog-spanca-u-drugacijoj-ulozi/561518",
+      "naslov": "Najbolji ostali u Madridu, Vinisijus nije među odabranima, mora na četvrtoligaša",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najbolji-ostali-u-madridu-vinisijus-nije-meu-odabranima-mora-na-cetvrtoligasa/561553",
       "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 00:03",
+      "datum": "17. 12. 2026. у 13:56",
       "slika": null
     },
     {
-      "naslov": "Bez brige, ide i bez Perišića, odrađuje sve Bajraktarević",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/bez-brige-ide-i-bez-perisica-odrauje-sve-bajraktarevic/561513",
+      "naslov": "LUDI TIKET(-), četvrtak, 696.095 dinara: Dame ispunile svoj zadatak, ali Napoli nije",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-cetvrtak-696095-dinara-dame-ispunile-svoj-zadatak-ali-napoli-nije/561530",
       "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 00:03",
+      "datum": "17. 12. 2026. у 10:10",
       "slika": null
     },
     {
-      "naslov": "Bila bi senzacija da nema senzacija: Trećeligaš izbacio Osasunu, provukli se Valensija i Deportivo",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/bila-bi-senzacija-da-nema-senzacija-treceligas-izbacio-osasunu-provukli-se-valensija-i-deportivo/561516",
+      "naslov": "NAJAVA DANA (četvrtak, 17. decembar): Zvezda za što lepše evropsko proleće, nastavljaju se borbe na evroligaškim parketima",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-cetvrtak-17-decembar-zvezda-za-sto-lepse-evropsko-prolece-nastavljaju-se-borbe-na-evroligaskim-parketima/561476",
       "izvor": "Мозарт Спорт",
-      "datum": "16. 12. 2026. у 23:56",
+      "datum": "17. 12. 2026. у 09:00",
       "slika": null
     },
     {
@@ -57,6 +57,20 @@
       "url": "https://www.tanjug.rs/sport/fudbal/307128/rajs-crvena-zvezda-ima-veoma-dobar-tim-ocekuje-nas-jako-zanimljiva-utakmica/vest",
       "izvor": "Танјуг",
       "datum": "16. 12. 2026. у 20:03",
+      "slika": null
+    },
+    {
+      "naslov": "Stanojević o nadimku &quot;Šamrok Stanoje&quot;: &quot;Nisam izgubio od tamo nekog, to su gluposti&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294396/stanojevic-o-nadimku-samrok-stanoje/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "17. 12. 2026. у 13:42",
+      "slika": null
+    },
+    {
+      "naslov": "TSC donira milion dinara za pogođene u Bariču",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294348/tsc-donira-milion-dinara-za-pogodjene-u-baricu/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "17. 12. 2026. у 11:33",
       "slika": null
     }
   ]
