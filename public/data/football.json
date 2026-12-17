@@ -1,8 +1,29 @@
 {
-  "azurirano": "2026-12-17T13:12:10.536870+00:00",
-  "azurirano_sr": "17. 12. 2026. у 14:12",
+  "azurirano": "2026-12-17T18:24:21.869811+00:00",
+  "azurirano_sr": "17. 12. 2026. у 19:24",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Zoran Laković: U fudbal me je uvukla utakmica Zvezda – Hajduk 4:0",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/zoran-lakovic-u-fudbal-me-je-uvukla-utakmica-zvezda-hajduk-40/561574",
+      "izvor": "Мозарт Спорт",
+      "datum": "17. 12. 2026. у 18:12",
+      "slika": null
+    },
+    {
+      "naslov": "Junajted sprema preko 50.000.000 evra, Poketino pronašao spas za odbranu kod Kristijana Ronalda",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/junajted-sprema-preko-50000000-evra-poketino-pronasao-spas-za-odbranu-kod-kristijana-ronalda/561572",
+      "izvor": "Мозарт Спорт",
+      "datum": "17. 12. 2026. у 18:09",
+      "slika": null
+    },
+    {
+      "naslov": "Zvanično: Bogdan Kostić još tri godine u Humskoj",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/zvanicno-bogdan-kostic-jos-tri-godine-u-humskoj/561569",
+      "izvor": "Мозарт Спорт",
+      "datum": "17. 12. 2026. у 17:29",
+      "slika": null
+    },
     {
       "naslov": "Pazarci u Turskoj protiv Lehije iz Gdanjska, Sarajeva, Fakela i Navbahora",
       "url": "https://www.mozzartsport.com/fudbal/vesti/pazarci-u-turskoj-protiv-lehije-iz-gdanjska-sarajeva-fakela-i-navbahora/561554",
@@ -11,66 +32,45 @@
       "slika": null
     },
     {
-      "naslov": "Najbolji ostali u Madridu, Vinisijus nije među odabranima, mora na četvrtoligaša",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najbolji-ostali-u-madridu-vinisijus-nije-meu-odabranima-mora-na-cetvrtoligasa/561553",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 13:56",
-      "slika": null
-    },
-    {
-      "naslov": "LUDI TIKET(-), četvrtak, 696.095 dinara: Dame ispunile svoj zadatak, ali Napoli nije",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-cetvrtak-696095-dinara-dame-ispunile-svoj-zadatak-ali-napoli-nije/561530",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 10:10",
-      "slika": null
-    },
-    {
-      "naslov": "NAJAVA DANA (četvrtak, 17. decembar): Zvezda za što lepše evropsko proleće, nastavljaju se borbe na evroligaškim parketima",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-cetvrtak-17-decembar-zvezda-za-sto-lepse-evropsko-prolece-nastavljaju-se-borbe-na-evroligaskim-parketima/561476",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 09:00",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Fiorentine posle penala do četvrtfinala Kupa Italije",
-      "url": "https://www.tanjug.rs/sport/fudbal/307176/fudbaleri-fiorentine-posle-penala-do-cetvrtfinala-kupa-italije/vest",
+      "naslov": "Fudbaler Rendžersa Den Nil odsustvuje osam nedelja sa terena",
+      "url": "https://www.tanjug.rs/sport/fudbal/307398/fudbaler-rendzersa-den-nil-odsustvuje-osam-nedelja-sa-terena/vest",
       "izvor": "Танјуг",
-      "datum": "16. 12. 2026. у 23:28",
+      "datum": "17. 12. 2026. у 18:02",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Liverpula i Kristal Palasa u polufinalu Liga kupa",
-      "url": "https://www.tanjug.rs/sport/fudbal/307174/fudbaleri-liverpula-i-kristal-palasa-u-polufinalu-liga-kupa/vest",
+      "naslov": "Fudbaler Reala Raul Asensio uspešno operisan",
+      "url": "https://www.tanjug.rs/sport/fudbal/307381/fudbaler-reala-raul-asensio-uspesno-operisan/vest",
       "izvor": "Танјуг",
-      "datum": "16. 12. 2026. у 23:07",
+      "datum": "17. 12. 2026. у 17:16",
       "slika": null
     },
     {
-      "naslov": "Luka Jović strelac za AEK u pobedi protiv Atromitosa",
-      "url": "https://www.tanjug.rs/sport/fudbal/307134/luka-jovic-strelac-za-aek-u-pobedi-protiv-atromitosa/vest",
+      "naslov": "Bogdan Kostić produžio ugovor sa Partizanom",
+      "url": "https://www.tanjug.rs/sport/fudbal/307365/bogdan-kostic-produzio-ugovor-sa-partizanom/vest",
       "izvor": "Танјуг",
-      "datum": "16. 12. 2026. у 20:21",
+      "datum": "17. 12. 2026. у 16:38",
       "slika": null
     },
     {
-      "naslov": "Rajs: Crvena zvezda ima veoma dobar tim, očekuje nas jako zanimljiva utakmica",
-      "url": "https://www.tanjug.rs/sport/fudbal/307128/rajs-crvena-zvezda-ima-veoma-dobar-tim-ocekuje-nas-jako-zanimljiva-utakmica/vest",
+      "naslov": "IO FSS: Dragiša Zečević ponovo selektor ženske A reprezentacije Srbije",
+      "url": "https://www.tanjug.rs/sport/fudbal/307352/io-fss-dragisa-zecevic-ponovo-selektor-zenske-a-reprezentacije-srbije/vest",
       "izvor": "Танјуг",
-      "datum": "16. 12. 2026. у 20:03",
+      "datum": "17. 12. 2026. у 16:09",
       "slika": null
     },
     {
-      "naslov": "Stanojević o nadimku &quot;Šamrok Stanoje&quot;: &quot;Nisam izgubio od tamo nekog, to su gluposti&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294396/stanojevic-o-nadimku-samrok-stanoje/vest",
+      "naslov": "Srbija ima novog selektora!",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294505/dragisa-zecevic-novi-selektor-zenske-reprezentacije-srbije/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "17. 12. 2026. у 13:42",
+      "datum": "17. 12. 2026. у 18:37",
       "slika": null
     },
     {
-      "naslov": "TSC donira milion dinara za pogođene u Bariču",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294348/tsc-donira-milion-dinara-za-pogodjene-u-baricu/vest",
+      "naslov": "Loizu na izlaznim vratima Zvezde – Izraelci ga ne žele",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294488/zvezda-zeli-da-se-resi-loizua-izraelci-ga-ne-zele-nazad/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "17. 12. 2026. у 11:33",
+      "datum": "17. 12. 2026. у 17:55",
       "slika": null
     }
   ]
