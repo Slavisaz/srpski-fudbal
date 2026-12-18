@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-17T22:17:51.418419+00:00",
-  "azurirano_sr": "17. 12. 2026. у 23:17",
+  "azurirano": "2026-12-18T01:30:58.148114+00:00",
+  "azurirano_sr": "18. 12. 2026. у 02:30",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Kup kralja nije bauk kad si Kraljevski klub: Kapiten Vini vodio Madriđane do rutinske pobede",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/kup-kralja-nije-bauk-kad-si-kraljevski-klub-kapiten-vini-vodio-madriane-do-rutinske-pobede/561595",
+      "izvor": "Мозарт Спорт",
+      "datum": "18. 12. 2026. у 00:17",
+      "slika": null
+    },
     {
       "naslov": "Nije to ni zla sreća ni fudbalska nepravda, to je, prosto, Hajduk - ispao na gol razliku devet minuta pre kraja",
       "url": "https://www.mozzartsport.com/fudbal/vesti/nije-to-ni-zla-sreca-ni-fudbalska-nepravda-to-je-prosto-hajduk-ispao-na-gol-razliku-devet-minuta-pre-kraja/561587",
@@ -25,38 +32,31 @@
       "slika": null
     },
     {
-      "naslov": "Zoran Laković: U fudbal me je uvukla utakmica Zvezda – Hajduk 4:0",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/zoran-lakovic-u-fudbal-me-je-uvukla-utakmica-zvezda-hajduk-40/561574",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 18:12",
+      "naslov": "Terzić: Najteže je ponavljati dobre rezultate, posebna podrška treneru Rijeri",
+      "url": "https://www.tanjug.rs/sport/fudbal/307485/terzic-najteze-je-ponavljati-dobre-rezultate-posebna-podrska-treneru-rijeri/vest",
+      "izvor": "Танјуг",
+      "datum": "18. 12. 2026. у 00:32",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Crvene zvezde preokretom do pobede protiv Trabzona u Ligi konferencije",
-      "url": "https://www.tanjug.rs/sport/fudbal/307438/fudbaleri-crvene-zvezde-preokretom-do-pobede-protiv-trabzona-u-ligi-konferencije/vest",
+      "naslov": "Elšnik: Bitno što smo na pozitivan način završili jesen, pobeda za navijače",
+      "url": "https://www.tanjug.rs/sport/fudbal/307481/elsnik-bitno-sto-smo-na-pozitivan-nacin-zavrsili-jesen-pobeda-za-navijace/vest",
       "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 22:55",
+      "datum": "17. 12. 2026. у 23:52",
       "slika": null
     },
     {
-      "naslov": "Sergej Milinković-Savić doneo pobedu Al Hilalu protiv Abhe",
-      "url": "https://www.tanjug.rs/sport/fudbal/307428/sergej-milinkovic-savic-doneo-pobedu-al-hilalu-protiv-abhe/vest",
+      "naslov": "Krunić: Bili smo superiorniji u odnosu na Trabzon, ispoštovali smo sve dogovoreno",
+      "url": "https://www.tanjug.rs/sport/fudbal/307478/krunic-bili-smo-superiorniji-u-odnosu-na-trabzon-ispostovali-smo-sve-dogovoreno/vest",
       "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 19:32",
+      "datum": "17. 12. 2026. у 23:45",
       "slika": null
     },
     {
-      "naslov": "Fudbaler Rendžersa Den Nil odsustvuje osam nedelja sa terena",
-      "url": "https://www.tanjug.rs/sport/fudbal/307398/fudbaler-rendzersa-den-nil-odsustvuje-osam-nedelja-sa-terena/vest",
+      "naslov": "Vladimir Lučić: Lepo je pobedom završiti polusezonu, pokazali smo kakva smo ekipa",
+      "url": "https://www.tanjug.rs/sport/fudbal/307474/vladimir-lucic-lepo-je-pobedom-zavrsiti-polusezonu-pokazali-smo-kakva-smo-ekipa/vest",
       "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 18:02",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaler Reala Raul Asensio uspešno operisan",
-      "url": "https://www.tanjug.rs/sport/fudbal/307381/fudbaler-reala-raul-asensio-uspesno-operisan/vest",
-      "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 17:16",
+      "datum": "17. 12. 2026. у 23:32",
       "slika": null
     },
     {
