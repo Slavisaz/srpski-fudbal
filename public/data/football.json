@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-18T13:43:08.105907+00:00",
-  "azurirano_sr": "18. 12. 2026. у 14:43",
+  "azurirano": "2026-12-18T18:23:29.879040+00:00",
+  "azurirano_sr": "18. 12. 2026. у 19:23",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Neće Srbin učiti Amere fudbalu: Roberto Martinez menja Poketina",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/nece-srbin-uciti-amere-fudbalu-roberto-martinez-menja-poketina/561654",
+      "izvor": "Мозарт Спорт",
+      "datum": "18. 12. 2026. у 18:09",
+      "slika": null
+    },
     {
       "naslov": "Živopisna karijera puna uspona i padova – nigerijski sin postao miljenik Kurda",
       "url": "https://www.mozzartsport.com/fudbal/vesti/zivopisna-karijera-puna-uspona-i-padova-nigerijski-sin-postao-miljenik-kurda/561632",
@@ -25,10 +32,17 @@
       "slika": null
     },
     {
-      "naslov": "Kup kralja nije bauk kad si Kraljevski klub: Kapiten Vini vodio Madriđane do rutinske pobede",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/kup-kralja-nije-bauk-kad-si-kraljevski-klub-kapiten-vini-vodio-madriane-do-rutinske-pobede/561595",
-      "izvor": "Мозарт Спорт",
-      "datum": "18. 12. 2026. у 00:17",
+      "naslov": "Vinko Marinović više nije trener fudbalera Borca iz Banjaluke",
+      "url": "https://www.tanjug.rs/sport/fudbal/307632/vinko-marinovic-vise-nije-trener-fudbalera-borca-iz-banjaluke/vest",
+      "izvor": "Танјуг",
+      "datum": "18. 12. 2026. у 16:32",
+      "slika": null
+    },
+    {
+      "naslov": "Disciplinska komisija UEFA uslovno kaznila Olimpik iz Marseja izbacivanjem iz Evrope",
+      "url": "https://www.tanjug.rs/sport/fudbal/307630/disciplinska-komisija-uefa-uslovno-kaznila-olimpik-iz-marseja-izbacivanjem-iz-evrope/vest",
+      "izvor": "Танјуг",
+      "datum": "18. 12. 2026. у 16:14",
       "slika": null
     },
     {
@@ -46,31 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Elšnik: Bitno što smo na pozitivan način završili jesen, pobeda za navijače",
-      "url": "https://www.tanjug.rs/sport/fudbal/307481/elsnik-bitno-sto-smo-na-pozitivan-nacin-zavrsili-jesen-pobeda-za-navijace/vest",
-      "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 23:52",
+      "naslov": "Partizan gleda ka bivšem igraču Vojvodine",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294700/kejleb-zadi-seri-na-meti-partizana/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "18. 12. 2026. у 17:13",
       "slika": null
     },
     {
-      "naslov": "Krunić: Bili smo superiorniji u odnosu na Trabzon, ispoštovali smo sve dogovoreno",
-      "url": "https://www.tanjug.rs/sport/fudbal/307478/krunic-bili-smo-superiorniji-u-odnosu-na-trabzon-ispostovali-smo-sve-dogovoreno/vest",
-      "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 23:45",
-      "slika": null
-    },
-    {
-      "naslov": "PAOK uplaćuje novac za Barič",
-      "url": "https://www.b92.net/sport/fudbal/vesti/294709/paok-donira-novac-za-baric/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "18. 12. 2026. у 13:39",
-      "slika": null
-    },
-    {
-      "naslov": "Novi udarac za Maroko: Senegal ostaje šampion Afrike, odbijena žalba zbog navodne veze arbitra sa rivalom",
-      "url": "https://www.b92.net/sport/fudbal/vesti/294719/saga-dobila-novi-epilog-senegal-ostaje-sampion-afrike-maroko-ponovo-porazen-na-sudu/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "18. 12. 2026. у 13:26",
+      "naslov": "Oglasio se FSS: Prazne tribine u Pazaru i milionska kazna za Zvezdu",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294770/fss-kaznio-crvenu-zvezdu-i-novi-pazar/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "18. 12. 2026. у 15:53",
       "slika": null
     }
   ]
