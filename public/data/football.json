@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-18T18:23:29.879040+00:00",
-  "azurirano_sr": "18. 12. 2026. у 19:23",
+  "azurirano": "2026-12-18T22:13:28.801220+00:00",
+  "azurirano_sr": "18. 12. 2026. у 23:13",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Fudbalska velesilo, ime ti je Lacio: Ima li još neko ko smatra da ne mogu do skudeta?",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/fudbalska-velesilo-ime-ti-je-lacio-ima-li-jos-neko-ko-smatra-da-ne-mogu-do-skudeta/561670",
+      "izvor": "Мозарт Спорт",
+      "datum": "18. 12. 2026. у 21:22",
+      "slika": null
+    },
     {
       "naslov": "Neće Srbin učiti Amere fudbalu: Roberto Martinez menja Poketina",
       "url": "https://www.mozzartsport.com/fudbal/vesti/nece-srbin-uciti-amere-fudbalu-roberto-martinez-menja-poketina/561654",
@@ -25,10 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "Endrik uzburkao Real i poslao signal Milanu: Želim da odem u januaru!",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/endrik-uzburkao-real-i-poslao-signal-milanu-zelim-da-odem-u-januaru/561621",
-      "izvor": "Мозарт Спорт",
-      "datum": "18. 12. 2026. у 10:57",
+      "naslov": "Fudbaleri Lacija ubedljivi protiv Frozinonea za nastavak niza bez poraza",
+      "url": "https://www.tanjug.rs/sport/fudbal/307697/fudbaleri-lacija-ubedljivi-protiv-frozinonea-za-nastavak-niza-bez-poraza/vest",
+      "izvor": "Танјуг",
+      "datum": "18. 12. 2026. у 20:35",
       "slika": null
     },
     {
@@ -53,10 +60,10 @@
       "slika": null
     },
     {
-      "naslov": "Terzić: Najteže je ponavljati dobre rezultate, posebna podrška treneru Rijeri",
-      "url": "https://www.tanjug.rs/sport/fudbal/307485/terzic-najteze-je-ponavljati-dobre-rezultate-posebna-podrska-treneru-rijeri/vest",
-      "izvor": "Танјуг",
-      "datum": "18. 12. 2026. у 00:32",
+      "naslov": "Zvezda pronašla defanzivca – može da pokrije čak četiri pozicije!",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294863/crvena-zvezda-zeli-matijasa-labordu-iz-vankuvera/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "18. 12. 2026. у 21:00",
       "slika": null
     },
     {
@@ -64,13 +71,6 @@
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294700/kejleb-zadi-seri-na-meti-partizana/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "18. 12. 2026. у 17:13",
-      "slika": null
-    },
-    {
-      "naslov": "Oglasio se FSS: Prazne tribine u Pazaru i milionska kazna za Zvezdu",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294770/fss-kaznio-crvenu-zvezdu-i-novi-pazar/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "18. 12. 2026. у 15:53",
       "slika": null
     }
   ]
