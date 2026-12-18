@@ -1,8 +1,29 @@
 {
-  "azurirano": "2026-12-18T07:01:15.624739+00:00",
-  "azurirano_sr": "18. 12. 2026. у 08:01",
+  "azurirano": "2026-12-18T13:43:08.105907+00:00",
+  "azurirano_sr": "18. 12. 2026. у 14:43",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Živopisna karijera puna uspona i padova – nigerijski sin postao miljenik Kurda",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/zivopisna-karijera-puna-uspona-i-padova-nigerijski-sin-postao-miljenik-kurda/561632",
+      "izvor": "Мозарт Спорт",
+      "datum": "18. 12. 2026. у 13:05",
+      "slika": null
+    },
+    {
+      "naslov": "Ono kad baš sve što može pođe po zlu...",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ono-kad-bas-sve-sto-moze-poe-po-zlu/561630",
+      "izvor": "Мозарт Спорт",
+      "datum": "18. 12. 2026. у 12:19",
+      "slika": null
+    },
+    {
+      "naslov": "Endrik uzburkao Real i poslao signal Milanu: Želim da odem u januaru!",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/endrik-uzburkao-real-i-poslao-signal-milanu-zelim-da-odem-u-januaru/561621",
+      "izvor": "Мозарт Спорт",
+      "datum": "18. 12. 2026. у 10:57",
+      "slika": null
+    },
     {
       "naslov": "Kup kralja nije bauk kad si Kraljevski klub: Kapiten Vini vodio Madriđane do rutinske pobede",
       "url": "https://www.mozzartsport.com/fudbal/vesti/kup-kralja-nije-bauk-kad-si-kraljevski-klub-kapiten-vini-vodio-madriane-do-rutinske-pobede/561595",
@@ -11,24 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "Nije to ni zla sreća ni fudbalska nepravda, to je, prosto, Hajduk - ispao na gol razliku devet minuta pre kraja",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/nije-to-ni-zla-sreca-ni-fudbalska-nepravda-to-je-prosto-hajduk-ispao-na-gol-razliku-devet-minuta-pre-kraja/561587",
-      "izvor": "Мозарт Спорт",
-      "datum": "18. 12. 2026. у 00:11",
-      "slika": null
-    },
-    {
-      "naslov": "Odlazak najvećeg fudbalskog mecene: Ditmar Hop vratio klubu akcije uz poklon od 70.000.000!",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/odlazak-najveceg-fudbalskog-mecene-ditmar-hop-vratio-klubu-akcije-uz-poklon-od-70000000/561588",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 21:31",
-      "slika": null
-    },
-    {
-      "naslov": "Srpski vezista nije zadovoljio nakon transfera od 500.000 evra",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/srpski-vezista-nije-zadovoljio-nakon-transfera-od-500000-evra/561585",
-      "izvor": "Мозарт Спорт",
-      "datum": "17. 12. 2026. у 21:13",
+      "naslov": "Fudbalski klub PAOK doniraće prihod od prodaje ulaznica za meč protiv AEL-a za Barič",
+      "url": "https://www.tanjug.rs/sport/fudbal/307548/fudbalski-klub-paok-donirace-prihod-od-prodaje-ulaznica-za-mec-protiv-ael-a-za-baric/vest",
+      "izvor": "Танјуг",
+      "datum": "18. 12. 2026. у 11:58",
       "slika": null
     },
     {
@@ -53,24 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Vladimir Lučić: Lepo je pobedom završiti polusezonu, pokazali smo kakva smo ekipa",
-      "url": "https://www.tanjug.rs/sport/fudbal/307474/vladimir-lucic-lepo-je-pobedom-zavrsiti-polusezonu-pokazali-smo-kakva-smo-ekipa/vest",
-      "izvor": "Танјуг",
-      "datum": "17. 12. 2026. у 23:32",
+      "naslov": "PAOK uplaćuje novac za Barič",
+      "url": "https://www.b92.net/sport/fudbal/vesti/294709/paok-donira-novac-za-baric/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "18. 12. 2026. у 13:39",
       "slika": null
     },
     {
-      "naslov": "Srbija ima novog selektora!",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294505/dragisa-zecevic-novi-selektor-zenske-reprezentacije-srbije/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "17. 12. 2026. у 18:37",
-      "slika": null
-    },
-    {
-      "naslov": "Loizu na izlaznim vratima Zvezde – Izraelci ga ne žele",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/294488/zvezda-zeli-da-se-resi-loizua-izraelci-ga-ne-zele-nazad/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "17. 12. 2026. у 17:55",
+      "naslov": "Novi udarac za Maroko: Senegal ostaje šampion Afrike, odbijena žalba zbog navodne veze arbitra sa rivalom",
+      "url": "https://www.b92.net/sport/fudbal/vesti/294719/saga-dobila-novi-epilog-senegal-ostaje-sampion-afrike-maroko-ponovo-porazen-na-sudu/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "18. 12. 2026. у 13:26",
       "slika": null
     }
   ]
