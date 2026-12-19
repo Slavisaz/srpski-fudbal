@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-19T17:12:44.157671+00:00",
-  "azurirano_sr": "19. 12. 2026. у 18:12",
+  "azurirano": "2026-12-19T20:15:09.564895+00:00",
+  "azurirano_sr": "19. 12. 2026. у 21:15",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Viljareal je predivan za gledanje, trauma iz Kupa je prošlost, Liga šampiona sve bliža (VIDEO)",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/viljareal-je-predivan-za-gledanje-trauma-iz-kupa-je-proslost-liga-sampiona-sve-bliza-video/561752",
+      "izvor": "Мозарт Спорт",
+      "datum": "19. 12. 2026. у 21:27",
+      "slika": null
+    },
     {
       "naslov": "Simao Pedro izabran za najboljeg mladog fudbalera Angole",
       "url": "https://www.mozzartsport.com/fudbal/vesti/simao-pedro-izabran-za-najboljeg-mladog-fudbalera-angole/561735",
@@ -25,10 +32,24 @@
       "slika": null
     },
     {
-      "naslov": "LUDI TIKET(-), subota, 1.560.657: Treća liga \"sruševac\" za Kruševac",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-subota-1560657-treca-liga-srusevac-za-krusevac/561707",
-      "izvor": "Мозарт Спорт",
-      "datum": "19. 12. 2026. у 09:51",
+      "naslov": "Fudbaleri Liverpula bolji od Totenhema, Gakpo dvostruki strelac",
+      "url": "https://www.tanjug.rs/sport/fudbal/307896/fudbaleri-liverpula-bolji-od-totenhema-gakpo-dvostruki-strelac/vest",
+      "izvor": "Танјуг",
+      "datum": "19. 12. 2026. у 20:26",
+      "slika": null
+    },
+    {
+      "naslov": "Remi fudbalera Milana i Koma u utakmici 16. kola Serije A",
+      "url": "https://www.tanjug.rs/sport/fudbal/307893/remi-fudbalera-milana-i-koma-u-utakmici-16-kola-serije-a/vest",
+      "izvor": "Танјуг",
+      "datum": "19. 12. 2026. у 20:02",
+      "slika": null
+    },
+    {
+      "naslov": "Dva gola Halanda za pobedu fudbalera Mančester Sitija protiv Hala",
+      "url": "https://www.tanjug.rs/sport/fudbal/307881/dva-gola-halanda-za-pobedu-fudbalera-mancester-sitija-protiv-hala/vest",
+      "izvor": "Танјуг",
+      "datum": "19. 12. 2026. у 18:04",
       "slika": null
     },
     {
@@ -39,38 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Ubedljiv trijumf fudbalera Intera protiv Lećea u 16. kolu Serije A",
-      "url": "https://www.tanjug.rs/sport/fudbal/307739/ubedljiv-trijumf-fudbalera-intera-protiv-lecea-u-16-kolu-serije-a/vest",
-      "izvor": "Танјуг",
-      "datum": "18. 12. 2026. у 23:27",
+      "naslov": "Francuzi u Humskoj – Partizan će razmisliti za četiri miliona evra",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295043/francuzi-zele-milana-vukotica-partizan-trazi-cetiri-miliona-evra/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "19. 12. 2026. у 17:47",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Bajerna pobedili Verder u 14. kolu Bundeslige",
-      "url": "https://www.tanjug.rs/sport/fudbal/307733/fudbaleri-bajerna-pobedili-verder-u-14-kolu-bundeslige/vest",
-      "izvor": "Танјуг",
-      "datum": "18. 12. 2026. у 23:06",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Lacija ubedljivi protiv Frozinonea za nastavak niza bez poraza",
-      "url": "https://www.tanjug.rs/sport/fudbal/307697/fudbaleri-lacija-ubedljivi-protiv-frozinonea-za-nastavak-niza-bez-poraza/vest",
-      "izvor": "Танјуг",
-      "datum": "18. 12. 2026. у 20:35",
-      "slika": null
-    },
-    {
-      "naslov": "Blagojević najavio povratak",
-      "url": "https://www.b92.net/sport/fudbal/vesti/294944/srdjan-blagojevic-bi-se-vratio-u-rusiju/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "19. 12. 2026. у 13:06",
-      "slika": null
-    },
-    {
-      "naslov": "Poćetinu već našli zamenu",
-      "url": "https://www.b92.net/sport/fudbal/vesti/294802/amerikanci-nasli-novog-selektora/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "19. 12. 2026. у 11:45",
+      "naslov": "Još jedan povratak u Humsku – nova šansa?",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295016/dimitrije-jankovic-se-vratio-u-partizan-posle-pozajmice-u-novom-pazaru/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "19. 12. 2026. у 15:54",
       "slika": null
     }
   ]
