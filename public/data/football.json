@@ -1,11 +1,18 @@
 {
-  "azurirano": "2026-12-19T20:15:09.564895+00:00",
-  "azurirano_sr": "19. 12. 2026. у 21:15",
+  "azurirano": "2026-12-19T23:02:47.038991+00:00",
+  "azurirano_sr": "20. 12. 2026. у 00:02",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Viljareal je predivan za gledanje, trauma iz Kupa je prošlost, Liga šampiona sve bliža (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/viljareal-je-predivan-za-gledanje-trauma-iz-kupa-je-proslost-liga-sampiona-sve-bliza-video/561752",
+      "naslov": "Pobeda života nad dijagnozom: Proteza u kuku? Dolazi PSŽ, moram da budem na terenu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/pobeda-zivota-nad-dijagnozom-proteza-u-kuku-dolazi-psz-moram-da-budem-na-terenu/561762",
+      "izvor": "Мозарт Спорт",
+      "datum": "19. 12. 2026. у 23:50",
+      "slika": null
+    },
+    {
+      "naslov": "Viljareal predivan za gledanje, trauma iz Kupa je prošlost, Liga šampiona sve bliža (VIDEO)",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/viljareal-predivan-za-gledanje-trauma-iz-kupa-je-proslost-liga-sampiona-sve-bliza-video/561752",
       "izvor": "Мозарт Спорт",
       "datum": "19. 12. 2026. у 21:27",
       "slika": null
@@ -25,10 +32,17 @@
       "slika": null
     },
     {
-      "naslov": "Ko udara na PSŽ? Farmer, vatrogasac, agent za nekretnine, pre hemoterapije obračun sa Svecima",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ko-udara-na-psz-farmer-vatrogasac-agent-za-nekretnine-pre-hemoterapije-obracun-sa-svecima/561717",
-      "izvor": "Мозарт Спорт",
-      "datum": "19. 12. 2026. у 12:57",
+      "naslov": "Rafinja je nezaustavljiv, fudbaleri Barselone sa igračem manje savladali Sosijedad",
+      "url": "https://www.tanjug.rs/sport/fudbal/307911/rafinja-je-nezaustavljiv-fudbaleri-barselone-sa-igracem-manje-savladali-sosijedad/vest",
+      "izvor": "Танјуг",
+      "datum": "19. 12. 2026. у 23:03",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaleri Juventusa ubedljivo savladali Romu u Rimu",
+      "url": "https://www.tanjug.rs/sport/fudbal/307907/fudbaleri-juventusa-ubedljivo-savladali-romu-u-rimu/vest",
+      "izvor": "Танјуг",
+      "datum": "19. 12. 2026. у 22:39",
       "slika": null
     },
     {
@@ -46,17 +60,10 @@
       "slika": null
     },
     {
-      "naslov": "Dva gola Halanda za pobedu fudbalera Mančester Sitija protiv Hala",
-      "url": "https://www.tanjug.rs/sport/fudbal/307881/dva-gola-halanda-za-pobedu-fudbalera-mancester-sitija-protiv-hala/vest",
-      "izvor": "Танјуг",
-      "datum": "19. 12. 2026. у 18:04",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Vankuvera Vajtkepsa osvojili titulu prvaka MLS lige prvi put u istoriji",
-      "url": "https://www.tanjug.rs/sport/fudbal/307778/fudbaleri-vankuvera-vajtkepsa-osvojili-titulu-prvaka-mls-lige-prvi-put-u-istoriji/vest",
-      "izvor": "Танјуг",
-      "datum": "19. 12. 2026. у 09:17",
+      "naslov": "Arnautović i Zvezda – januar mesec odluke",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295060/arnautovic-i-zvezda-januar-mesec-odluke/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "19. 12. 2026. у 21:48",
       "slika": null
     },
     {
@@ -64,13 +71,6 @@
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295043/francuzi-zele-milana-vukotica-partizan-trazi-cetiri-miliona-evra/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "19. 12. 2026. у 17:47",
-      "slika": null
-    },
-    {
-      "naslov": "Još jedan povratak u Humsku – nova šansa?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295016/dimitrije-jankovic-se-vratio-u-partizan-posle-pozajmice-u-novom-pazaru/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "19. 12. 2026. у 15:54",
       "slika": null
     }
   ]
