@@ -1,8 +1,29 @@
 {
-  "azurirano": "2026-12-19T06:17:41.626721+00:00",
-  "azurirano_sr": "19. 12. 2026. у 07:17",
+  "azurirano": "2026-12-19T12:23:22.854995+00:00",
+  "azurirano_sr": "19. 12. 2026. у 13:23",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Serija A – fudbalski luna park Evrope: Milan i Roma odgovaraju Laciju i Interu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/serija-a-fudbalski-luna-park-evrope-milan-i-roma-odgovaraju-laciju-i-interu/561723",
+      "izvor": "Мозарт Спорт",
+      "datum": "19. 12. 2026. у 14:01",
+      "slika": null
+    },
+    {
+      "naslov": "Ko udara na PSŽ? Farmer, vatrogasac, agent za nekretnine, pre hemoterapije obračun sa Svecima",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ko-udara-na-psz-farmer-vatrogasac-agent-za-nekretnine-pre-hemoterapije-obracun-sa-svecima/561717",
+      "izvor": "Мозарт Спорт",
+      "datum": "19. 12. 2026. у 12:57",
+      "slika": null
+    },
+    {
+      "naslov": "LUDI TIKET(-), subota, 1.560.657: Treća liga \"sruševac\" za Kruševac",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-subota-1560657-treca-liga-srusevac-za-krusevac/561707",
+      "izvor": "Мозарт Спорт",
+      "datum": "19. 12. 2026. у 09:51",
+      "slika": null
+    },
     {
       "naslov": "Nema kraja Nantovoj agoniji: Poniženi i u kupu, golman zabagovao kao u igrici (VIDEO)",
       "url": "https://www.mozzartsport.com/fudbal/vesti/nema-kraja-nantovoj-agoniji-ponizeni-i-u-kupu-golman-zabagovao-kao-u-igrici-video/561697",
@@ -11,24 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "Fudbalska velesilo, ime ti je Lacio: Ima li još neko ko smatra da ne mogu do skudeta?",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/fudbalska-velesilo-ime-ti-je-lacio-ima-li-jos-neko-ko-smatra-da-ne-mogu-do-skudeta/561670",
-      "izvor": "Мозарт Спорт",
-      "datum": "18. 12. 2026. у 21:22",
-      "slika": null
-    },
-    {
-      "naslov": "Neće Srbin učiti Amere fudbalu: Roberto Martinez menja Poketina",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/nece-srbin-uciti-amere-fudbalu-roberto-martinez-menja-poketina/561654",
-      "izvor": "Мозарт Спорт",
-      "datum": "18. 12. 2026. у 18:09",
-      "slika": null
-    },
-    {
-      "naslov": "Živopisna karijera puna uspona i padova – nigerijski sin postao miljenik Kurda",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/zivopisna-karijera-puna-uspona-i-padova-nigerijski-sin-postao-miljenik-kurda/561632",
-      "izvor": "Мозарт Спорт",
-      "datum": "18. 12. 2026. у 13:05",
+      "naslov": "Fudbaleri Vankuvera Vajtkepsa osvojili titulu prvaka MLS lige prvi put u istoriji",
+      "url": "https://www.tanjug.rs/sport/fudbal/307778/fudbaleri-vankuvera-vajtkepsa-osvojili-titulu-prvaka-mls-lige-prvi-put-u-istoriji/vest",
+      "izvor": "Танјуг",
+      "datum": "19. 12. 2026. у 09:17",
       "slika": null
     },
     {
@@ -53,24 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Vinko Marinović više nije trener fudbalera Borca iz Banjaluke",
-      "url": "https://www.tanjug.rs/sport/fudbal/307632/vinko-marinovic-vise-nije-trener-fudbalera-borca-iz-banjaluke/vest",
-      "izvor": "Танјуг",
-      "datum": "18. 12. 2026. у 16:32",
+      "naslov": "Blagojević najavio povratak",
+      "url": "https://www.b92.net/sport/fudbal/vesti/294944/srdjan-blagojevic-bi-se-vratio-u-rusiju/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "19. 12. 2026. у 13:06",
       "slika": null
     },
     {
-      "naslov": "Jokanović već pred otkazom: &quot;Čuo sam...&quot;",
-      "url": "https://www.b92.net/sport/fudbal/vesti/294819/jokanovic-vec-pred-otkazom-cuo-sam/vest",
+      "naslov": "Poćetinu već našli zamenu",
+      "url": "https://www.b92.net/sport/fudbal/vesti/294802/amerikanci-nasli-novog-selektora/vest",
       "izvor": "Б92 Фудбал",
-      "datum": "18. 12. 2026. у 18:17",
-      "slika": null
-    },
-    {
-      "naslov": "Svetsko prvenstvo na Netflixu",
-      "url": "https://www.b92.net/sport/fudbal/vesti/294647/netfliks-prenosi-mundijale-2030-i-2034-godine/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "18. 12. 2026. у 16:25",
+      "datum": "19. 12. 2026. у 11:45",
       "slika": null
     }
   ]
