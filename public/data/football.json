@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-18T22:13:28.801220+00:00",
-  "azurirano_sr": "18. 12. 2026. у 23:13",
+  "azurirano": "2026-12-19T01:16:26.731475+00:00",
+  "azurirano_sr": "19. 12. 2026. у 02:16",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Nema kraja Nantovoj agoniji: Poniženi i u kupu, golman zabagovao kao u igrici (VIDEO)",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/nema-kraja-nantovoj-agoniji-ponizeni-i-u-kupu-golman-zabagovao-kao-u-igrici-video/561697",
+      "izvor": "Мозарт Спорт",
+      "datum": "19. 12. 2026. у 00:39",
+      "slika": null
+    },
     {
       "naslov": "Fudbalska velesilo, ime ti je Lacio: Ima li još neko ko smatra da ne mogu do skudeta?",
       "url": "https://www.mozzartsport.com/fudbal/vesti/fudbalska-velesilo-ime-ti-je-lacio-ima-li-jos-neko-ko-smatra-da-ne-mogu-do-skudeta/561670",
@@ -25,10 +32,17 @@
       "slika": null
     },
     {
-      "naslov": "Ono kad baš sve što može pođe po zlu...",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ono-kad-bas-sve-sto-moze-poe-po-zlu/561630",
-      "izvor": "Мозарт Спорт",
-      "datum": "18. 12. 2026. у 12:19",
+      "naslov": "Ubedljiv trijumf fudbalera Intera protiv Lećea u 16. kolu Serije A",
+      "url": "https://www.tanjug.rs/sport/fudbal/307739/ubedljiv-trijumf-fudbalera-intera-protiv-lecea-u-16-kolu-serije-a/vest",
+      "izvor": "Танјуг",
+      "datum": "18. 12. 2026. у 23:27",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaleri Bajerna pobedili Verder u 14. kolu Bundeslige",
+      "url": "https://www.tanjug.rs/sport/fudbal/307733/fudbaleri-bajerna-pobedili-verder-u-14-kolu-bundeslige/vest",
+      "izvor": "Танјуг",
+      "datum": "18. 12. 2026. у 23:06",
       "slika": null
     },
     {
@@ -43,20 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/307632/vinko-marinovic-vise-nije-trener-fudbalera-borca-iz-banjaluke/vest",
       "izvor": "Танјуг",
       "datum": "18. 12. 2026. у 16:32",
-      "slika": null
-    },
-    {
-      "naslov": "Disciplinska komisija UEFA uslovno kaznila Olimpik iz Marseja izbacivanjem iz Evrope",
-      "url": "https://www.tanjug.rs/sport/fudbal/307630/disciplinska-komisija-uefa-uslovno-kaznila-olimpik-iz-marseja-izbacivanjem-iz-evrope/vest",
-      "izvor": "Танјуг",
-      "datum": "18. 12. 2026. у 16:14",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbalski klub PAOK doniraće prihod od prodaje ulaznica za meč protiv AEL-a za Barič",
-      "url": "https://www.tanjug.rs/sport/fudbal/307548/fudbalski-klub-paok-donirace-prihod-od-prodaje-ulaznica-za-mec-protiv-ael-a-za-baric/vest",
-      "izvor": "Танјуг",
-      "datum": "18. 12. 2026. у 11:58",
       "slika": null
     },
     {
