@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-19T12:23:22.854995+00:00",
-  "azurirano_sr": "19. 12. 2026. у 13:23",
+  "azurirano": "2026-12-19T17:12:44.157671+00:00",
+  "azurirano_sr": "19. 12. 2026. у 18:12",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Simao Pedro izabran za najboljeg mladog fudbalera Angole",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/simao-pedro-izabran-za-najboljeg-mladog-fudbalera-angole/561735",
+      "izvor": "Мозарт Спорт",
+      "datum": "19. 12. 2026. у 17:15",
+      "slika": null
+    },
     {
       "naslov": "Serija A – fudbalski luna park Evrope: Milan i Roma odgovaraju Laciju i Interu",
       "url": "https://www.mozzartsport.com/fudbal/vesti/serija-a-fudbalski-luna-park-evrope-milan-i-roma-odgovaraju-laciju-i-interu/561723",
@@ -22,13 +29,6 @@
       "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-subota-1560657-treca-liga-srusevac-za-krusevac/561707",
       "izvor": "Мозарт Спорт",
       "datum": "19. 12. 2026. у 09:51",
-      "slika": null
-    },
-    {
-      "naslov": "Nema kraja Nantovoj agoniji: Poniženi i u kupu, golman zabagovao kao u igrici (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/nema-kraja-nantovoj-agoniji-ponizeni-i-u-kupu-golman-zabagovao-kao-u-igrici-video/561697",
-      "izvor": "Мозарт Спорт",
-      "datum": "19. 12. 2026. у 00:39",
       "slika": null
     },
     {
