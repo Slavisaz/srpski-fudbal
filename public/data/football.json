@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-20T17:43:56.587651+00:00",
-  "azurirano_sr": "20. 12. 2026. у 18:43",
+  "azurirano": "2026-12-20T20:45:12.386251+00:00",
+  "azurirano_sr": "20. 12. 2026. у 21:45",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Ja sam Dušan Vlahović, i već sam suvlasnik istorijskog rekorda! Umem i da asistiram",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ja-sam-dusan-vlahovic-i-vec-sam-suvlasnik-istorijskog-rekorda-umem-i-da-asistiram/561824",
+      "izvor": "Мозарт Спорт",
+      "datum": "20. 12. 2026. у 19:56",
+      "slika": null
+    },
     {
       "naslov": "‘Najskuplja’ povreda sezone u Primeri: Simeone preživeo i bez napadača",
       "url": "https://www.mozzartsport.com/fudbal/vesti/najskuplja-povreda-sezone-u-primeri-simeone-preziveo-i-bez-napadaca/561819",
@@ -25,10 +32,24 @@
       "slika": null
     },
     {
-      "naslov": "Mohamed Salah donirao dres Prvoj iskri iz Bariča",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/mohamed-salah-donirao-dres-prvoj-iskri-iz-barica/561803",
-      "izvor": "Мозарт Спорт",
-      "datum": "20. 12. 2026. у 16:02",
+      "naslov": "Fernandeš: Nećemo da ispadnemo iz Premijer lige, izvući ćemo se iz ove situacije",
+      "url": "https://www.tanjug.rs/sport/fudbal/308085/fernandes-necemo-da-ispadnemo-iz-premijer-lige-izvuci-cemo-se-iz-ove-situacije/vest",
+      "izvor": "Танјуг",
+      "datum": "20. 12. 2026. у 21:01",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaleri Arsenala savladali Mančester junajted u Premijer ligi",
+      "url": "https://www.tanjug.rs/sport/fudbal/308069/fudbaleri-arsenala-savladali-mancester-junajted-u-premijer-ligi/vest",
+      "izvor": "Танјуг",
+      "datum": "20. 12. 2026. у 19:28",
+      "slika": null
+    },
+    {
+      "naslov": "Dušan Vlahović strelac i asistent u pobedi Bešiktaša protiv Rizea",
+      "url": "https://www.tanjug.rs/sport/fudbal/308065/dusan-vlahovic-strelac-i-asistent-u-pobedi-besiktasa-protiv-rizea/vest",
+      "izvor": "Танјуг",
+      "datum": "20. 12. 2026. у 19:06",
       "slika": null
     },
     {
@@ -39,38 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Brajtona pobedili Ipsvič, Notingem Forest nadigrao Everton u Premijer ligi",
-      "url": "https://www.tanjug.rs/sport/fudbal/308042/fudbaleri-brajtona-pobedili-ipsvic-notingem-forest-nadigrao-everton-u-premijer-ligi/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 17:04",
+      "naslov": "Vlahović hara Turskom! VIDEO",
+      "url": "https://www.b92.net/sport/fudbal/vesti/295258/vlahovic-hara-turskom-video/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "20. 12. 2026. у 19:00",
       "slika": null
     },
     {
-      "naslov": "Navaro: Cilj bio da pobedimo FMP, ali i da podelimo minutažu i odmorimo neke igrače",
-      "url": "https://www.tanjug.rs/sport/fudbal/308030/navaro-cilj-bio-da-pobedimo-fmp-ali-i-da-podelimo-minutazu-i-odmorimo-neke-igrace/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 15:57",
-      "slika": null
-    },
-    {
-      "naslov": "Srpski fudbaler Dušan Tadić strelac za NEK u pobedi nad Den Hagom",
-      "url": "https://www.tanjug.rs/sport/fudbal/308010/srpski-fudbaler-dusan-tadic-strelac-za-nek-u-pobedi-nad-den-hagom/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 14:20",
-      "slika": null
-    },
-    {
-      "naslov": "Hram fudbala slavi 75. rođendan – Partizan poziva navijače u Humsku",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295228/stadion-partizana-slavi-rodjendan/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "20. 12. 2026. у 16:42",
-      "slika": null
-    },
-    {
-      "naslov": "FIFA presudila – Zvezda mora da plati 4.000 evra",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295229/zvezda-mora-da-plati-opari-4000-evra/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "20. 12. 2026. у 16:39",
+      "naslov": "Kapiten Gruzije na meti Partizana",
+      "url": "https://www.b92.net/sport/fudbal/vesti/295257/lasa-dvali-mogao-bi-da-pojaca-partizan/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "20. 12. 2026. у 18:47",
       "slika": null
     }
   ]
