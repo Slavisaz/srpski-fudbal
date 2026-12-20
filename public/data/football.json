@@ -1,6 +1,6 @@
 {
-  "azurirano": "2026-12-20T20:45:12.386251+00:00",
-  "azurirano_sr": "20. 12. 2026. у 21:45",
+  "azurirano": "2026-12-20T23:52:42.284220+00:00",
+  "azurirano_sr": "21. 12. 2026. у 00:52",
   "vesti_24h": 10,
   "vesti": [
     {
@@ -32,6 +32,27 @@
       "slika": null
     },
     {
+      "naslov": "Fudbaleri madridskog Reala kao gosti pobedili Deportivo u La Ligi",
+      "url": "https://www.tanjug.rs/sport/fudbal/308105/fudbaleri-madridskog-reala-kao-gosti-pobedili-deportivo-u-la-ligi/vest",
+      "izvor": "Танјуг",
+      "datum": "20. 12. 2026. у 23:04",
+      "slika": null
+    },
+    {
+      "naslov": "Remi fudbalera Atalante i Napolija u Seriji A",
+      "url": "https://www.tanjug.rs/sport/fudbal/308101/remi-fudbalera-atalante-i-napolija-u-seriji-a/vest",
+      "izvor": "Танјуг",
+      "datum": "20. 12. 2026. у 22:46",
+      "slika": null
+    },
+    {
+      "naslov": "Geri O'Nil nije više trener fudbalera Ipsviča",
+      "url": "https://www.tanjug.rs/sport/fudbal/308093/geri-onil-nije-vise-trener-fudbalera-ipsvica/vest",
+      "izvor": "Танјуг",
+      "datum": "20. 12. 2026. у 21:56",
+      "slika": null
+    },
+    {
       "naslov": "Fernandeš: Nećemo da ispadnemo iz Premijer lige, izvući ćemo se iz ove situacije",
       "url": "https://www.tanjug.rs/sport/fudbal/308085/fernandes-necemo-da-ispadnemo-iz-premijer-lige-izvuci-cemo-se-iz-ove-situacije/vest",
       "izvor": "Танјуг",
@@ -39,38 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Arsenala savladali Mančester junajted u Premijer ligi",
-      "url": "https://www.tanjug.rs/sport/fudbal/308069/fudbaleri-arsenala-savladali-mancester-junajted-u-premijer-ligi/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 19:28",
+      "naslov": "Hram fudbala slavi 75. rođendan – Partizan poziva navijače u Humsku",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295228/stadion-partizana-slavi-rodjendan/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "20. 12. 2026. у 16:42",
       "slika": null
     },
     {
-      "naslov": "Dušan Vlahović strelac i asistent u pobedi Bešiktaša protiv Rizea",
-      "url": "https://www.tanjug.rs/sport/fudbal/308065/dusan-vlahovic-strelac-i-asistent-u-pobedi-besiktasa-protiv-rizea/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 19:06",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Frajburga u 90+4. minutu do pobede protiv Štutgarta u Bundesligi",
-      "url": "https://www.tanjug.rs/sport/fudbal/308046/fudbaleri-frajburga-u-904-minutu-do-pobede-protiv-stutgarta-u-bundesligi/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 17:36",
-      "slika": null
-    },
-    {
-      "naslov": "Vlahović hara Turskom! VIDEO",
-      "url": "https://www.b92.net/sport/fudbal/vesti/295258/vlahovic-hara-turskom-video/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "20. 12. 2026. у 19:00",
-      "slika": null
-    },
-    {
-      "naslov": "Kapiten Gruzije na meti Partizana",
-      "url": "https://www.b92.net/sport/fudbal/vesti/295257/lasa-dvali-mogao-bi-da-pojaca-partizan/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "20. 12. 2026. у 18:47",
+      "naslov": "FIFA presudila – Zvezda mora da plati 4.000 evra",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295229/zvezda-mora-da-plati-opari-4000-evra/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "20. 12. 2026. у 16:39",
       "slika": null
     }
   ]
