@@ -1,8 +1,22 @@
 {
-  "azurirano": "2026-12-21T02:44:45.428341+00:00",
-  "azurirano_sr": "21. 12. 2026. у 03:44",
+  "azurirano": "2026-12-21T09:42:42.059416+00:00",
+  "azurirano_sr": "21. 12. 2026. у 10:42",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Bombonjera se oprostila od Apača: Tevez u Maradoninom dresu, Mesijev het-trik i Bufonove lekcije Palermu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/bombonjera-se-oprostila-od-apaca-tevez-u-maradoninom-dresu-mesijev-hettrik-i-bufonove-lekcije-palermu/561852",
+      "izvor": "Мозарт Спорт",
+      "datum": "21. 12. 2026. у 10:07",
+      "slika": null
+    },
+    {
+      "naslov": "NAJAVA DANA (ponedeljak, 21. decembar): Dosta fudbala za početak radne nedelje",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-ponedeljak-21-decembar-dosta-fudbala-za-pocetak-radne-nedelje/561780",
+      "izvor": "Мозарт Спорт",
+      "datum": "21. 12. 2026. у 09:21",
+      "slika": null
+    },
     {
       "naslov": "Ja sam Dušan Vlahović, i već sam suvlasnik istorijskog rekorda! Umem i da asistiram",
       "url": "https://www.mozzartsport.com/fudbal/vesti/ja-sam-dusan-vlahovic-i-vec-sam-suvlasnik-istorijskog-rekorda-umem-i-da-asistiram/561824",
@@ -15,20 +29,6 @@
       "url": "https://www.mozzartsport.com/fudbal/vesti/najskuplja-povreda-sezone-u-primeri-simeone-preziveo-i-bez-napadaca/561819",
       "izvor": "Мозарт Спорт",
       "datum": "20. 12. 2026. у 19:06",
-      "slika": null
-    },
-    {
-      "naslov": "Otpaci sa svih strana sveta su fudbalska družina koja se ludo zabavlja u Seriji A",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/otpaci-sa-svih-strana-sveta-su-fudbalska-druzina-koja-se-ludo-zabavlja-u-seriji-a/561816",
-      "izvor": "Мозарт Спорт",
-      "datum": "20. 12. 2026. у 18:37",
-      "slika": null
-    },
-    {
-      "naslov": "Nismo se tako dogovorili: Nekad sjajna, a sad najgora Malaga od postanka kluba",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/nismo-se-tako-dogovorili-nekad-sjajna-a-sad-najgora-malaga-od-postanka-kluba/561810",
-      "izvor": "Мозарт Спорт",
-      "datum": "20. 12. 2026. у 17:04",
       "slika": null
     },
     {
@@ -60,17 +60,24 @@
       "slika": null
     },
     {
-      "naslov": "&quot;Srpski&quot; AEK posustaje – PAO je nedodirljiv",
-      "url": "https://www.b92.net/sport/fudbal/vesti/295283/srpski-aek-posustaje-pao-je-nedodirljiv/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "20. 12. 2026. у 23:25",
+      "naslov": "Hram fudbala slavi 75. rođendan – Partizan poziva navijače u Humsku",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295228/stadion-partizana-slavi-rodjendan/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "20. 12. 2026. у 16:42",
       "slika": null
     },
     {
-      "naslov": "Vlahović hara Turskom! VIDEO",
-      "url": "https://www.b92.net/sport/fudbal/vesti/295258/vlahovic-hara-turskom-video/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "20. 12. 2026. у 19:00",
+      "naslov": "FIFA presudila – Zvezda mora da plati 4.000 evra",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295229/zvezda-mora-da-plati-opari-4000-evra/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "20. 12. 2026. у 16:39",
+      "slika": null
+    },
+    {
+      "naslov": "Mohamed Salah i Stefan Savić u akciji za Barič",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295124/humanitarna-akcija-za-dres-mohameda-salaha-za-pomoc-fk-prva-iskra-baric/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "20. 12. 2026. у 09:47",
       "slika": null
     }
   ]
