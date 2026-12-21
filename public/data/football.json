@@ -1,34 +1,55 @@
 {
-  "azurirano": "2026-12-21T09:42:42.059416+00:00",
-  "azurirano_sr": "21. 12. 2026. у 10:42",
+  "azurirano": "2026-12-21T19:27:30.292041+00:00",
+  "azurirano_sr": "21. 12. 2026. у 20:27",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Bombonjera se oprostila od Apača: Tevez u Maradoninom dresu, Mesijev het-trik i Bufonove lekcije Palermu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/bombonjera-se-oprostila-od-apaca-tevez-u-maradoninom-dresu-mesijev-hettrik-i-bufonove-lekcije-palermu/561852",
+      "naslov": "Gospodski potez Reala: Rodrigu stradao ligament kolena, ne igra devet meseci, ali sprema se novi ugovor",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/gospodski-potez-reala-rodrigu-stradao-ligament-kolena-ne-igra-devet-meseci-ali-sprema-se-novi-ugovor/561905",
       "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 10:07",
+      "datum": "21. 12. 2026. у 20:49",
       "slika": null
     },
     {
-      "naslov": "NAJAVA DANA (ponedeljak, 21. decembar): Dosta fudbala za početak radne nedelje",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-ponedeljak-21-decembar-dosta-fudbala-za-pocetak-radne-nedelje/561780",
+      "naslov": "Maurisio, radi posao, nateraj ih da igraju kako treba, a na leto krećemo u rekonstrukciju",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/maurisio-radi-posao-nateraj-ih-da-igraju-kako-treba-a-na-leto-krecemo-u-rekonstrukciju/561895",
       "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 09:21",
+      "datum": "21. 12. 2026. у 18:04",
       "slika": null
     },
     {
-      "naslov": "Ja sam Dušan Vlahović, i već sam suvlasnik istorijskog rekorda! Umem i da asistiram",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ja-sam-dusan-vlahovic-i-vec-sam-suvlasnik-istorijskog-rekorda-umem-i-da-asistiram/561824",
+      "naslov": "Čelsi i Bajern naciljali Kvaracheliju, ali mlađeg",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/celsi-i-bajern-naciljali-kvaracheliju-ali-mlaeg/561891",
       "izvor": "Мозарт Спорт",
-      "datum": "20. 12. 2026. у 19:56",
+      "datum": "21. 12. 2026. у 17:26",
       "slika": null
     },
     {
-      "naslov": "‘Najskuplja’ povreda sezone u Primeri: Simeone preživeo i bez napadača",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najskuplja-povreda-sezone-u-primeri-simeone-preziveo-i-bez-napadaca/561819",
+      "naslov": "Možda previše igra GTA? Cigan razočaran Mirčetićem",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/mozda-previse-igra-gta-cigan-razocaran-mirceticem/561862",
       "izvor": "Мозарт Спорт",
-      "datum": "20. 12. 2026. у 19:06",
+      "datum": "21. 12. 2026. у 11:47",
+      "slika": null
+    },
+    {
+      "naslov": "Robin Peter novi trener fudbalera Šturma iz Graca",
+      "url": "https://www.tanjug.rs/sport/fudbal/308376/robin-peter-novi-trener-fudbalera-sturma-iz-graca/vest",
+      "izvor": "Танјуг",
+      "datum": "21. 12. 2026. у 19:28",
+      "slika": null
+    },
+    {
+      "naslov": "Roberto Martinez novi selektor fudbalske reprezentacije SAD",
+      "url": "https://www.tanjug.rs/sport/fudbal/308319/roberto-martinez-novi-selektor-fudbalske-reprezentacije-sad/vest",
+      "izvor": "Танјуг",
+      "datum": "21. 12. 2026. у 15:50",
+      "slika": null
+    },
+    {
+      "naslov": "Srpski trener Željko Obradović biće primljen u FIBA \"Kuću slavnih\"",
+      "url": "https://www.tanjug.rs/sport/fudbal/308250/srpski-trener-zeljko-obradovic-bice-primljen-u-fiba-kucu-slavnih/vest",
+      "izvor": "Танјуг",
+      "datum": "21. 12. 2026. у 13:00",
       "slika": null
     },
     {
@@ -39,45 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Remi fudbalera Atalante i Napolija u Seriji A",
-      "url": "https://www.tanjug.rs/sport/fudbal/308101/remi-fudbalera-atalante-i-napolija-u-seriji-a/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 22:46",
-      "slika": null
-    },
-    {
-      "naslov": "Geri O'Nil nije više trener fudbalera Ipsviča",
-      "url": "https://www.tanjug.rs/sport/fudbal/308093/geri-onil-nije-vise-trener-fudbalera-ipsvica/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 21:56",
-      "slika": null
-    },
-    {
-      "naslov": "Fernandeš: Nećemo da ispadnemo iz Premijer lige, izvući ćemo se iz ove situacije",
-      "url": "https://www.tanjug.rs/sport/fudbal/308085/fernandes-necemo-da-ispadnemo-iz-premijer-lige-izvuci-cemo-se-iz-ove-situacije/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 21:01",
-      "slika": null
-    },
-    {
-      "naslov": "Hram fudbala slavi 75. rođendan – Partizan poziva navijače u Humsku",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295228/stadion-partizana-slavi-rodjendan/vest",
+      "naslov": "&quot;Zbog Kokovića sam se vratio u Srbiju&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295475/milos-pantovic-o-saradnji-sa-radomirom-kokovicem/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "20. 12. 2026. у 16:42",
+      "datum": "21. 12. 2026. у 19:30",
       "slika": null
     },
     {
-      "naslov": "FIFA presudila – Zvezda mora da plati 4.000 evra",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295229/zvezda-mora-da-plati-opari-4000-evra/vest",
+      "naslov": "Austrijanci &quot;otpisali&quot; Arnautovića",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295492/rapid-odustao-od-marka-arnautovica/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "20. 12. 2026. у 16:39",
-      "slika": null
-    },
-    {
-      "naslov": "Mohamed Salah i Stefan Savić u akciji za Barič",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295124/humanitarna-akcija-za-dres-mohameda-salaha-za-pomoc-fk-prva-iskra-baric/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "20. 12. 2026. у 09:47",
+      "datum": "21. 12. 2026. у 16:45",
       "slika": null
     }
   ]
