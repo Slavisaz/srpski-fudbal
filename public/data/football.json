@@ -1,62 +1,76 @@
 {
-  "azurirano": "2026-12-22T07:57:05.367440+00:00",
-  "azurirano_sr": "22. 12. 2026. у 08:57",
-  "vesti_24h": 8,
+  "azurirano": "2026-12-22T15:29:15.571835+00:00",
+  "azurirano_sr": "22. 12. 2026. у 16:29",
+  "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Gol mašine u crno-belom: Živković prvi strelac i asistent Grčke, Vlahović drugi u Turskoj",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/gol-masine-u-crnobelom-zivkovic-prvi-strelac-i-asistent-grcke-vlahovic-drugi-u-turskoj/561928",
+      "naslov": "Vučinić o povratku Ivanića u Crnu Goru: Džaba sve ako želje nema",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/vucinic-o-povratku-ivanica-u-crnu-goru-dzaba-sve-ako-zelje-nema/561950",
       "izvor": "Мозарт Спорт",
-      "datum": "22. 12. 2026. у 09:40",
+      "datum": "22. 12. 2026. у 14:18",
       "slika": null
     },
     {
-      "naslov": "Zec hita ka Marakani: Zvezda dogovorila još jednog novajliju",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/zec-hita-ka-marakani-zvezda-dogovorila-jos-jednog-novajliju/561917",
+      "naslov": "Bellator Stirpe - tri žiga na srcu i trijumf nad fudbalskim ludilom",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/bellator-stirpe-tri-ziga-na-srcu-i-trijumf-nad-fudbalskim-ludilom/561946",
       "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 23:24",
+      "datum": "22. 12. 2026. у 13:38",
       "slika": null
     },
     {
-      "naslov": "To nije čovek, nego lovac bombarder: Pavlidis liga za sebe, ovo je viđeno samo dvaput u ovom veku",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/to-nije-covek-nego-lovac-bombarder-pavlidis-liga-za-sebe-ovo-je-vieno-samo-dvaput-u-ovom-veku/561912",
+      "naslov": "Nije samo Junajted u kanalu: Čelsi je naivan i nezreo, a Vila im je održala školicu fudbala",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/nije-samo-junajted-u-kanalu-celsi-je-naivan-i-nezreo-a-vila-im-je-odrzala-skolicu-fudbala/561943",
       "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 22:43",
+      "datum": "22. 12. 2026. у 12:50",
       "slika": null
     },
     {
-      "naslov": "Trabzon izveo jači tim od onog u Beogradu i opet izgubio (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/trabzon-izveo-jaci-tim-od-onog-u-beogradu-i-opet-izgubio-video/561907",
+      "naslov": "Svet naopačke: Lacio možda nema kvalitetnije igrače, ali ima bolji tim od Intera",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/svet-naopacke-lacio-mozda-nema-kvalitetnije-igrace-ali-ima-bolji-tim-od-intera/561941",
       "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 21:27",
+      "datum": "22. 12. 2026. у 12:35",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Atletik Bilbaa preokretom do pobede protiv Betisa u španskom prvenstvu",
-      "url": "https://www.tanjug.rs/sport/fudbal/308407/fudbaleri-atletik-bilbaa-preokretom-do-pobede-protiv-betisa-u-spanskom-prvenstvu/vest",
+      "naslov": "Navaro: Baskonija je u odličnoj formi, meč će biti težak, potrebni su nam navijači",
+      "url": "https://www.tanjug.rs/sport/fudbal/308552/navaro-baskonija-je-u-odlicnoj-formi-mec-ce-biti-tezak-potrebni-su-nam-navijaci/vest",
       "izvor": "Танјуг",
-      "datum": "21. 12. 2026. у 23:11",
+      "datum": "22. 12. 2026. у 14:04",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Aston Vile bolji od Čelsija, Alison dvostruki strelac",
-      "url": "https://www.tanjug.rs/sport/fudbal/308404/fudbaleri-aston-vile-bolji-od-celsija-alison-dvostruki-strelac/vest",
+      "naslov": "Fudbalski savez Srbije predstavio novi sajt",
+      "url": "https://www.tanjug.rs/sport/fudbal/308529/fudbalski-savez-srbije-predstavio-novi-sajt/vest",
       "izvor": "Танјуг",
-      "datum": "21. 12. 2026. у 23:02",
+      "datum": "22. 12. 2026. у 13:20",
       "slika": null
     },
     {
-      "naslov": "Đenaro Gatuzo uoči Superkupa Italije protiv Intera: Ovakve utakmice donose poseban adrenalin",
-      "url": "https://www.tanjug.rs/sport/fudbal/308393/denaro-gatuzo-uoci-superkupa-italije-protiv-intera-ovakve-utakmice-donose-poseban-adrenalin/vest",
+      "naslov": "FK Partizan: Odložena rekonstrukcija stadiona u Humskoj planirana za Evropsko prvenstvo mladih",
+      "url": "https://www.tanjug.rs/sport/fudbal/308504/fk-partizan-odlozena-rekonstrukcija-stadiona-u-humskoj-planirana-za-evropsko-prvenstvo-mladih/vest",
       "izvor": "Танјуг",
-      "datum": "21. 12. 2026. у 21:31",
+      "datum": "22. 12. 2026. у 12:23",
       "slika": null
     },
     {
-      "naslov": "Robin Peter novi trener fudbalera Šturma iz Graca",
-      "url": "https://www.tanjug.rs/sport/fudbal/308376/robin-peter-novi-trener-fudbalera-sturma-iz-graca/vest",
+      "naslov": "Brazilski fudbaler Nejmar potpisao novi ugovor sa Santosom",
+      "url": "https://www.tanjug.rs/sport/fudbal/308477/brazilski-fudbaler-nejmar-potpisao-novi-ugovor-sa-santosom/vest",
       "izvor": "Танјуг",
-      "datum": "21. 12. 2026. у 19:28",
+      "datum": "22. 12. 2026. у 10:58",
+      "slika": null
+    },
+    {
+      "naslov": "Milioni na stolu, a Terzić kaže – ne",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295775/terzic-otkrio-stav-zvezde-o-kostovu-ne-razmislja-se-o-prodaji/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "22. 12. 2026. у 14:41",
+      "slika": null
+    },
+    {
+      "naslov": "&quot;Ne mogu tatini sinovi da nam dovode trenere&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295671/tomislav-sivic-uvesti-licence-funkcionerima-ne-moze-tatin-sin-da-bira-trenere/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "22. 12. 2026. у 12:52",
       "slika": null
     }
   ]
