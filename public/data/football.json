@@ -1,8 +1,29 @@
 {
-  "azurirano": "2026-12-21T19:27:30.292041+00:00",
-  "azurirano_sr": "21. 12. 2026. у 20:27",
+  "azurirano": "2026-12-22T01:42:04.030978+00:00",
+  "azurirano_sr": "22. 12. 2026. у 02:42",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Zec hita ka Marakani: Zvezda dogovorila još jednog novajliju",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/zec-hita-ka-marakani-zvezda-dogovorila-jos-jednog-novajliju/561917",
+      "izvor": "Мозарт Спорт",
+      "datum": "21. 12. 2026. у 23:24",
+      "slika": null
+    },
+    {
+      "naslov": "To nije čovek, nego lovac bombarder: Pavlidis liga za sebe, ovo je viđeno samo dvaput u ovom veku",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/to-nije-covek-nego-lovac-bombarder-pavlidis-liga-za-sebe-ovo-je-vieno-samo-dvaput-u-ovom-veku/561912",
+      "izvor": "Мозарт Спорт",
+      "datum": "21. 12. 2026. у 22:43",
+      "slika": null
+    },
+    {
+      "naslov": "Trabzon izveo jači tim od onog u Beogradu i opet izgubio (VIDEO)",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/trabzon-izveo-jaci-tim-od-onog-u-beogradu-i-opet-izgubio-video/561907",
+      "izvor": "Мозарт Спорт",
+      "datum": "21. 12. 2026. у 21:27",
+      "slika": null
+    },
     {
       "naslov": "Gospodski potez Reala: Rodrigu stradao ligament kolena, ne igra devet meseci, ali sprema se novi ugovor",
       "url": "https://www.mozzartsport.com/fudbal/vesti/gospodski-potez-reala-rodrigu-stradao-ligament-kolena-ne-igra-devet-meseci-ali-sprema-se-novi-ugovor/561905",
@@ -11,24 +32,24 @@
       "slika": null
     },
     {
-      "naslov": "Maurisio, radi posao, nateraj ih da igraju kako treba, a na leto krećemo u rekonstrukciju",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/maurisio-radi-posao-nateraj-ih-da-igraju-kako-treba-a-na-leto-krecemo-u-rekonstrukciju/561895",
-      "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 18:04",
+      "naslov": "Fudbaleri Atletik Bilbaa preokretom do pobede protiv Betisa u španskom prvenstvu",
+      "url": "https://www.tanjug.rs/sport/fudbal/308407/fudbaleri-atletik-bilbaa-preokretom-do-pobede-protiv-betisa-u-spanskom-prvenstvu/vest",
+      "izvor": "Танјуг",
+      "datum": "21. 12. 2026. у 23:11",
       "slika": null
     },
     {
-      "naslov": "Čelsi i Bajern naciljali Kvaracheliju, ali mlađeg",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/celsi-i-bajern-naciljali-kvaracheliju-ali-mlaeg/561891",
-      "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 17:26",
+      "naslov": "Fudbaleri Aston Vile bolji od Čelsija, Alison dvostruki strelac",
+      "url": "https://www.tanjug.rs/sport/fudbal/308404/fudbaleri-aston-vile-bolji-od-celsija-alison-dvostruki-strelac/vest",
+      "izvor": "Танјуг",
+      "datum": "21. 12. 2026. у 23:02",
       "slika": null
     },
     {
-      "naslov": "Možda previše igra GTA? Cigan razočaran Mirčetićem",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/mozda-previse-igra-gta-cigan-razocaran-mirceticem/561862",
-      "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 11:47",
+      "naslov": "Đenaro Gatuzo uoči Superkupa Italije protiv Intera: Ovakve utakmice donose poseban adrenalin",
+      "url": "https://www.tanjug.rs/sport/fudbal/308393/denaro-gatuzo-uoci-superkupa-italije-protiv-intera-ovakve-utakmice-donose-poseban-adrenalin/vest",
+      "izvor": "Танјуг",
+      "datum": "21. 12. 2026. у 21:31",
       "slika": null
     },
     {
@@ -39,38 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Roberto Martinez novi selektor fudbalske reprezentacije SAD",
-      "url": "https://www.tanjug.rs/sport/fudbal/308319/roberto-martinez-novi-selektor-fudbalske-reprezentacije-sad/vest",
-      "izvor": "Танјуг",
-      "datum": "21. 12. 2026. у 15:50",
+      "naslov": "&quot;Mirčetić možda previše igra GTA?&quot;",
+      "url": "https://www.b92.net/sport/fudbal/vesti/295484/poljaci-razocarani-bogdanom-mirceticem/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "21. 12. 2026. у 23:35",
       "slika": null
     },
     {
-      "naslov": "Srpski trener Željko Obradović biće primljen u FIBA \"Kuću slavnih\"",
-      "url": "https://www.tanjug.rs/sport/fudbal/308250/srpski-trener-zeljko-obradovic-bice-primljen-u-fiba-kucu-slavnih/vest",
-      "izvor": "Танјуг",
-      "datum": "21. 12. 2026. у 13:00",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri madridskog Reala kao gosti pobedili Deportivo u La Ligi",
-      "url": "https://www.tanjug.rs/sport/fudbal/308105/fudbaleri-madridskog-reala-kao-gosti-pobedili-deportivo-u-la-ligi/vest",
-      "izvor": "Танјуг",
-      "datum": "20. 12. 2026. у 23:04",
-      "slika": null
-    },
-    {
-      "naslov": "&quot;Zbog Kokovića sam se vratio u Srbiju&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295475/milos-pantovic-o-saradnji-sa-radomirom-kokovicem/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "21. 12. 2026. у 19:30",
-      "slika": null
-    },
-    {
-      "naslov": "Austrijanci &quot;otpisali&quot; Arnautovića",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295492/rapid-odustao-od-marka-arnautovica/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "21. 12. 2026. у 16:45",
+      "naslov": "Jokanoviću već sprema &quot;šut karta&quot; – pronađena i zamena?",
+      "url": "https://www.b92.net/sport/fudbal/vesti/295524/kristijan-ajhner-menja-jokanovica-na-klupi-bazela/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "21. 12. 2026. у 20:30",
       "slika": null
     }
   ]
