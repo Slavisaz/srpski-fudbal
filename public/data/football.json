@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-22T01:42:04.030978+00:00",
-  "azurirano_sr": "22. 12. 2026. у 02:42",
-  "vesti_24h": 10,
+  "azurirano": "2026-12-22T07:57:05.367440+00:00",
+  "azurirano_sr": "22. 12. 2026. у 08:57",
+  "vesti_24h": 8,
   "vesti": [
+    {
+      "naslov": "Gol mašine u crno-belom: Živković prvi strelac i asistent Grčke, Vlahović drugi u Turskoj",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/gol-masine-u-crnobelom-zivkovic-prvi-strelac-i-asistent-grcke-vlahovic-drugi-u-turskoj/561928",
+      "izvor": "Мозарт Спорт",
+      "datum": "22. 12. 2026. у 09:40",
+      "slika": null
+    },
     {
       "naslov": "Zec hita ka Marakani: Zvezda dogovorila još jednog novajliju",
       "url": "https://www.mozzartsport.com/fudbal/vesti/zec-hita-ka-marakani-zvezda-dogovorila-jos-jednog-novajliju/561917",
@@ -22,13 +29,6 @@
       "url": "https://www.mozzartsport.com/fudbal/vesti/trabzon-izveo-jaci-tim-od-onog-u-beogradu-i-opet-izgubio-video/561907",
       "izvor": "Мозарт Спорт",
       "datum": "21. 12. 2026. у 21:27",
-      "slika": null
-    },
-    {
-      "naslov": "Gospodski potez Reala: Rodrigu stradao ligament kolena, ne igra devet meseci, ali sprema se novi ugovor",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/gospodski-potez-reala-rodrigu-stradao-ligament-kolena-ne-igra-devet-meseci-ali-sprema-se-novi-ugovor/561905",
-      "izvor": "Мозарт Спорт",
-      "datum": "21. 12. 2026. у 20:49",
       "slika": null
     },
     {
@@ -57,20 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/308376/robin-peter-novi-trener-fudbalera-sturma-iz-graca/vest",
       "izvor": "Танјуг",
       "datum": "21. 12. 2026. у 19:28",
-      "slika": null
-    },
-    {
-      "naslov": "&quot;Mirčetić možda previše igra GTA?&quot;",
-      "url": "https://www.b92.net/sport/fudbal/vesti/295484/poljaci-razocarani-bogdanom-mirceticem/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "21. 12. 2026. у 23:35",
-      "slika": null
-    },
-    {
-      "naslov": "Jokanoviću već sprema &quot;šut karta&quot; – pronađena i zamena?",
-      "url": "https://www.b92.net/sport/fudbal/vesti/295524/kristijan-ajhner-menja-jokanovica-na-klupi-bazela/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "21. 12. 2026. у 20:30",
       "slika": null
     }
   ]
