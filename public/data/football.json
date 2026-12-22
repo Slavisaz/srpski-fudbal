@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-22T15:29:15.571835+00:00",
-  "azurirano_sr": "22. 12. 2026. у 16:29",
+  "azurirano": "2026-12-22T20:58:23.486470+00:00",
+  "azurirano_sr": "22. 12. 2026. у 21:58",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "De Blekere o uvodnim mesecima u srpskom fudbalu: Suđenje na dobrom putu, uživa veliko poštovanje",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/de-blekere-o-uvodnim-mesecima-u-srpskom-fudbalu-suenje-na-dobrom-putu-uziva-veliko-postovanje/561963",
+      "izvor": "Мозарт Спорт",
+      "datum": "22. 12. 2026. у 18:05",
+      "slika": null
+    },
     {
       "naslov": "Vučinić o povratku Ivanića u Crnu Goru: Džaba sve ako želje nema",
       "url": "https://www.mozzartsport.com/fudbal/vesti/vucinic-o-povratku-ivanica-u-crnu-goru-dzaba-sve-ako-zelje-nema/561950",
@@ -25,10 +32,17 @@
       "slika": null
     },
     {
-      "naslov": "Svet naopačke: Lacio možda nema kvalitetnije igrače, ali ima bolji tim od Intera",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/svet-naopacke-lacio-mozda-nema-kvalitetnije-igrace-ali-ima-bolji-tim-od-intera/561941",
-      "izvor": "Мозарт Спорт",
-      "datum": "22. 12. 2026. у 12:35",
+      "naslov": "Nikola Krstović treću godinu zaredom najbolji fudbaler Crne Gore",
+      "url": "https://www.tanjug.rs/sport/fudbal/308697/nikola-krstovic-trecu-godinu-zaredom-najbolji-fudbaler-crne-gore/vest",
+      "izvor": "Танјуг",
+      "datum": "22. 12. 2026. у 20:56",
+      "slika": null
+    },
+    {
+      "naslov": "De Blekere: Srpsko suđenje na veoma dobrom putu, uživa veliko poštovanje UEFA i FIFA",
+      "url": "https://www.tanjug.rs/sport/fudbal/308649/de-blekere-srpsko-sudenje-na-veoma-dobrom-putu-uziva-veliko-postovanje-uefa-i-fifa/vest",
+      "izvor": "Танјуг",
+      "datum": "22. 12. 2026. у 17:42",
       "slika": null
     },
     {
@@ -46,31 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "FK Partizan: Odložena rekonstrukcija stadiona u Humskoj planirana za Evropsko prvenstvo mladih",
-      "url": "https://www.tanjug.rs/sport/fudbal/308504/fk-partizan-odlozena-rekonstrukcija-stadiona-u-humskoj-planirana-za-evropsko-prvenstvo-mladih/vest",
-      "izvor": "Танјуг",
-      "datum": "22. 12. 2026. у 12:23",
-      "slika": null
-    },
-    {
-      "naslov": "Brazilski fudbaler Nejmar potpisao novi ugovor sa Santosom",
-      "url": "https://www.tanjug.rs/sport/fudbal/308477/brazilski-fudbaler-nejmar-potpisao-novi-ugovor-sa-santosom/vest",
-      "izvor": "Танјуг",
-      "datum": "22. 12. 2026. у 10:58",
-      "slika": null
-    },
-    {
-      "naslov": "Milioni na stolu, a Terzić kaže – ne",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295775/terzic-otkrio-stav-zvezde-o-kostovu-ne-razmislja-se-o-prodaji/vest",
+      "naslov": "Mimović debitovao – Zvezda može dobro da zaradi",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295890/mimovic-donosi-zvezdi-dva-miliona-evra/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "22. 12. 2026. у 14:41",
+      "datum": "22. 12. 2026. у 20:40",
       "slika": null
     },
     {
-      "naslov": "&quot;Ne mogu tatini sinovi da nam dovode trenere&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295671/tomislav-sivic-uvesti-licence-funkcionerima-ne-moze-tatin-sin-da-bira-trenere/vest",
+      "naslov": "De Bleker: &quot;Srpsko suđenje je u dobrim rukama&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295823/frenk-de-bleker-sumirao-prvih-sest-meseci-na-celu-sudijske-komisije-fss/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "22. 12. 2026. у 12:52",
+      "datum": "22. 12. 2026. у 19:22",
       "slika": null
     }
   ]
