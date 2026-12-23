@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-23T01:00:26.057350+00:00",
-  "azurirano_sr": "23. 12. 2026. у 02:00",
+  "azurirano": "2026-12-23T06:57:13.021358+00:00",
+  "azurirano_sr": "23. 12. 2026. у 07:57",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "NAJAVA DANA (sreda, 23. decembar): Zvezda protiv raspucanih Španaca, Kristijano traži revanš u Superkupu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-sreda-23-decembar-zvezda-protiv-raspucanih-spanaca-kristijano-trazi-revans-u-superkupu/561990",
+      "izvor": "Мозарт Спорт",
+      "datum": "23. 12. 2026. у 07:03",
+      "slika": null
+    },
     {
       "naslov": "Kako je krenulo, osvojiće sve! Lacio uzeo Superkup nasred Meace",
       "url": "https://www.mozzartsport.com/fudbal/vesti/kako-je-krenulo-osvojice-sve-lacio-uzeo-superkup-nasred-meace/561989",
@@ -22,13 +29,6 @@
       "url": "https://www.mozzartsport.com/fudbal/vesti/de-blekere-o-uvodnim-mesecima-u-srpskom-fudbalu-suenje-na-dobrom-putu-uziva-veliko-postovanje/561963",
       "izvor": "Мозарт Спорт",
       "datum": "22. 12. 2026. у 18:05",
-      "slika": null
-    },
-    {
-      "naslov": "Vučinić o povratku Ivanića u Crnu Goru: Džaba sve ako želje nema",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/vucinic-o-povratku-ivanica-u-crnu-goru-dzaba-sve-ako-zelje-nema/561950",
-      "izvor": "Мозарт Спорт",
-      "datum": "22. 12. 2026. у 14:18",
       "slika": null
     },
     {
@@ -60,17 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Mimović debitovao – Zvezda može dobro da zaradi",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295890/mimovic-donosi-zvezdi-dva-miliona-evra/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "22. 12. 2026. у 20:40",
+      "naslov": "Lacio zadao strašan udarac Interu – odneo sa &quot;Meace&quot; veliki trofej!",
+      "url": "https://www.b92.net/sport/fudbal/vesti/295917/superkup-italije-2026-inter-lacio-12-izvestaj/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "22. 12. 2026. у 22:56",
       "slika": null
     },
     {
-      "naslov": "De Bleker: &quot;Srpsko suđenje je u dobrim rukama&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/295823/frenk-de-bleker-sumirao-prvih-sest-meseci-na-celu-sudijske-komisije-fss/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "22. 12. 2026. у 19:22",
+      "naslov": "Selektor o statusu Ivanića: &quot;Mora da ima jednu stvar – zove se želja&quot;",
+      "url": "https://www.b92.net/sport/fudbal/vesti/295752/mirko-vucinic-ivanic-mora-da-zeli-da-se-vrati-u-reprezentaciju/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "22. 12. 2026. у 20:53",
       "slika": null
     }
   ]
