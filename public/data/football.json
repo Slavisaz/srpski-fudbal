@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-23T20:07:57.757388+00:00",
-  "azurirano_sr": "23. 12. 2026. у 21:07",
+  "azurirano": "2026-12-24T00:12:01.418891+00:00",
+  "azurirano_sr": "24. 12. 2026. у 01:12",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Nikolić: Borićemo se do kraja, ali potrebna su nam dva-tri pojačanja",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/nikolic-boricemo-se-do-kraja-ali-potrebna-su-nam-dvatri-pojacanja/562068",
+      "izvor": "Мозарт Спорт",
+      "datum": "23. 12. 2026. у 23:46",
+      "slika": null
+    },
     {
       "naslov": "Piksi hoće Lukića, cena je 3.000.000 evra",
       "url": "https://www.mozzartsport.com/fudbal/vesti/piksi-hoce-lukica-cena-je-3000000-evra/562033",
@@ -22,13 +29,6 @@
       "url": "https://www.mozzartsport.com/fudbal/vesti/partizanov-skupoceni-promasaj-je-promasaj-i-u-ceskoj-moze-da-ide/562025",
       "izvor": "Мозарт Спорт",
       "datum": "23. 12. 2026. у 14:16",
-      "slika": null
-    },
-    {
-      "naslov": "Rasim Ljajić: Mnogi su hteli da iskoriste političke promene, neki ih zloupotrebljavaju",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/rasim-ljajic-mnogi-su-hteli-da-iskoriste-politicke-promene-neki-ih-zloupotrebljavaju/562010",
-      "izvor": "Мозарт Спорт",
-      "datum": "23. 12. 2026. у 11:27",
       "slika": null
     },
     {
@@ -60,17 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Zvezda rešila da obori transfer rekord?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296176/zuriko-davitasvili-na-meti-crvene-zvezde/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "23. 12. 2026. у 17:57",
+      "naslov": "Nikolić preživeo dramu u Pireju – AEK u finišu šokirao Olimpijakos",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296218/aek-remizirao-sa-olimpijakosom/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "23. 12. 2026. у 21:02",
       "slika": null
     },
     {
-      "naslov": "Važan potpis na Marakani: &quot;Neverovatan osećaj, živim svoj san&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296160/matej-strika-produzio-ugovor-sa-crvenom-zvezdom-do-2029-godine/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "23. 12. 2026. у 17:00",
+      "naslov": "Osam utakmica, osam golova – Živković nastavio golgetersku rapsodiju",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296198/andrija-zivkovic-ponovo-postigao-gol-za-paok/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "23. 12. 2026. у 19:40",
       "slika": null
     }
   ]
