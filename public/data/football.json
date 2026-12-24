@@ -1,34 +1,48 @@
 {
-  "azurirano": "2026-12-24T19:30:49.237774+00:00",
-  "azurirano_sr": "24. 12. 2026. у 20:30",
+  "azurirano": "2026-12-24T23:41:29.940195+00:00",
+  "azurirano_sr": "25. 12. 2026. у 00:41",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Tabela na kojoj je Crvena zvezda za petama Barseloni, a njoj za vrat duva DInamo Zagreb",
+      "naslov": "Bešiktaš i Trabzon lako sa trećeligašima, het-trik Rašice za 17 minuta (VIDEO)",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/besiktas-i-trabzon-lako-sa-treceligasima-hettrik-rasice-za-17-minuta-video/562133",
+      "izvor": "Мозарт Спорт",
+      "datum": "24. 12. 2026. у 23:01",
+      "slika": null
+    },
+    {
+      "naslov": "Sent Etjen kupuje Mihaila Ivanovića, Vojvodina čeka 1.800.000 evra",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/sent-etjen-kupuje-mihaila-ivanovica-vojvodina-ceka-1800000-evra/562132",
+      "izvor": "Мозарт Спорт",
+      "datum": "24. 12. 2026. у 22:34",
+      "slika": null
+    },
+    {
+      "naslov": "Što je Lacio među timovima, on je među fudbalerima",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/sto-je-lacio-meu-timovima-on-je-meu-fudbalerima/562128",
+      "izvor": "Мозарт Спорт",
+      "datum": "24. 12. 2026. у 21:25",
+      "slika": null
+    },
+    {
+      "naslov": "Tabela na kojoj je Crvena zvezda za petama Barseloni, a njoj za vrat duva Dinamo Zagreb",
       "url": "https://www.mozzartsport.com/fudbal/vesti/tabela-na-kojoj-je-crvena-zvezda-za-petama-barseloni-a-njoj-za-vrat-duva-dinamo-zagreb/562126",
       "izvor": "Мозарт Спорт",
       "datum": "24. 12. 2026. у 20:55",
       "slika": null
     },
     {
-      "naslov": "Partizanovom šmekeru i šarmeru, umesto epitafa",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/partizanovom-smekeru-i-sarmeru-umesto-epitafa/562116",
-      "izvor": "Мозарт Спорт",
-      "datum": "24. 12. 2026. у 19:53",
+      "naslov": "Sporting odbio ponudu Evertona od 45 miliona evra za Luisa Suareza",
+      "url": "https://www.tanjug.rs/sport/fudbal/309305/sporting-odbio-ponudu-evertona-od-45-miliona-evra-za-luisa-suareza/vest",
+      "izvor": "Танјуг",
+      "datum": "24. 12. 2026. у 23:32",
       "slika": null
     },
     {
-      "naslov": "Bub-bum David Petrović: Volej srpskog defanzivca obradovao Miloša Milojevića (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/bubbum-david-petrovic-volej-srpskog-defanzivca-obradovao-milosa-milojevica-video/562122",
-      "izvor": "Мозарт Спорт",
-      "datum": "24. 12. 2026. у 19:26",
-      "slika": null
-    },
-    {
-      "naslov": "Najngolan: Grešio sam, ali nikoga nisam povredio, baš me briga šta ljudi pričaju o meni",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najngolan-gresio-sam-ali-nikoga-nisam-povredio-bas-me-briga-sta-ljudi-pricaju-o-meni/562113",
-      "izvor": "Мозарт Спорт",
-      "datum": "24. 12. 2026. у 16:32",
+      "naslov": "Rafinja: Želim da osvojim sve trofeje sa Barselonom",
+      "url": "https://www.tanjug.rs/sport/fudbal/309296/rafinja-zelim-da-osvojim-sve-trofeje-sa-barselonom/vest",
+      "izvor": "Танјуг",
+      "datum": "24. 12. 2026. у 22:47",
       "slika": null
     },
     {
@@ -43,20 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/309233/stanislav-karasi-bio-sam-vrhunski-fudbaler-u-svakom-pogledu/vest",
       "izvor": "Танјуг",
       "datum": "24. 12. 2026. у 18:17",
-      "slika": null
-    },
-    {
-      "naslov": "Real Madrid nudi produženje ugovora engleskom fudbaleru Džudu Belingemu",
-      "url": "https://www.tanjug.rs/sport/fudbal/309230/real-madrid-nudi-produzenje-ugovora-engleskom-fudbaleru-dzudu-belingemu/vest",
-      "izvor": "Танјуг",
-      "datum": "24. 12. 2026. у 17:26",
-      "slika": null
-    },
-    {
-      "naslov": "Preminuo Borivoje Đorđević, bivši fudbaler Partizana i reprezentacije Jugoslavije",
-      "url": "https://www.tanjug.rs/sport/fudbal/309170/preminuo-borivoje-dordevic-bivsi-fudbaler-partizana-i-reprezentacije-jugoslavije/vest",
-      "izvor": "Танјуг",
-      "datum": "24. 12. 2026. у 15:32",
       "slika": null
     },
     {
