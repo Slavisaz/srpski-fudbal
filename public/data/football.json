@@ -1,8 +1,22 @@
 {
-  "azurirano": "2026-12-24T05:58:28.554363+00:00",
-  "azurirano_sr": "24. 12. 2026. у 06:58",
+  "azurirano": "2026-12-24T13:14:10.525711+00:00",
+  "azurirano_sr": "24. 12. 2026. у 14:14",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Bešiktaš intenzivirao \"operaciju Milenković\"",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/besiktas-intenzivirao-operaciju-milenkovic/562086",
+      "izvor": "Мозарт Спорт",
+      "datum": "24. 12. 2026. у 10:40",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbal od A do Z: Prvo inteligencija, posle taktika; prvo teniske loptice i pesak, posle milioni",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/fudbal-od-a-do-z-prvo-inteligencija-posle-taktika-prvo-teniske-loptice-i-pesak-posle-milioni/562030",
+      "izvor": "Мозарт Спорт",
+      "datum": "24. 12. 2026. у 09:11",
+      "slika": null
+    },
     {
       "naslov": "Nikolić: Borićemo se do kraja, ali potrebna su nam dva-tri pojačanja",
       "url": "https://www.mozzartsport.com/fudbal/vesti/nikolic-boricemo-se-do-kraja-ali-potrebna-su-nam-dvatri-pojacanja/562068",
@@ -15,20 +29,6 @@
       "url": "https://www.mozzartsport.com/fudbal/vesti/piksi-hoce-lukica-cena-je-3000000-evra/562033",
       "izvor": "Мозарт Спорт",
       "datum": "23. 12. 2026. у 15:59",
-      "slika": null
-    },
-    {
-      "naslov": "Toni vs Ronaldo, trofej na talonu, ali i bitka za rekorde",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/toni-vs-ronaldo-trofej-na-talonu-ali-i-bitka-za-rekorde/562027",
-      "izvor": "Мозарт Спорт",
-      "datum": "23. 12. 2026. у 14:22",
-      "slika": null
-    },
-    {
-      "naslov": "Partizanov skupoceni promašaj je promašaj i u Češkoj: Može da ide",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/partizanov-skupoceni-promasaj-je-promasaj-i-u-ceskoj-moze-da-ide/562025",
-      "izvor": "Мозарт Спорт",
-      "datum": "23. 12. 2026. у 14:16",
       "slika": null
     },
     {
@@ -60,17 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Zvezda rešila da obori transfer rekord?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296176/zuriko-davitasvili-na-meti-crvene-zvezde/vest",
+      "naslov": "Česi definitivno hoće Zvezdinog fudbalera, ali im se jedna stvar nikako ne dopada",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296398/transfer-badza-iz-zvezde-u-spartu-pod-znakom-pitanja-zbog-plate-od-60000-evra/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "23. 12. 2026. у 17:57",
+      "datum": "24. 12. 2026. у 13:32",
       "slika": null
     },
     {
-      "naslov": "Važan potpis na Marakani: &quot;Neverovatan osećaj, živim svoj san&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296160/matej-strika-produzio-ugovor-sa-crvenom-zvezdom-do-2029-godine/vest",
+      "naslov": "Zvezdi se spremaju dva miliona evra?!",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296391/zvezda-moze-da-zaradi-2000000-evra-od-transfera-tiknizjana-u-kristal-palas/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "23. 12. 2026. у 17:00",
+      "datum": "24. 12. 2026. у 12:54",
       "slika": null
     }
   ]
