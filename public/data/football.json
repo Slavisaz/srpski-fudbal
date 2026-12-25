@@ -1,8 +1,22 @@
 {
-  "azurirano": "2026-12-25T17:24:49.224584+00:00",
-  "azurirano_sr": "25. 12. 2026. у 18:24",
+  "azurirano": "2026-12-25T22:00:11.307238+00:00",
+  "azurirano_sr": "25. 12. 2026. у 23:00",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "FSS ima žuti karton, može li kao Grčka?",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/fss-ima-zuti-karton-moze-li-kao-grcka/562185",
+      "izvor": "Мозарт Спорт",
+      "datum": "25. 12. 2026. у 23:46",
+      "slika": null
+    },
+    {
+      "naslov": "Pravo niotkuda: Dragiša Binić kandidat za predsednika FSS",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/pravo-niotkuda-dragisa-binic-kandidat-za-predsednika-fss/562183",
+      "izvor": "Мозарт Спорт",
+      "datum": "25. 12. 2026. у 22:44",
+      "slika": null
+    },
     {
       "naslov": "Bankrotirao nekadašnji rumunski prvoligaš",
       "url": "https://www.mozzartsport.com/fudbal/vesti/bankrotirao-nekadasnji-rumunski-prvoligas/562171",
@@ -18,24 +32,45 @@
       "slika": null
     },
     {
-      "naslov": "Nova afera srpskog kralja transfera: Ko je kome ukrao najveći transfer u istoriji Premijer lige",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/nova-afera-srpskog-kralja-transfera-ko-je-kome-ukrao-najveci-transfer-u-istoriji-premijer-lige/562163",
-      "izvor": "Мозарт Спорт",
-      "datum": "25. 12. 2026. у 14:19",
-      "slika": null
-    },
-    {
-      "naslov": "Bešiktaš i Trabzon lako sa trećeligašima, het-trik Rašice za 17 minuta (VIDEO)",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/besiktas-i-trabzon-lako-sa-treceligasima-hettrik-rasice-za-17-minuta-video/562133",
-      "izvor": "Мозарт Спорт",
-      "datum": "24. 12. 2026. у 23:01",
-      "slika": null
-    },
-    {
       "naslov": "Sporting odbio ponudu Evertona od 45 miliona evra za Luisa Suareza",
       "url": "https://www.tanjug.rs/sport/fudbal/309305/sporting-odbio-ponudu-evertona-od-45-miliona-evra-za-luisa-suareza/vest",
       "izvor": "Танјуг",
       "datum": "24. 12. 2026. у 23:32",
+      "slika": null
+    },
+    {
+      "naslov": "UEFA upozorila FSS: &quot;Ako ne bude izbora, preuzimamo upravljanje!&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296829/herbert-hibel-ispred-uefa-upozorio-fss-pred-izborni-proces/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "25. 12. 2026. у 21:33",
+      "slika": null
+    },
+    {
+      "naslov": "Miriše na dve velike prodaje Partizana",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296823/ima-interesovanja-za-nikolu-simica-i-dembu-seka-iz-partizana/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "25. 12. 2026. у 21:05",
+      "slika": null
+    },
+    {
+      "naslov": "Dragiša Binić želi da vodi srpski fudbal",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296810/dragisa-binic-najavio-kandidaturu-za-predsednika-fudbalskog-saveza-srbije/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "25. 12. 2026. у 19:40",
+      "slika": null
+    },
+    {
+      "naslov": "Eden Azar: &quot;Nisam za isti sto sa Mesijem i Ronaldom&quot;",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296830/eden-azar-saljivo-o-kristijanu-ronaldu-i-lionelu-mesiju/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "25. 12. 2026. у 22:45",
+      "slika": null
+    },
+    {
+      "naslov": "Pukla Tikva u Izraelu – navijači prekinuli meč, jurili svoje igrače posle blamaže",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296818/pukla-tikva-u-izraelu-navijaci-prekinuli-mec-jurili-svoje-igrace-posle-blamaze/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "25. 12. 2026. у 20:27",
       "slika": null
     },
     {
@@ -50,27 +85,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/309252/arsenal-ponovo-zainteresovan-za-vinisijusa/vest",
       "izvor": "Танјуг",
       "datum": "24. 12. 2026. у 19:02",
-      "slika": null
-    },
-    {
-      "naslov": "&quot;Unećemo u Partizan 70 miliona evra!&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296768/igor-simeunovic-najavljuje-ivana-golca-za-predsednika-fk-partizan/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "25. 12. 2026. у 16:15",
-      "slika": null
-    },
-    {
-      "naslov": "Zvezda se rastaje sa još jednim skupocenim pojačanjem",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296562/loizus-loizu-napusta-crvenu-zvezdu/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "25. 12. 2026. у 08:12",
-      "slika": null
-    },
-    {
-      "naslov": "Dinamo diže ulog za Kostova",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296472/dinamo-moskva-podigla-ponudu-za-vasilija-kostova/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "24. 12. 2026. у 19:29",
       "slika": null
     },
     {
