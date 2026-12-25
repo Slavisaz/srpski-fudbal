@@ -1,34 +1,34 @@
 {
-  "azurirano": "2026-12-25T10:50:39.312750+00:00",
-  "azurirano_sr": "25. 12. 2026. у 11:50",
+  "azurirano": "2026-12-25T17:24:49.224584+00:00",
+  "azurirano_sr": "25. 12. 2026. у 18:24",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Bankrotirao nekadašnji rumunski prvoligaš",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/bankrotirao-nekadasnji-rumunski-prvoligas/562171",
+      "izvor": "Мозарт Спорт",
+      "datum": "25. 12. 2026. у 17:02",
+      "slika": null
+    },
+    {
+      "naslov": "Ivan Golac: Fudbaler Partizana ne sme da ide za manje od 25.000.000 evra",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ivan-golac-fudbaler-partizana-ne-sme-da-ide-za-manje-od-25000000-evra/562167",
+      "izvor": "Мозарт Спорт",
+      "datum": "25. 12. 2026. у 15:13",
+      "slika": null
+    },
+    {
+      "naslov": "Nova afera srpskog kralja transfera: Ko je kome ukrao najveći transfer u istoriji Premijer lige",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/nova-afera-srpskog-kralja-transfera-ko-je-kome-ukrao-najveci-transfer-u-istoriji-premijer-lige/562163",
+      "izvor": "Мозарт Спорт",
+      "datum": "25. 12. 2026. у 14:19",
+      "slika": null
+    },
     {
       "naslov": "Bešiktaš i Trabzon lako sa trećeligašima, het-trik Rašice za 17 minuta (VIDEO)",
       "url": "https://www.mozzartsport.com/fudbal/vesti/besiktas-i-trabzon-lako-sa-treceligasima-hettrik-rasice-za-17-minuta-video/562133",
       "izvor": "Мозарт Спорт",
       "datum": "24. 12. 2026. у 23:01",
-      "slika": null
-    },
-    {
-      "naslov": "Sent Etjen kupuje Mihaila Ivanovića, Vojvodina čeka 1.800.000 evra",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/sent-etjen-kupuje-mihaila-ivanovica-vojvodina-ceka-1800000-evra/562132",
-      "izvor": "Мозарт Спорт",
-      "datum": "24. 12. 2026. у 22:34",
-      "slika": null
-    },
-    {
-      "naslov": "Što je Lacio među timovima, on je među fudbalerima",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/sto-je-lacio-meu-timovima-on-je-meu-fudbalerima/562128",
-      "izvor": "Мозарт Спорт",
-      "datum": "24. 12. 2026. у 21:25",
-      "slika": null
-    },
-    {
-      "naslov": "Tabela na kojoj je Crvena zvezda za petama Barseloni, a njoj za vrat duva Dinamo Zagreb",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/tabela-na-kojoj-je-crvena-zvezda-za-petama-barseloni-a-njoj-za-vrat-duva-dinamo-zagreb/562126",
-      "izvor": "Мозарт Спорт",
-      "datum": "24. 12. 2026. у 20:55",
       "slika": null
     },
     {
@@ -53,10 +53,10 @@
       "slika": null
     },
     {
-      "naslov": "Stanislav Karasi: Bio sam vrhunski fudbaler u svakom pogledu",
-      "url": "https://www.tanjug.rs/sport/fudbal/309233/stanislav-karasi-bio-sam-vrhunski-fudbaler-u-svakom-pogledu/vest",
-      "izvor": "Танјуг",
-      "datum": "24. 12. 2026. у 18:17",
+      "naslov": "&quot;Unećemo u Partizan 70 miliona evra!&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296768/igor-simeunovic-najavljuje-ivana-golca-za-predsednika-fk-partizan/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "25. 12. 2026. у 16:15",
       "slika": null
     },
     {
@@ -71,6 +71,13 @@
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296472/dinamo-moskva-podigla-ponudu-za-vasilija-kostova/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "24. 12. 2026. у 19:29",
+      "slika": null
+    },
+    {
+      "naslov": "Stanislav Karasi: Bio sam vrhunski fudbaler u svakom pogledu",
+      "url": "https://www.tanjug.rs/sport/fudbal/309233/stanislav-karasi-bio-sam-vrhunski-fudbaler-u-svakom-pogledu/vest",
+      "izvor": "Танјуг",
+      "datum": "24. 12. 2026. у 18:17",
       "slika": null
     }
   ]
