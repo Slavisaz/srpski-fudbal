@@ -1,6 +1,6 @@
 {
-  "azurirano": "2026-12-25T03:22:15.624527+00:00",
-  "azurirano_sr": "25. 12. 2026. у 04:22",
+  "azurirano": "2026-12-25T10:50:39.312750+00:00",
+  "azurirano_sr": "25. 12. 2026. у 11:50",
   "vesti_24h": 10,
   "vesti": [
     {
@@ -60,17 +60,17 @@
       "slika": null
     },
     {
+      "naslov": "Zvezda se rastaje sa još jednim skupocenim pojačanjem",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296562/loizus-loizu-napusta-crvenu-zvezdu/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "25. 12. 2026. у 08:12",
+      "slika": null
+    },
+    {
       "naslov": "Dinamo diže ulog za Kostova",
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296472/dinamo-moskva-podigla-ponudu-za-vasilija-kostova/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "24. 12. 2026. у 19:29",
-      "slika": null
-    },
-    {
-      "naslov": "Zvezda se rastaje sa igračem koji je letos plaćen 3.000.000 evra",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296470/kristijan-balov-napusta-zvezdu-bugarin-ide-na-pozajmicu-u-ofk-beograd/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "24. 12. 2026. у 16:28",
       "slika": null
     }
   ]
