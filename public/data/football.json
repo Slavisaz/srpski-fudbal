@@ -1,8 +1,29 @@
 {
-  "azurirano": "2026-12-26T08:30:20.553546+00:00",
-  "azurirano_sr": "26. 12. 2026. у 09:30",
-  "vesti_24h": 7,
+  "azurirano": "2026-12-26T15:07:06.952191+00:00",
+  "azurirano_sr": "26. 12. 2026. у 16:07",
+  "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Pre dve godine branio za Zvezdu u Ligi šampiona, sada je blizu ispadanja u drugu ligu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/pre-dve-godine-branio-za-zvezdu-u-ligi-sampiona-sada-je-blizu-ispadanja-u-drugu-ligu/562212",
+      "izvor": "Мозарт Спорт",
+      "datum": "26. 12. 2026. у 14:08",
+      "slika": null
+    },
+    {
+      "naslov": "Mitrović: Fudbal je moja strast, želim da osvojim što više trofeja",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/mitrovic-fudbal-je-moja-strast-zelim-da-osvojim-sto-vise-trofeja/562208",
+      "izvor": "Мозарт Спорт",
+      "datum": "26. 12. 2026. у 12:39",
+      "slika": null
+    },
+    {
+      "naslov": "Pogon definitivno kreće po Mimovića",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/pogon-definitivno-krece-po-mimovica/562206",
+      "izvor": "Мозарт Спорт",
+      "datum": "26. 12. 2026. у 12:09",
+      "slika": null
+    },
     {
       "naslov": "NAJAVA DANA (subota, 26. decembar): Praznici (ni)su gotovi, fudbal se slavi u postojbini uz Mozzart Relax",
       "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-subota-26-decembar-praznici-nisu-gotovi-fudbal-se-slavi-u-postojbini-uz-mozzart-relax/562168",
@@ -11,45 +32,45 @@
       "slika": null
     },
     {
-      "naslov": "FSS ima žuti karton, može li kao Grčka?",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/fss-ima-zuti-karton-moze-li-kao-grcka/562185",
-      "izvor": "Мозарт Спорт",
-      "datum": "25. 12. 2026. у 23:46",
+      "naslov": "Fudbaleri Aston Vile pobedili Lids u Premijer ligi",
+      "url": "https://www.tanjug.rs/sport/fudbal/309670/fudbaleri-aston-vile-pobedili-lids-u-premijer-ligi/vest",
+      "izvor": "Танјуг",
+      "datum": "26. 12. 2026. у 15:25",
       "slika": null
     },
     {
-      "naslov": "Pravo niotkuda: Dragiša Binić kandidat za predsednika FSS",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/pravo-niotkuda-dragisa-binic-kandidat-za-predsednika-fss/562183",
-      "izvor": "Мозарт Спорт",
-      "datum": "25. 12. 2026. у 22:44",
+      "naslov": "Holandski stručnjak Paskal Jensen novi trener fudbalera Fejenorda",
+      "url": "https://www.tanjug.rs/sport/fudbal/309674/holandski-strucnjak-paskal-jensen-novi-trener-fudbalera-fejenorda/vest",
+      "izvor": "Танјуг",
+      "datum": "26. 12. 2026. у 15:15",
       "slika": null
     },
     {
-      "naslov": "Bankrotirao nekadašnji rumunski prvoligaš",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/bankrotirao-nekadasnji-rumunski-prvoligas/562171",
-      "izvor": "Мозарт Спорт",
-      "datum": "25. 12. 2026. у 17:02",
+      "naslov": "Italijanski stručnjak Valter Macari nije više trener fudbalera grčkog Iraklisa",
+      "url": "https://www.tanjug.rs/sport/fudbal/309631/italijanski-strucnjak-valter-macari-nije-vise-trener-fudbalera-grckog-iraklisa/vest",
+      "izvor": "Танјуг",
+      "datum": "26. 12. 2026. у 12:10",
       "slika": null
     },
     {
-      "naslov": "Saša Ilić potpisuje u subotu",
-      "url": "https://www.b92.net/sport/fudbal/vesti/296841/sasa-ilic-u-subotu-potpisuje-za-atromitos/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "25. 12. 2026. у 23:15",
+      "naslov": "Rade Bogdanović: &quot;Ne želim u FSS&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296934/rade-bogdanovic-o-mogucnosti-da-udje-u-fudbalski-savez-srbije/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "26. 12. 2026. у 13:40",
       "slika": null
     },
     {
-      "naslov": "Eden Azar: &quot;Nisam za isti sto sa Mesijem i Ronaldom&quot;",
-      "url": "https://www.b92.net/sport/fudbal/vesti/296830/eden-azar-saljivo-o-kristijanu-ronaldu-i-lionelu-mesiju/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "25. 12. 2026. у 22:45",
+      "naslov": "Selektor Srbije otkrio recept: &quot;Oduzeli smo igračima telefone&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296894/igor-matic-o-receptu-uspeha-u17-selekcije-srbije-na-mundijalitu-u-kataru/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "26. 12. 2026. у 10:55",
       "slika": null
     },
     {
-      "naslov": "Pukla Tikva u Izraelu – navijači prekinuli meč, jurili svoje igrače posle blamaže",
-      "url": "https://www.b92.net/sport/fudbal/vesti/296818/pukla-tikva-u-izraelu-navijaci-prekinuli-mec-jurili-svoje-igrace-posle-blamaze/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "25. 12. 2026. у 20:27",
+      "naslov": "B92.sport intervju – Petar Stanić: &quot;Zvezdu nikada ne isključujem kao opciju&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296719/b92sport-intervju-petar-stanic-o-ludogorecu-zvezdi-paunovicu-i-srbiji/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "26. 12. 2026. у 10:40",
       "slika": null
     },
     {
@@ -57,27 +78,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/309305/sporting-odbio-ponudu-evertona-od-45-miliona-evra-za-luisa-suareza/vest",
       "izvor": "Танјуг",
       "datum": "24. 12. 2026. у 23:32",
-      "slika": null
-    },
-    {
-      "naslov": "Rafinja: Želim da osvojim sve trofeje sa Barselonom",
-      "url": "https://www.tanjug.rs/sport/fudbal/309296/rafinja-zelim-da-osvojim-sve-trofeje-sa-barselonom/vest",
-      "izvor": "Танјуг",
-      "datum": "24. 12. 2026. у 22:47",
-      "slika": null
-    },
-    {
-      "naslov": "Arsenal ponovo zainteresovan za Vinisijusa?",
-      "url": "https://www.tanjug.rs/sport/fudbal/309252/arsenal-ponovo-zainteresovan-za-vinisijusa/vest",
-      "izvor": "Танјуг",
-      "datum": "24. 12. 2026. у 19:02",
-      "slika": null
-    },
-    {
-      "naslov": "Stanislav Karasi: Bio sam vrhunski fudbaler u svakom pogledu",
-      "url": "https://www.tanjug.rs/sport/fudbal/309233/stanislav-karasi-bio-sam-vrhunski-fudbaler-u-svakom-pogledu/vest",
-      "izvor": "Танјуг",
-      "datum": "24. 12. 2026. у 18:17",
       "slika": null
     }
   ]
