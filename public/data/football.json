@@ -1,7 +1,7 @@
 {
-  "azurirano": "2026-12-25T22:00:11.307238+00:00",
-  "azurirano_sr": "25. 12. 2026. у 23:00",
-  "vesti_24h": 10,
+  "azurirano": "2026-12-26T02:04:22.624753+00:00",
+  "azurirano_sr": "26. 12. 2026. у 03:04",
+  "vesti_24h": 7,
   "vesti": [
     {
       "naslov": "FSS ima žuti karton, može li kao Grčka?",
@@ -32,13 +32,6 @@
       "slika": null
     },
     {
-      "naslov": "Sporting odbio ponudu Evertona od 45 miliona evra za Luisa Suareza",
-      "url": "https://www.tanjug.rs/sport/fudbal/309305/sporting-odbio-ponudu-evertona-od-45-miliona-evra-za-luisa-suareza/vest",
-      "izvor": "Танјуг",
-      "datum": "24. 12. 2026. у 23:32",
-      "slika": null
-    },
-    {
       "naslov": "UEFA upozorila FSS: &quot;Ako ne bude izbora, preuzimamo upravljanje!&quot;",
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296829/herbert-hibel-ispred-uefa-upozorio-fss-pred-izborni-proces/vest",
       "izvor": "Б92 Српски фудбал",
@@ -60,17 +53,10 @@
       "slika": null
     },
     {
-      "naslov": "Eden Azar: &quot;Nisam za isti sto sa Mesijem i Ronaldom&quot;",
-      "url": "https://www.b92.net/sport/fudbal/vesti/296830/eden-azar-saljivo-o-kristijanu-ronaldu-i-lionelu-mesiju/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "25. 12. 2026. у 22:45",
-      "slika": null
-    },
-    {
-      "naslov": "Pukla Tikva u Izraelu – navijači prekinuli meč, jurili svoje igrače posle blamaže",
-      "url": "https://www.b92.net/sport/fudbal/vesti/296818/pukla-tikva-u-izraelu-navijaci-prekinuli-mec-jurili-svoje-igrace-posle-blamaze/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "25. 12. 2026. у 20:27",
+      "naslov": "Sporting odbio ponudu Evertona od 45 miliona evra za Luisa Suareza",
+      "url": "https://www.tanjug.rs/sport/fudbal/309305/sporting-odbio-ponudu-evertona-od-45-miliona-evra-za-luisa-suareza/vest",
+      "izvor": "Танјуг",
+      "datum": "24. 12. 2026. у 23:32",
       "slika": null
     },
     {
