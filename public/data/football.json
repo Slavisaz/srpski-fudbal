@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-26T02:04:22.624753+00:00",
-  "azurirano_sr": "26. 12. 2026. у 03:04",
+  "azurirano": "2026-12-26T08:30:20.553546+00:00",
+  "azurirano_sr": "26. 12. 2026. у 09:30",
   "vesti_24h": 7,
   "vesti": [
+    {
+      "naslov": "NAJAVA DANA (subota, 26. decembar): Praznici (ni)su gotovi, fudbal se slavi u postojbini uz Mozzart Relax",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-subota-26-decembar-praznici-nisu-gotovi-fudbal-se-slavi-u-postojbini-uz-mozzart-relax/562168",
+      "izvor": "Мозарт Спорт",
+      "datum": "26. 12. 2026. у 09:07",
+      "slika": null
+    },
     {
       "naslov": "FSS ima žuti karton, može li kao Grčka?",
       "url": "https://www.mozzartsport.com/fudbal/vesti/fss-ima-zuti-karton-moze-li-kao-grcka/562185",
@@ -25,31 +32,24 @@
       "slika": null
     },
     {
-      "naslov": "Ivan Golac: Fudbaler Partizana ne sme da ide za manje od 25.000.000 evra",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ivan-golac-fudbaler-partizana-ne-sme-da-ide-za-manje-od-25000000-evra/562167",
-      "izvor": "Мозарт Спорт",
-      "datum": "25. 12. 2026. у 15:13",
+      "naslov": "Saša Ilić potpisuje u subotu",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296841/sasa-ilic-u-subotu-potpisuje-za-atromitos/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "25. 12. 2026. у 23:15",
       "slika": null
     },
     {
-      "naslov": "UEFA upozorila FSS: &quot;Ako ne bude izbora, preuzimamo upravljanje!&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296829/herbert-hibel-ispred-uefa-upozorio-fss-pred-izborni-proces/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "25. 12. 2026. у 21:33",
+      "naslov": "Eden Azar: &quot;Nisam za isti sto sa Mesijem i Ronaldom&quot;",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296830/eden-azar-saljivo-o-kristijanu-ronaldu-i-lionelu-mesiju/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "25. 12. 2026. у 22:45",
       "slika": null
     },
     {
-      "naslov": "Miriše na dve velike prodaje Partizana",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296823/ima-interesovanja-za-nikolu-simica-i-dembu-seka-iz-partizana/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "25. 12. 2026. у 21:05",
-      "slika": null
-    },
-    {
-      "naslov": "Dragiša Binić želi da vodi srpski fudbal",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296810/dragisa-binic-najavio-kandidaturu-za-predsednika-fudbalskog-saveza-srbije/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "25. 12. 2026. у 19:40",
+      "naslov": "Pukla Tikva u Izraelu – navijači prekinuli meč, jurili svoje igrače posle blamaže",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296818/pukla-tikva-u-izraelu-navijaci-prekinuli-mec-jurili-svoje-igrace-posle-blamaze/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "25. 12. 2026. у 20:27",
       "slika": null
     },
     {
