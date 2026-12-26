@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-26T19:23:06.503687+00:00",
-  "azurirano_sr": "26. 12. 2026. у 20:23",
+  "azurirano": "2026-12-26T22:52:30.321073+00:00",
+  "azurirano_sr": "26. 12. 2026. у 23:52",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Tigrova jazbina neosvojiva, još jedan velikan ustuknuo: Jakirovića zaboleo stomak, a Liverpul glava",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/tigrova-jazbina-neosvojiva-jos-jedan-velikan-ustuknuo-jakirovica-zaboleo-stomak-a-liverpul-glava/562239",
+      "izvor": "Мозарт Спорт",
+      "datum": "26. 12. 2026. у 21:30",
+      "slika": null
+    },
     {
       "naslov": "Kakva crna Liga konferencije, Galebovi se nameračili na titulu prvaka Engleske!",
       "url": "https://www.mozzartsport.com/fudbal/vesti/kakva-crna-liga-konferencije-galebovi-se-nameracili-na-titulu-prvaka-engleske/562229",
@@ -25,10 +32,24 @@
       "slika": null
     },
     {
-      "naslov": "Pogon definitivno kreće po Mimovića",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/pogon-definitivno-krece-po-mimovica/562206",
-      "izvor": "Мозарт Спорт",
-      "datum": "26. 12. 2026. у 12:09",
+      "naslov": "Fudbaleri Mančester sitija pobedili Njukasl u 17. kolu Premijer lige",
+      "url": "https://www.tanjug.rs/sport/fudbal/309746/fudbaleri-mancester-sitija-pobedili-njukasl-u-17-kolu-premijer-lige/vest",
+      "izvor": "Танјуг",
+      "datum": "26. 12. 2026. у 23:07",
+      "slika": null
+    },
+    {
+      "naslov": "Antonio Kalabro novi trener fudbalera Lećea",
+      "url": "https://www.tanjug.rs/sport/fudbal/309730/antonio-kalabro-novi-trener-fudbalera-lecea/vest",
+      "izvor": "Танјуг",
+      "datum": "26. 12. 2026. у 21:14",
+      "slika": null
+    },
+    {
+      "naslov": "Remi fudbalera Hala i Liverpula u 17. kolu Premijer lige",
+      "url": "https://www.tanjug.rs/sport/fudbal/309721/remi-fudbalera-hala-i-liverpula-u-17-kolu-premijer-lige/vest",
+      "izvor": "Танјуг",
+      "datum": "26. 12. 2026. у 20:30",
       "slika": null
     },
     {
@@ -39,38 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Aston Vile pobedili Lids u Premijer ligi",
-      "url": "https://www.tanjug.rs/sport/fudbal/309670/fudbaleri-aston-vile-pobedili-lids-u-premijer-ligi/vest",
-      "izvor": "Танјуг",
-      "datum": "26. 12. 2026. у 15:25",
-      "slika": null
-    },
-    {
-      "naslov": "Holandski stručnjak Paskal Jensen novi trener fudbalera Fejenorda",
-      "url": "https://www.tanjug.rs/sport/fudbal/309674/holandski-strucnjak-paskal-jensen-novi-trener-fudbalera-fejenorda/vest",
-      "izvor": "Танјуг",
-      "datum": "26. 12. 2026. у 15:15",
-      "slika": null
-    },
-    {
-      "naslov": "Italijanski stručnjak Valter Macari nije više trener fudbalera grčkog Iraklisa",
-      "url": "https://www.tanjug.rs/sport/fudbal/309631/italijanski-strucnjak-valter-macari-nije-vise-trener-fudbalera-grckog-iraklisa/vest",
-      "izvor": "Танјуг",
-      "datum": "26. 12. 2026. у 12:10",
-      "slika": null
-    },
-    {
-      "naslov": "Fejenord našao zamenu za Van Bronkhorsta",
-      "url": "https://www.b92.net/sport/fudbal/vesti/296970/fejenord-nasao-zamenu-za-van-bronkhorsta/vest",
+      "naslov": "Italijani ponovo sele Samardžića iz Bergama",
+      "url": "https://www.b92.net/sport/fudbal/vesti/297042/italijani-ponovo-sele-samardzica-iz-bergama/vest",
       "izvor": "Б92 Фудбал",
-      "datum": "26. 12. 2026. у 15:55",
+      "datum": "26. 12. 2026. у 23:10",
       "slika": null
     },
     {
-      "naslov": "Galatasaraj sprema 35 miliona evra za ruskog reprezentativca",
-      "url": "https://www.b92.net/sport/fudbal/vesti/296936/galatasraj-hoce-da-dovede-rusa-za-35-miliona-evra/vest",
+      "naslov": "Salah opet &quot;zapalio mreže&quot; zbog božićne fotografije – Lovren ga brani FOTO",
+      "url": "https://www.b92.net/sport/fudbal/vesti/297021/mohamed-salah-zapalio-mreze-zbog-bozicne-slike-lovren-ga-brani/vest",
       "izvor": "Б92 Фудбал",
-      "datum": "26. 12. 2026. у 15:39",
+      "datum": "26. 12. 2026. у 22:06",
       "slika": null
     }
   ]
