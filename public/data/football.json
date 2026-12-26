@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-26T15:07:06.952191+00:00",
-  "azurirano_sr": "26. 12. 2026. у 16:07",
+  "azurirano": "2026-12-26T19:23:06.503687+00:00",
+  "azurirano_sr": "26. 12. 2026. у 20:23",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Kakva crna Liga konferencije, Galebovi se nameračili na titulu prvaka Engleske!",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/kakva-crna-liga-konferencije-galebovi-se-nameracili-na-titulu-prvaka-engleske/562229",
+      "izvor": "Мозарт Спорт",
+      "datum": "26. 12. 2026. у 19:04",
+      "slika": null
+    },
     {
       "naslov": "Pre dve godine branio za Zvezdu u Ligi šampiona, sada je blizu ispadanja u drugu ligu",
       "url": "https://www.mozzartsport.com/fudbal/vesti/pre-dve-godine-branio-za-zvezdu-u-ligi-sampiona-sada-je-blizu-ispadanja-u-drugu-ligu/562212",
@@ -25,10 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "NAJAVA DANA (subota, 26. decembar): Praznici (ni)su gotovi, fudbal se slavi u postojbini uz Mozzart Relax",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-subota-26-decembar-praznici-nisu-gotovi-fudbal-se-slavi-u-postojbini-uz-mozzart-relax/562168",
-      "izvor": "Мозарт Спорт",
-      "datum": "26. 12. 2026. у 09:07",
+      "naslov": "Fudbaleri Brajtona ubedljivo savladali Fulam za drugo mesto na tabeli Premijer lige",
+      "url": "https://www.tanjug.rs/sport/fudbal/309694/fudbaleri-brajtona-ubedljivo-savladali-fulam-za-drugo-mesto-na-tabeli-premijer-lige/vest",
+      "izvor": "Танјуг",
+      "datum": "26. 12. 2026. у 18:05",
       "slika": null
     },
     {
@@ -53,31 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Rade Bogdanović: &quot;Ne želim u FSS&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296934/rade-bogdanovic-o-mogucnosti-da-udje-u-fudbalski-savez-srbije/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "26. 12. 2026. у 13:40",
+      "naslov": "Fejenord našao zamenu za Van Bronkhorsta",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296970/fejenord-nasao-zamenu-za-van-bronkhorsta/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "26. 12. 2026. у 15:55",
       "slika": null
     },
     {
-      "naslov": "Selektor Srbije otkrio recept: &quot;Oduzeli smo igračima telefone&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296894/igor-matic-o-receptu-uspeha-u17-selekcije-srbije-na-mundijalitu-u-kataru/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "26. 12. 2026. у 10:55",
-      "slika": null
-    },
-    {
-      "naslov": "B92.sport intervju – Petar Stanić: &quot;Zvezdu nikada ne isključujem kao opciju&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296719/b92sport-intervju-petar-stanic-o-ludogorecu-zvezdi-paunovicu-i-srbiji/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "26. 12. 2026. у 10:40",
-      "slika": null
-    },
-    {
-      "naslov": "Sporting odbio ponudu Evertona od 45 miliona evra za Luisa Suareza",
-      "url": "https://www.tanjug.rs/sport/fudbal/309305/sporting-odbio-ponudu-evertona-od-45-miliona-evra-za-luisa-suareza/vest",
-      "izvor": "Танјуг",
-      "datum": "24. 12. 2026. у 23:32",
+      "naslov": "Galatasaraj sprema 35 miliona evra za ruskog reprezentativca",
+      "url": "https://www.b92.net/sport/fudbal/vesti/296936/galatasraj-hoce-da-dovede-rusa-za-35-miliona-evra/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "26. 12. 2026. у 15:39",
       "slika": null
     }
   ]
