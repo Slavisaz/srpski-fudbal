@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-27T08:28:59.840999+00:00",
-  "azurirano_sr": "27. 12. 2026. у 09:28",
+  "azurirano": "2026-12-27T15:31:31.707383+00:00",
+  "azurirano_sr": "27. 12. 2026. у 16:31",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Zimska transfer bomba na pomolu: PSŽ krenuo po Jildiza!",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/zimska-transfer-bomba-na-pomolu-psz-krenuo-po-jildiza/562255",
+      "izvor": "Мозарт Спорт",
+      "datum": "27. 12. 2026. у 10:55",
+      "slika": null
+    },
     {
       "naslov": "Tigrova jazbina neosvojiva, još jedan velikan ustuknuo: Jakirovića zaboleo stomak, a Liverpul glava",
       "url": "https://www.mozzartsport.com/fudbal/vesti/tigrova-jazbina-neosvojiva-jos-jedan-velikan-ustuknuo-jakirovica-zaboleo-stomak-a-liverpul-glava/562239",
@@ -18,45 +25,38 @@
       "slika": null
     },
     {
-      "naslov": "Pre dve godine branio za Zvezdu u Ligi šampiona, sada je blizu ispadanja u drugu ligu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/pre-dve-godine-branio-za-zvezdu-u-ligi-sampiona-sada-je-blizu-ispadanja-u-drugu-ligu/562212",
-      "izvor": "Мозарт Спорт",
-      "datum": "26. 12. 2026. у 14:08",
-      "slika": null
-    },
-    {
-      "naslov": "Mitrović: Fudbal je moja strast, želim da osvojim što više trofeja",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/mitrovic-fudbal-je-moja-strast-zelim-da-osvojim-sto-vise-trofeja/562208",
-      "izvor": "Мозарт Спорт",
-      "datum": "26. 12. 2026. у 12:39",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Mančester sitija pobedili Njukasl u 17. kolu Premijer lige",
-      "url": "https://www.tanjug.rs/sport/fudbal/309746/fudbaleri-mancester-sitija-pobedili-njukasl-u-17-kolu-premijer-lige/vest",
+      "naslov": "Srpski fudbaler Mihajlo Cvetković strelac za Anderleht u remiju protiv Sent Trudena",
+      "url": "https://www.tanjug.rs/sport/fudbal/309857/srpski-fudbaler-mihajlo-cvetkovic-strelac-za-anderleht-u-remiju-protiv-sent-trudena/vest",
       "izvor": "Танјуг",
-      "datum": "26. 12. 2026. у 23:07",
+      "datum": "27. 12. 2026. у 15:38",
       "slika": null
     },
     {
-      "naslov": "Antonio Kalabro novi trener fudbalera Lećea",
-      "url": "https://www.tanjug.rs/sport/fudbal/309730/antonio-kalabro-novi-trener-fudbalera-lecea/vest",
+      "naslov": "Fudbaler Napolija Kevin de Brujne želi da nastavi karijeru u PSV Ajndhovenu",
+      "url": "https://www.tanjug.rs/sport/fudbal/309846/fudbaler-napolija-kevin-de-brujne-zeli-da-nastavi-karijeru-u-psv-ajndhovenu/vest",
       "izvor": "Танјуг",
-      "datum": "26. 12. 2026. у 21:14",
+      "datum": "27. 12. 2026. у 15:19",
       "slika": null
     },
     {
-      "naslov": "Remi fudbalera Hala i Liverpula u 17. kolu Premijer lige",
-      "url": "https://www.tanjug.rs/sport/fudbal/309721/remi-fudbalera-hala-i-liverpula-u-17-kolu-premijer-lige/vest",
+      "naslov": "Drčelić: Ideja je da niko od nosilaca igre ne ode iz kluba do kraja sezone",
+      "url": "https://www.tanjug.rs/sport/fudbal/309835/drcelic-ideja-je-da-niko-od-nosilaca-igre-ne-ode-iz-kluba-do-kraja-sezone/vest",
       "izvor": "Танјуг",
-      "datum": "26. 12. 2026. у 20:30",
+      "datum": "27. 12. 2026. у 14:19",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Brajtona ubedljivo savladali Fulam za drugo mesto na tabeli Premijer lige",
-      "url": "https://www.tanjug.rs/sport/fudbal/309694/fudbaleri-brajtona-ubedljivo-savladali-fulam-za-drugo-mesto-na-tabeli-premijer-lige/vest",
+      "naslov": "Arsenal zainteresovan za napadača Espanjola Roberta Fernandeza",
+      "url": "https://www.tanjug.rs/sport/fudbal/309820/arsenal-zainteresovan-za-napadaca-espanjola-roberta-fernandeza/vest",
       "izvor": "Танјуг",
-      "datum": "26. 12. 2026. у 18:05",
+      "datum": "27. 12. 2026. у 12:43",
+      "slika": null
+    },
+    {
+      "naslov": "Jovanović ispunjava glavni cilj Teleoptika: &quot;Primenjujem rad sa Blagojevićem – nisam zadovoljan suđenjem&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297050/marko-jovanovic-za-b92sport-intervju-fk-teleoptik-fk-partizan-fudbal/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "27. 12. 2026. у 10:30",
       "slika": null
     },
     {
@@ -64,6 +64,20 @@
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297027/sanibal-orahovac-o-crvena-zvezda-rozenborg-muslin-ga-nije-uvrstio-u-tim/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "26. 12. 2026. у 21:02",
+      "slika": null
+    },
+    {
+      "naslov": "Slovenac je najbolji na svetu",
+      "url": "https://www.b92.net/sport/fudbal/vesti/297166/slovenac-slavko-vincic-je-najbolji-sudija-na-svetu/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "27. 12. 2026. у 16:16",
+      "slika": null
+    },
+    {
+      "naslov": "Pre dve godine branio za Zvezdu u Ligi šampiona, sada je blizu ispadanja u drugu ligu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/pre-dve-godine-branio-za-zvezdu-u-ligi-sampiona-sada-je-blizu-ispadanja-u-drugu-ligu/562212",
+      "izvor": "Мозарт Спорт",
+      "datum": "26. 12. 2026. у 14:08",
       "slika": null
     },
     {
