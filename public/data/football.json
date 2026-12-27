@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-27T19:57:06.568099+00:00",
-  "azurirano_sr": "27. 12. 2026. у 20:57",
+  "azurirano": "2026-12-27T23:25:44.719982+00:00",
+  "azurirano_sr": "28. 12. 2026. у 00:25",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Stvarno nisu više najgori",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/stvarno-nisu-vise-najgori/562305",
+      "izvor": "Мозарт Спорт",
+      "datum": "27. 12. 2026. у 22:45",
+      "slika": null
+    },
     {
       "naslov": "Stojić žali zbog ispuštenih talenata: Srbija nema igrače kao što su Gaštarov i Deket",
       "url": "https://www.mozzartsport.com/fudbal/vesti/stojic-zali-zbog-ispustenih-talenata-srbija-nema-igrace-kao-sto-su-gastarov-i-deket/562295",
@@ -25,10 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "Zimska transfer bomba na pomolu: PSŽ krenuo po Jildiza!",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/zimska-transfer-bomba-na-pomolu-psz-krenuo-po-jildiza/562255",
-      "izvor": "Мозарт Спорт",
-      "datum": "27. 12. 2026. у 10:55",
+      "naslov": "Fudbaleri Arsenala osvojili samo bod na gostovanju Kristal Palasu",
+      "url": "https://www.tanjug.rs/sport/fudbal/309944/fudbaleri-arsenala-osvojili-samo-bod-na-gostovanju-kristal-palasu/vest",
+      "izvor": "Танјуг",
+      "datum": "27. 12. 2026. у 21:56",
       "slika": null
     },
     {
@@ -53,24 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Fudbaler Napolija Kevin de Brujne želi da nastavi karijeru u PSV Ajndhovenu",
-      "url": "https://www.tanjug.rs/sport/fudbal/309846/fudbaler-napolija-kevin-de-brujne-zeli-da-nastavi-karijeru-u-psv-ajndhovenu/vest",
-      "izvor": "Танјуг",
-      "datum": "27. 12. 2026. у 15:19",
+      "naslov": "Neizvesna sudbina na Marakani",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297237/derik-lukasen-na-izlaznim-vratima-crvene-zvezde/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "27. 12. 2026. у 23:52",
       "slika": null
     },
     {
-      "naslov": "&quot;Ima jako puno nelogičnosti kod sastavljanja tima – udaraju interesi i kod Veljka kao kod Piksija&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297205/bogdanovic-otkrio-sta-se-desavalo-u-reprezentaciji-srbije-i-poslao-poruku-paunovicu/vest",
+      "naslov": "Partizanu na stolu četiri miliona evra",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297223/demba-sek-napusta-partizan-ponuda-od-4000000-evra-stigla-iz-saudijske-arabije/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "27. 12. 2026. у 19:40",
-      "slika": null
-    },
-    {
-      "naslov": "Jovanović ispunjava glavni cilj Teleoptika: &quot;Primenjujem rad sa Blagojevićem – nisam zadovoljan suđenjem&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297050/marko-jovanovic-za-b92sport-intervju-fk-teleoptik-fk-partizan-fudbal/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "27. 12. 2026. у 10:30",
+      "datum": "27. 12. 2026. у 23:37",
       "slika": null
     }
   ]
