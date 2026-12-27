@@ -1,8 +1,29 @@
 {
-  "azurirano": "2026-12-27T15:31:31.707383+00:00",
-  "azurirano_sr": "27. 12. 2026. у 16:31",
+  "azurirano": "2026-12-27T19:57:06.568099+00:00",
+  "azurirano_sr": "27. 12. 2026. у 20:57",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Stojić žali zbog ispuštenih talenata: Srbija nema igrače kao što su Gaštarov i Deket",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/stojic-zali-zbog-ispustenih-talenata-srbija-nema-igrace-kao-sto-su-gastarov-i-deket/562295",
+      "izvor": "Мозарт Спорт",
+      "datum": "27. 12. 2026. у 19:11",
+      "slika": null
+    },
+    {
+      "naslov": "Nekad i hrvatski talenti moraju na kaljenje, jedan otišao kod Ratkova da oživi karijeru",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/nekad-i-hrvatski-talenti-moraju-na-kaljenje-jedan-otisao-kod-ratkova-da-ozivi-karijeru/562294",
+      "izvor": "Мозарт Спорт",
+      "datum": "27. 12. 2026. у 18:54",
+      "slika": null
+    },
+    {
+      "naslov": "Čak je i najveći promašaj imao bolje prolazno vreme: Isakova forma postaje sve veći problem",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/cak-je-i-najveci-promasaj-imao-bolje-prolazno-vreme-isakova-forma-postaje-sve-veci-problem/562287",
+      "izvor": "Мозарт Спорт",
+      "datum": "27. 12. 2026. у 17:22",
+      "slika": null
+    },
     {
       "naslov": "Zimska transfer bomba na pomolu: PSŽ krenuo po Jildiza!",
       "url": "https://www.mozzartsport.com/fudbal/vesti/zimska-transfer-bomba-na-pomolu-psz-krenuo-po-jildiza/562255",
@@ -11,17 +32,17 @@
       "slika": null
     },
     {
-      "naslov": "Tigrova jazbina neosvojiva, još jedan velikan ustuknuo: Jakirovića zaboleo stomak, a Liverpul glava",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/tigrova-jazbina-neosvojiva-jos-jedan-velikan-ustuknuo-jakirovica-zaboleo-stomak-a-liverpul-glava/562239",
-      "izvor": "Мозарт Спорт",
-      "datum": "26. 12. 2026. у 21:30",
+      "naslov": "Fudbaleri Mančester Junajteda savladali Notingem Forest za \"beg sa dna tabele\"",
+      "url": "https://www.tanjug.rs/sport/fudbal/309905/fudbaleri-mancester-junajteda-savladali-notingem-forest-za-beg-sa-dna-tabele/vest",
+      "izvor": "Танјуг",
+      "datum": "27. 12. 2026. у 19:33",
       "slika": null
     },
     {
-      "naslov": "Kakva crna Liga konferencije, Galebovi se nameračili na titulu prvaka Engleske!",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/kakva-crna-liga-konferencije-galebovi-se-nameracili-na-titulu-prvaka-engleske/562229",
-      "izvor": "Мозарт Спорт",
-      "datum": "26. 12. 2026. у 19:04",
+      "naslov": "Het-trik Žoaa Pedra u pobedi fudbalera Čelsija protiv Koventrija",
+      "url": "https://www.tanjug.rs/sport/fudbal/309872/het-trik-zoaa-pedra-u-pobedi-fudbalera-celsija-protiv-koventrija/vest",
+      "izvor": "Танјуг",
+      "datum": "27. 12. 2026. у 17:02",
       "slika": null
     },
     {
@@ -39,17 +60,10 @@
       "slika": null
     },
     {
-      "naslov": "Drčelić: Ideja je da niko od nosilaca igre ne ode iz kluba do kraja sezone",
-      "url": "https://www.tanjug.rs/sport/fudbal/309835/drcelic-ideja-je-da-niko-od-nosilaca-igre-ne-ode-iz-kluba-do-kraja-sezone/vest",
-      "izvor": "Танјуг",
-      "datum": "27. 12. 2026. у 14:19",
-      "slika": null
-    },
-    {
-      "naslov": "Arsenal zainteresovan za napadača Espanjola Roberta Fernandeza",
-      "url": "https://www.tanjug.rs/sport/fudbal/309820/arsenal-zainteresovan-za-napadaca-espanjola-roberta-fernandeza/vest",
-      "izvor": "Танјуг",
-      "datum": "27. 12. 2026. у 12:43",
+      "naslov": "&quot;Ima jako puno nelogičnosti kod sastavljanja tima – udaraju interesi i kod Veljka kao kod Piksija&quot;",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297205/bogdanovic-otkrio-sta-se-desavalo-u-reprezentaciji-srbije-i-poslao-poruku-paunovicu/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "27. 12. 2026. у 19:40",
       "slika": null
     },
     {
@@ -57,34 +71,6 @@
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297050/marko-jovanovic-za-b92sport-intervju-fk-teleoptik-fk-partizan-fudbal/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "27. 12. 2026. у 10:30",
-      "slika": null
-    },
-    {
-      "naslov": "&quot;Muslin čita sastav i vidim da mene nema&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297027/sanibal-orahovac-o-crvena-zvezda-rozenborg-muslin-ga-nije-uvrstio-u-tim/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "26. 12. 2026. у 21:02",
-      "slika": null
-    },
-    {
-      "naslov": "Slovenac je najbolji na svetu",
-      "url": "https://www.b92.net/sport/fudbal/vesti/297166/slovenac-slavko-vincic-je-najbolji-sudija-na-svetu/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "27. 12. 2026. у 16:16",
-      "slika": null
-    },
-    {
-      "naslov": "Pre dve godine branio za Zvezdu u Ligi šampiona, sada je blizu ispadanja u drugu ligu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/pre-dve-godine-branio-za-zvezdu-u-ligi-sampiona-sada-je-blizu-ispadanja-u-drugu-ligu/562212",
-      "izvor": "Мозарт Спорт",
-      "datum": "26. 12. 2026. у 14:08",
-      "slika": null
-    },
-    {
-      "naslov": "Rade Bogdanović: &quot;Ne želim u FSS&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296934/rade-bogdanovic-o-mogucnosti-da-udje-u-fudbalski-savez-srbije/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "26. 12. 2026. у 13:40",
       "slika": null
     }
   ]
