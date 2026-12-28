@@ -1,34 +1,41 @@
 {
-  "azurirano": "2026-12-28T03:00:26.384560+00:00",
-  "azurirano_sr": "28. 12. 2026. у 04:00",
+  "azurirano": "2026-12-28T10:58:59.435558+00:00",
+  "azurirano_sr": "28. 12. 2026. у 11:58",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Stvarno nisu više najgori",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/stvarno-nisu-vise-najgori/562305",
+      "naslov": "Kasiljas, Lovren, Džo Kol... Sve duži spisak fudbalskih teoretičara zavera, stigao i Čičarito",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/kasiljas-lovren-dzo-kol-sve-duzi-spisak-fudbalskih-teoreticara-zavera-stigao-i-cicarito/562332",
       "izvor": "Мозарт Спорт",
-      "datum": "27. 12. 2026. у 22:45",
+      "datum": "28. 12. 2026. у 12:09",
       "slika": null
     },
     {
-      "naslov": "Stojić žali zbog ispuštenih talenata: Srbija nema igrače kao što su Gaštarov i Deket",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/stojic-zali-zbog-ispustenih-talenata-srbija-nema-igrace-kao-sto-su-gastarov-i-deket/562295",
+      "naslov": "Popović napustio klupu Australije, Aloizi prvi pik za naslednika",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/popovic-napustio-klupu-australije-aloizi-prvi-pik-za-naslednika/562331",
       "izvor": "Мозарт Спорт",
-      "datum": "27. 12. 2026. у 19:11",
+      "datum": "28. 12. 2026. у 12:00",
       "slika": null
     },
     {
-      "naslov": "Nekad i hrvatski talenti moraju na kaljenje, jedan otišao kod Ratkova da oživi karijeru",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/nekad-i-hrvatski-talenti-moraju-na-kaljenje-jedan-otisao-kod-ratkova-da-ozivi-karijeru/562294",
+      "naslov": "Balov neće na pozajmicu: Ne mogu nekog da plate 3.000.000 evra, pa da ga pošalju u poslednji tim u Srbiji",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/balov-nece-na-pozajmicu-ne-mogu-nekog-da-plate-3000000-evra-pa-da-ga-posalju-u-poslednji-tim-u-srbiji/562329",
       "izvor": "Мозарт Спорт",
-      "datum": "27. 12. 2026. у 18:54",
+      "datum": "28. 12. 2026. у 11:06",
       "slika": null
     },
     {
-      "naslov": "Čak je i najveći promašaj imao bolje prolazno vreme: Isakova forma postaje sve veći problem",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/cak-je-i-najveci-promasaj-imao-bolje-prolazno-vreme-isakova-forma-postaje-sve-veci-problem/562287",
+      "naslov": "NAJAVA DANA (ponedeljak, 28. decembar): U skromnoj ponudi dominiraju portugalski fudbal i NBA",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-ponedeljak-28-decembar-u-skromnoj-ponudi-dominiraju-portugalski-fudbal-i-nba/562283",
       "izvor": "Мозарт Спорт",
-      "datum": "27. 12. 2026. у 17:22",
+      "datum": "28. 12. 2026. у 10:00",
+      "slika": null
+    },
+    {
+      "naslov": "Toni Popović nije više selektor fudbalske reprezentacije Australije",
+      "url": "https://www.tanjug.rs/sport/fudbal/310056/toni-popovic-nije-vise-selektor-fudbalske-reprezentacije-australije/vest",
+      "izvor": "Танјуг",
+      "datum": "28. 12. 2026. у 10:54",
       "slika": null
     },
     {
@@ -53,24 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Srpski fudbaler Mihajlo Cvetković strelac za Anderleht u remiju protiv Sent Trudena",
-      "url": "https://www.tanjug.rs/sport/fudbal/309857/srpski-fudbaler-mihajlo-cvetkovic-strelac-za-anderleht-u-remiju-protiv-sent-trudena/vest",
-      "izvor": "Танјуг",
-      "datum": "27. 12. 2026. у 15:38",
+      "naslov": "Zvezdin Brazilac bi mogao u Španiju",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297337/rodrigao-ponudjen-spancima/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "28. 12. 2026. у 11:38",
       "slika": null
     },
     {
-      "naslov": "Neizvesna sudbina na Marakani",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297237/derik-lukasen-na-izlaznim-vratima-crvene-zvezde/vest",
+      "naslov": "Partizanu ponuđeno 3.000.000 evra",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297287/partizan-ima-na-stolu-3000000-evra-za-samsona-nvulua/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "27. 12. 2026. у 23:52",
-      "slika": null
-    },
-    {
-      "naslov": "Partizanu na stolu četiri miliona evra",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297223/demba-sek-napusta-partizan-ponuda-od-4000000-evra-stigla-iz-saudijske-arabije/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "27. 12. 2026. у 23:37",
+      "datum": "28. 12. 2026. у 09:50",
       "slika": null
     }
   ]
