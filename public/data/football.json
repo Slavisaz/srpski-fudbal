@@ -1,8 +1,29 @@
 {
-  "azurirano": "2026-12-28T10:58:59.435558+00:00",
-  "azurirano_sr": "28. 12. 2026. у 11:58",
+  "azurirano": "2026-12-28T21:21:31.509117+00:00",
+  "azurirano_sr": "28. 12. 2026. у 22:21",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Selektor Gvineje dao otkaz jer mu kasni plata",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/selektor-gvineje-dao-otkaz-jer-mu-kasni-plata/562368",
+      "izvor": "Мозарт Спорт",
+      "datum": "28. 12. 2026. у 22:26",
+      "slika": null
+    },
+    {
+      "naslov": "Čelsijevi navijači poručili Fofani: Ovde si nepoželjan! Alonso zahteva da im se izvini",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/celsijevi-navijaci-porucili-fofani-ovde-si-nepozeljan-alonso-zahteva-da-im-se-izvini/562350",
+      "izvor": "Мозарт Спорт",
+      "datum": "28. 12. 2026. у 17:50",
+      "slika": null
+    },
+    {
+      "naslov": "Arnautović otvorio dušu: Dvaput sam mogao da odem u zatvor; nema fudbala bez hejtera",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/arnautovic-otvorio-dusu-dvaput-sam-mogao-da-odem-u-zatvor-nema-fudbala-bez-hejtera/562339",
+      "izvor": "Мозарт Спорт",
+      "datum": "28. 12. 2026. у 13:43",
+      "slika": null
+    },
     {
       "naslov": "Kasiljas, Lovren, Džo Kol... Sve duži spisak fudbalskih teoretičara zavera, stigao i Čičarito",
       "url": "https://www.mozzartsport.com/fudbal/vesti/kasiljas-lovren-dzo-kol-sve-duzi-spisak-fudbalskih-teoreticara-zavera-stigao-i-cicarito/562332",
@@ -11,66 +32,45 @@
       "slika": null
     },
     {
-      "naslov": "Popović napustio klupu Australije, Aloizi prvi pik za naslednika",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/popovic-napustio-klupu-australije-aloizi-prvi-pik-za-naslednika/562331",
-      "izvor": "Мозарт Спорт",
-      "datum": "28. 12. 2026. у 12:00",
-      "slika": null
-    },
-    {
-      "naslov": "Balov neće na pozajmicu: Ne mogu nekog da plate 3.000.000 evra, pa da ga pošalju u poslednji tim u Srbiji",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/balov-nece-na-pozajmicu-ne-mogu-nekog-da-plate-3000000-evra-pa-da-ga-posalju-u-poslednji-tim-u-srbiji/562329",
-      "izvor": "Мозарт Спорт",
-      "datum": "28. 12. 2026. у 11:06",
-      "slika": null
-    },
-    {
-      "naslov": "NAJAVA DANA (ponedeljak, 28. decembar): U skromnoj ponudi dominiraju portugalski fudbal i NBA",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-ponedeljak-28-decembar-u-skromnoj-ponudi-dominiraju-portugalski-fudbal-i-nba/562283",
-      "izvor": "Мозарт Спорт",
-      "datum": "28. 12. 2026. у 10:00",
-      "slika": null
-    },
-    {
-      "naslov": "Toni Popović nije više selektor fudbalske reprezentacije Australije",
-      "url": "https://www.tanjug.rs/sport/fudbal/310056/toni-popovic-nije-vise-selektor-fudbalske-reprezentacije-australije/vest",
+      "naslov": "Đoković bolji od Zvereva, za trofej na turniru \"Slem šest kraljeva\" protiv Muzetija",
+      "url": "https://www.tanjug.rs/sport/fudbal/310274/dokovic-bolji-od-zvereva-za-trofej-na-turniru-slem-sest-kraljeva-protiv-muzetija/vest",
       "izvor": "Танјуг",
-      "datum": "28. 12. 2026. у 10:54",
+      "datum": "28. 12. 2026. у 21:21",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Arsenala osvojili samo bod na gostovanju Kristal Palasu",
-      "url": "https://www.tanjug.rs/sport/fudbal/309944/fudbaleri-arsenala-osvojili-samo-bod-na-gostovanju-kristal-palasu/vest",
+      "naslov": "Srpski fudbaler Nemanja Tekijaški potpisao za prašku Spartu",
+      "url": "https://www.tanjug.rs/sport/fudbal/310242/srpski-fudbaler-nemanja-tekijaski-potpisao-za-prasku-spartu/vest",
       "izvor": "Танјуг",
-      "datum": "27. 12. 2026. у 21:56",
+      "datum": "28. 12. 2026. у 18:51",
       "slika": null
     },
     {
-      "naslov": "Fudbaleri Mančester Junajteda savladali Notingem Forest za \"beg sa dna tabele\"",
-      "url": "https://www.tanjug.rs/sport/fudbal/309905/fudbaleri-mancester-junajteda-savladali-notingem-forest-za-beg-sa-dna-tabele/vest",
+      "naslov": "Golman Đorđe Nikolić produžio ugovor sa Čukaričkim na još godinu dana",
+      "url": "https://www.tanjug.rs/sport/fudbal/310184/golman-dorde-nikolic-produzio-ugovor-sa-cukarickim-na-jos-godinu-dana/vest",
       "izvor": "Танјуг",
-      "datum": "27. 12. 2026. у 19:33",
+      "datum": "28. 12. 2026. у 15:46",
       "slika": null
     },
     {
-      "naslov": "Het-trik Žoaa Pedra u pobedi fudbalera Čelsija protiv Koventrija",
-      "url": "https://www.tanjug.rs/sport/fudbal/309872/het-trik-zoaa-pedra-u-pobedi-fudbalera-celsija-protiv-koventrija/vest",
+      "naslov": "Nemački stručnjak Kristijan Ajhner nasledio Slavišu Jokanovića na klupi Bazela",
+      "url": "https://www.tanjug.rs/sport/fudbal/310151/nemacki-strucnjak-kristijan-ajhner-nasledio-slavisu-jokanovica-na-klupi-bazela/vest",
       "izvor": "Танјуг",
-      "datum": "27. 12. 2026. у 17:02",
+      "datum": "28. 12. 2026. у 14:34",
       "slika": null
     },
     {
-      "naslov": "Zvezdin Brazilac bi mogao u Španiju",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297337/rodrigao-ponudjen-spancima/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "28. 12. 2026. у 11:38",
+      "naslov": "Ronaldo: &quot;Mbape će lako osvojiti Zlatnu loptu&quot;",
+      "url": "https://www.b92.net/sport/fudbal/vesti/297506/ronaldo-predvideo-mbapeu-zlatnu-loptu/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "28. 12. 2026. у 21:10",
       "slika": null
     },
     {
-      "naslov": "Partizanu ponuđeno 3.000.000 evra",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297287/partizan-ima-na-stolu-3000000-evra-za-samsona-nvulua/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "28. 12. 2026. у 09:50",
+      "naslov": "&quot;Odlučio sam da igram za Kosovo, jer je Kosovo moj dom&quot;",
+      "url": "https://www.b92.net/sport/fudbal/vesti/297486/arijon-ibrahimovic-izabrao-da-igra-za-tzv-kosovo/vest",
+      "izvor": "Б92 Фудбал",
+      "datum": "28. 12. 2026. у 19:36",
       "slika": null
     }
   ]
