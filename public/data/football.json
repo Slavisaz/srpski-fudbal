@@ -1,8 +1,22 @@
 {
-  "azurirano": "2026-12-29T11:43:13.033492+00:00",
-  "azurirano_sr": "29. 12. 2026. у 12:43",
+  "azurirano": "2026-12-29T19:09:40.912996+00:00",
+  "azurirano_sr": "29. 12. 2026. у 20:09",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Bio je miljenik Angele Merkel i najpopularniji Srbin ikad u Nemačkoj",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/bio-je-miljenik-angele-merkel-i-najpopularniji-srbin-ikad-u-nemackoj/562430",
+      "izvor": "Мозарт Спорт",
+      "datum": "29. 12. 2026. у 18:36",
+      "slika": null
+    },
+    {
+      "naslov": "Đurđević višak u Montereju, mogao bi na pozajmicu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/urevic-visak-u-montereju-mogao-bi-na-pozajmicu/562416",
+      "izvor": "Мозарт Спорт",
+      "datum": "29. 12. 2026. у 15:34",
+      "slika": null
+    },
     {
       "naslov": "Godina večitih derbija u znaku Partizana: Razlika veća nego duplo, Zvezda bolja samo u fudbalu",
       "url": "https://www.mozzartsport.com/fudbal/vesti/godina-vecitih-derbija-u-znaku-partizana-razlika-veca-nego-duplo-zvezda-bolja-samo-u-fudbalu/562403",
@@ -18,59 +32,45 @@
       "slika": null
     },
     {
-      "naslov": "LUDI TIKET (-), utorak, 2.381.595 dinara: Odbojka bez greške, ali fudbal...",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/ludi-tiket-utorak-2381595-dinara-odbojka-bez-greske-ali-fudbal/562391",
-      "izvor": "Мозарт Спорт",
-      "datum": "29. 12. 2026. у 09:45",
+      "naslov": "Galijani: Italija mora da osvoji Evropsko prvenstvo 2028. godine",
+      "url": "https://www.tanjug.rs/sport/fudbal/310479/galijani-italija-mora-da-osvoji-evropsko-prvenstvo-2028-godine/vest",
+      "izvor": "Танјуг",
+      "datum": "29. 12. 2026. у 17:25",
       "slika": null
     },
     {
-      "naslov": "INTERVJU – superinspiracija Ivan Davidović: Do pet na građevini, od pet kod trenera radim terasu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/intervju-superinspiracija-ivan-davidovic-do-pet-na-graevini-od-pet-kod-trenera-radim-terasu/562361",
-      "izvor": "Мозарт Спорт",
-      "datum": "29. 12. 2026. у 09:24",
+      "naslov": "David Zec novi fudbaler Crvene zvezde",
+      "url": "https://www.tanjug.rs/sport/fudbal/310465/david-zec-novi-fudbaler-crvene-zvezde/vest",
+      "izvor": "Танјуг",
+      "datum": "29. 12. 2026. у 16:45",
       "slika": null
     },
     {
-      "naslov": "Rijera se pohvalio: &quot;Činjenice&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297627/rijera-se-oglasio-zvezda-prva-u-evropi-po-broju-bodova/vest",
+      "naslov": "Pogba pozvao legende Junajteda da prestanu sa kritikama na račun aktuelnih igrača",
+      "url": "https://www.tanjug.rs/sport/fudbal/310452/pogba-pozvao-legende-junajteda-da-prestanu-sa-kritikama-na-racun-aktuelnih-igraca/vest",
+      "izvor": "Танјуг",
+      "datum": "29. 12. 2026. у 16:08",
+      "slika": null
+    },
+    {
+      "naslov": "Koloko: Najvažnije je da budemo koncentrisani i fokusirani na meču protiv Pariza",
+      "url": "https://www.tanjug.rs/sport/fudbal/310442/koloko-najvaznije-je-da-budemo-koncentrisani-i-fokusirani-na-mecu-protiv-pariza/vest",
+      "izvor": "Танјуг",
+      "datum": "29. 12. 2026. у 15:23",
+      "slika": null
+    },
+    {
+      "naslov": "Voša gleda ka Španiji – meta bivši igrač Partizana",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297708/vojvodina-zeli-bojana-kovacevica-stopera-kadiza-i-kapitena-mlade-srbije/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "29. 12. 2026. у 12:34",
+      "datum": "29. 12. 2026. у 17:15",
       "slika": null
     },
     {
-      "naslov": "Zvezda pronašla pojačanje u Slovačkoj?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297538/fk-crvena-zvezda-zainteresovana-za-nina-marcelija/vest",
+      "naslov": "Zvezda zvanično dovela novo pojačanje",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297689/david-zec-zvanicno-potpisao-za-zvezdu/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "29. 12. 2026. у 08:00",
-      "slika": null
-    },
-    {
-      "naslov": "Raća Petrović uveren: &quot;Siguran sam da će Partizan vrlo uskoro biti prvak&quot;",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297534/radosav-petrovic-siguran-sam-da-ce-partizan-vrlo-uskoro-biti-prvak/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "28. 12. 2026. у 23:00",
-      "slika": null
-    },
-    {
-      "naslov": "Saša Ilić zvanično u Grčkoj – prva utakmica protiv ljubimca &quot;grobara&quot;",
-      "url": "https://www.b92.net/sport/fudbal/vesti/297606/sasa-ilic-preuzeo-atromitos/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "29. 12. 2026. у 11:10",
-      "slika": null
-    },
-    {
-      "naslov": "&quot;Molim vas, zaustavite ratove!&quot;",
-      "url": "https://www.b92.net/sport/fudbal/vesti/297599/ronaldo-pozvao-svetske-lidere-da-zaustave-ratove-svetu-je-potreban-mir/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "29. 12. 2026. у 10:31",
-      "slika": null
-    },
-    {
-      "naslov": "&quot;Hiljadu golova vrednije mi je od Lige šampiona&quot;",
-      "url": "https://www.b92.net/sport/fudbal/vesti/297558/ronaldo-blizu-1000-golova-vrednije-od-zlatne-lopte-i-lige-sampiona/vest",
-      "izvor": "Б92 Фудбал",
-      "datum": "29. 12. 2026. у 08:45",
+      "datum": "29. 12. 2026. у 16:15",
       "slika": null
     }
   ]
