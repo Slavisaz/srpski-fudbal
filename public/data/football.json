@@ -1,34 +1,48 @@
 {
-  "azurirano": "2026-12-30T07:00:02.321496+00:00",
-  "azurirano_sr": "30. 12. 2026. у 08:00",
+  "azurirano": "2026-12-30T14:54:35.194951+00:00",
+  "azurirano_sr": "30. 12. 2026. у 15:54",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "Novogodišnji fudbalski paketić stiže iz Lisabona",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/novogodisnji-fudbalski-paketic-stize-iz-lisabona/562460",
+      "naslov": "Novi poziv Kostovu iz Serije A: Bolonja bi mogla da ga kupi u januaru, a dovede na leto",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/novi-poziv-kostovu-iz-serije-a-bolonja-bi-mogla-da-ga-kupi-u-januaru-a-dovede-na-leto/562497",
       "izvor": "Мозарт Спорт",
-      "datum": "30. 12. 2026. у 00:45",
+      "datum": "30. 12. 2026. у 15:49",
       "slika": null
     },
     {
-      "naslov": "Rezzime dana (utorak): Kombinazzije fudbala i Evrolige spašavale tikete",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/rezzime-dana-utorak-kombinazzije-fudbala-i-evrolige-spasavale-tikete/562454",
+      "naslov": "Fofana poslušao Ćabija: Stiglo izvinjenje s mesec dana zakašnjenja",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/fofana-poslusao-cabija-stiglo-izvinjenje-s-mesec-dana-zakasnjenja/562488",
       "izvor": "Мозарт Спорт",
-      "datum": "30. 12. 2026. у 00:15",
+      "datum": "30. 12. 2026. у 13:23",
       "slika": null
     },
     {
-      "naslov": "Bio je miljenik Angele Merkel i najpopularniji Srbin ikad u Nemačkoj",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/bio-je-miljenik-angele-merkel-i-najpopularniji-srbin-ikad-u-nemackoj/562430",
+      "naslov": "Del Pjero: Da se smanji broj igrača na terenu, ovo nije fudbal u kome uživam",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/del-pjero-da-se-smanji-broj-igraca-na-terenu-ovo-nije-fudbal-u-kome-uzivam/562477",
       "izvor": "Мозарт Спорт",
-      "datum": "29. 12. 2026. у 18:36",
+      "datum": "30. 12. 2026. у 11:39",
       "slika": null
     },
     {
-      "naslov": "Đurđević višak u Montereju, mogao bi na pozajmicu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/urevic-visak-u-montereju-mogao-bi-na-pozajmicu/562416",
+      "naslov": "Ruljijeve odbrane mogle bi da poguraju Donarumu nazad u Italiju",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/ruljijeve-odbrane-mogle-bi-da-poguraju-donarumu-nazad-u-italiju/562470",
       "izvor": "Мозарт Спорт",
-      "datum": "29. 12. 2026. у 15:34",
+      "datum": "30. 12. 2026. у 10:58",
+      "slika": null
+    },
+    {
+      "naslov": "Golman Santosa Diogenes Vinisijus poginuo zajedno sa jedanaestomesečnim sinom",
+      "url": "https://www.tanjug.rs/sport/fudbal/310695/golman-santosa-diogenes-vinisijus-poginuo-zajedno-sa-jedanaestomesecnim-sinom/vest",
+      "izvor": "Танјуг",
+      "datum": "30. 12. 2026. у 14:08",
+      "slika": null
+    },
+    {
+      "naslov": "PSŽ ponudio 110 miliona evra Juventusu za turskog fudbalera Kenana Jildiza",
+      "url": "https://www.tanjug.rs/sport/fudbal/310623/psz-ponudio-110-miliona-evra-juventusu-za-turskog-fudbalera-kenana-jildiza/vest",
+      "izvor": "Танјуг",
+      "datum": "30. 12. 2026. у 11:21",
       "slika": null
     },
     {
@@ -46,31 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "David Zec novi fudbaler Crvene zvezde",
-      "url": "https://www.tanjug.rs/sport/fudbal/310465/david-zec-novi-fudbaler-crvene-zvezde/vest",
-      "izvor": "Танјуг",
-      "datum": "29. 12. 2026. у 16:45",
-      "slika": null
-    },
-    {
-      "naslov": "Pogba pozvao legende Junajteda da prestanu sa kritikama na račun aktuelnih igrača",
-      "url": "https://www.tanjug.rs/sport/fudbal/310452/pogba-pozvao-legende-junajteda-da-prestanu-sa-kritikama-na-racun-aktuelnih-igraca/vest",
-      "izvor": "Танјуг",
-      "datum": "29. 12. 2026. у 16:08",
-      "slika": null
-    },
-    {
-      "naslov": "Voša gleda ka Španiji – meta bivši igrač Partizana",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297708/vojvodina-zeli-bojana-kovacevica-stopera-kadiza-i-kapitena-mlade-srbije/vest",
+      "naslov": "Mačva vratila tvorca istorijskog uspeha",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297979/dragan-anicic-novi-trener-macve/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "29. 12. 2026. у 17:15",
+      "datum": "30. 12. 2026. у 15:13",
       "slika": null
     },
     {
-      "naslov": "Zvezda zvanično dovela novo pojačanje",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297689/david-zec-zvanicno-potpisao-za-zvezdu/vest",
+      "naslov": "Godina za zaborav – 2027. neka bude za pamćenje",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/296961/rekalitulacija-2026-i-najava-2027-godine-za-fudbalsku-reprezentaciju-srbije/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "29. 12. 2026. у 16:15",
+      "datum": "30. 12. 2026. у 13:37",
       "slika": null
     }
   ]
