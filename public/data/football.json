@@ -1,8 +1,22 @@
 {
-  "azurirano": "2026-12-29T19:09:40.912996+00:00",
-  "azurirano_sr": "29. 12. 2026. у 20:09",
+  "azurirano": "2026-12-30T00:29:39.441936+00:00",
+  "azurirano_sr": "30. 12. 2026. у 01:29",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Novogodišnji fudbalski paketić stiže iz Lisabona",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/novogodisnji-fudbalski-paketic-stize-iz-lisabona/562460",
+      "izvor": "Мозарт Спорт",
+      "datum": "30. 12. 2026. у 00:45",
+      "slika": null
+    },
+    {
+      "naslov": "Rezzime dana (utorak): Kombinazzije fudbala i Evrolige spašavale tikete",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/rezzime-dana-utorak-kombinazzije-fudbala-i-evrolige-spasavale-tikete/562454",
+      "izvor": "Мозарт Спорт",
+      "datum": "30. 12. 2026. у 00:15",
+      "slika": null
+    },
     {
       "naslov": "Bio je miljenik Angele Merkel i najpopularniji Srbin ikad u Nemačkoj",
       "url": "https://www.mozzartsport.com/fudbal/vesti/bio-je-miljenik-angele-merkel-i-najpopularniji-srbin-ikad-u-nemackoj/562430",
@@ -18,17 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "Godina večitih derbija u znaku Partizana: Razlika veća nego duplo, Zvezda bolja samo u fudbalu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/godina-vecitih-derbija-u-znaku-partizana-razlika-veca-nego-duplo-zvezda-bolja-samo-u-fudbalu/562403",
-      "izvor": "Мозарт Спорт",
-      "datum": "29. 12. 2026. у 12:58",
-      "slika": null
-    },
-    {
-      "naslov": "Egzotičan transfer srpskog fudbalera: Luković ode u Nepal",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/egzotican-transfer-srpskog-fudbalera-lukovic-ode-u-nepal/562385",
-      "izvor": "Мозарт Спорт",
-      "datum": "29. 12. 2026. у 10:03",
+      "naslov": "Everton i Siti odigrali bez golova, debakl fudbalera Hala protiv Lidsa",
+      "url": "https://www.tanjug.rs/sport/fudbal/310549/everton-i-siti-odigrali-bez-golova-debakl-fudbalera-hala-protiv-lidsa/vest",
+      "izvor": "Танјуг",
+      "datum": "29. 12. 2026. у 23:17",
       "slika": null
     },
     {
@@ -50,13 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/310452/pogba-pozvao-legende-junajteda-da-prestanu-sa-kritikama-na-racun-aktuelnih-igraca/vest",
       "izvor": "Танјуг",
       "datum": "29. 12. 2026. у 16:08",
-      "slika": null
-    },
-    {
-      "naslov": "Koloko: Najvažnije je da budemo koncentrisani i fokusirani na meču protiv Pariza",
-      "url": "https://www.tanjug.rs/sport/fudbal/310442/koloko-najvaznije-je-da-budemo-koncentrisani-i-fokusirani-na-mecu-protiv-pariza/vest",
-      "izvor": "Танјуг",
-      "datum": "29. 12. 2026. у 15:23",
       "slika": null
     },
     {
