@@ -1,76 +1,76 @@
 {
-  "azurirano": "2026-12-31T08:16:28.484717+00:00",
-  "azurirano_sr": "31. 12. 2026. у 09:16",
+  "azurirano": "2026-12-31T16:27:34.207345+00:00",
+  "azurirano_sr": "31. 12. 2026. у 17:27",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "NAJAVA DANA (četvrtak, 31. decembar): Godina na izmaku uz fudbal i basket od Gosforda do Solt Lejk Sitija",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-cetvrtak-31-decembar-godina-na-izmaku-uz-fudbal-i-basket-od-gosforda-do-solt-lejk-sitija/562501",
+      "naslov": "Moć Mozzart Relax-a: Vila izgubila 2:5, Njukasl remizirao - došlo 523.261 dinara",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/moc-mozzart-relaxa-vila-izgubila-25-njukasl-remizirao-doslo-523261-dinara/562556",
+      "izvor": "Мозарт Спорт",
+      "datum": "31. 12. 2026. у 14:09",
+      "slika": null
+    },
+    {
+      "naslov": "Stanković ipak u Turskoj?",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/stankovic-ipak-u-turskoj/562550",
+      "izvor": "Мозарт Спорт",
+      "datum": "31. 12. 2026. у 12:36",
+      "slika": null
+    },
+    {
+      "naslov": "Tajno oružje PSŽ-a u pregovorima za Jildiza - Juventusov dug",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/tajno-oruzje-psza-u-pregovorima-za-jildiza-juventusov-dug/562546",
+      "izvor": "Мозарт Спорт",
+      "datum": "31. 12. 2026. у 11:54",
+      "slika": null
+    },
+    {
+      "naslov": "NAJAVA DANA (četvrtak, 31. decembar): Godina na izmaku uz fudbal i basket od Gosforda do Klivlenda",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-cetvrtak-31-decembar-godina-na-izmaku-uz-fudbal-i-basket-od-gosforda-do-klivlenda/562501",
       "izvor": "Мозарт Спорт",
       "datum": "31. 12. 2026. у 09:00",
       "slika": null
     },
     {
-      "naslov": "Voši se otvara put do Lijeskića: Radnički pronašao golmana u Smederevu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/vosi-se-otvara-put-do-lijeskica-radnicki-pronasao-golmana-u-smederevu/562528",
-      "izvor": "Мозарт Спорт",
-      "datum": "30. 12. 2026. у 23:01",
-      "slika": null
-    },
-    {
-      "naslov": "Plzenj letos osramotio Zvezdu, a sad ne pita Engleze za cenu i ruši rekord češkog fudbala",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/plzenj-letos-osramotio-zvezdu-a-sad-ne-pita-engleze-za-cenu-i-rusi-rekord-ceskog-fudbala/562512",
-      "izvor": "Мозарт Спорт",
-      "datum": "30. 12. 2026. у 19:28",
-      "slika": null
-    },
-    {
-      "naslov": "Jedan gol za godinu dana - premalo za otkup: Jovan Mijatović završio misiju u Cvajti",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/jedan-gol-za-godinu-dana-premalo-za-otkup-jovan-mijatovic-zavrsio-misiju-u-cvajti/562511",
-      "izvor": "Мозарт Спорт",
-      "datum": "30. 12. 2026. у 18:51",
-      "slika": null
-    },
-    {
-      "naslov": "Fudbaleri Liverpula preokretom do pobede protiv Aston Vile, Čelsi nadigrao Ipsvič",
-      "url": "https://www.tanjug.rs/sport/fudbal/310832/fudbaleri-liverpula-preokretom-do-pobede-protiv-aston-vile-celsi-nadigrao-ipsvic/vest",
+      "naslov": "Čelsi nema nameru da proda Denija Velbeka",
+      "url": "https://www.tanjug.rs/sport/fudbal/311055/celsi-nema-nameru-da-proda-denija-velbeka/vest",
       "izvor": "Танјуг",
-      "datum": "30. 12. 2026. у 23:24",
+      "datum": "31. 12. 2026. у 16:49",
       "slika": null
     },
     {
-      "naslov": "Holandski fudbaler Rodni Antvi se vratio u Novi Pazar",
-      "url": "https://www.tanjug.rs/sport/fudbal/310815/holandski-fudbaler-rodni-antvi-se-vratio-u-novi-pazar/vest",
+      "naslov": "Nemački trener Danijel Farke produžio ugovor sa Lidsom do 2029. godine",
+      "url": "https://www.tanjug.rs/sport/fudbal/311044/nemacki-trener-danijel-farke-produzio-ugovor-sa-lidsom-do-2029-godine/vest",
       "izvor": "Танјуг",
-      "datum": "30. 12. 2026. у 20:50",
+      "datum": "31. 12. 2026. у 16:15",
       "slika": null
     },
     {
-      "naslov": "Golman Barselone Đoan Garsija neizvestan za meč protiv Espanjola",
-      "url": "https://www.tanjug.rs/sport/fudbal/310775/golman-barselone-doan-garsija-neizvestan-za-mec-protiv-espanjola/vest",
+      "naslov": "Arteta: Majls Luis-Skeli ostaje u Arsenalu, imamo veliku konkurenciju u ekipi",
+      "url": "https://www.tanjug.rs/sport/fudbal/311038/arteta-majls-luis-skeli-ostaje-u-arsenalu-imamo-veliku-konkurenciju-u-ekipi/vest",
       "izvor": "Танјуг",
-      "datum": "30. 12. 2026. у 18:16",
+      "datum": "31. 12. 2026. у 16:01",
       "slika": null
     },
     {
-      "naslov": "Holandski fudbalski trener Alfred Šreder preuzeo Klub Briž",
-      "url": "https://www.tanjug.rs/sport/fudbal/310764/holandski-fudbalski-trener-alfred-sreder-preuzeo-klub-briz/vest",
+      "naslov": "Đoan Laporta: Očekujem pobede i trofeje, nadam se da ćemo u 2027. da osvojimo La Ligu i Ligu šampiona",
+      "url": "https://www.tanjug.rs/sport/fudbal/311018/doan-laporta-ocekujem-pobede-i-trofeje-nadam-se-da-cemo-u-2027-da-osvojimo-la-ligu-i-ligu-sampiona/vest",
       "izvor": "Танјуг",
-      "datum": "30. 12. 2026. у 17:27",
+      "datum": "31. 12. 2026. у 14:58",
       "slika": null
     },
     {
-      "naslov": "Lučić za B92.sport: \"Nije moglo bolje da ispadne\"",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297432/vladimir-lucic-intervju-za-b92sport-o-zvezdi-rijeri-i-ligi-konferencije/vest",
+      "naslov": "Partizan odbio ponudu od 4.000.000 evra",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298288/partizan-odbio-4000000-evra-za-seka-od-hetafea/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "31. 12. 2026. у 09:08",
+      "datum": "31. 12. 2026. у 16:45",
       "slika": null
     },
     {
-      "naslov": "Crvena zvezda prodaje još jednog vezistu",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298118/mahmudu-badzo-blizu-francuske/vest",
+      "naslov": "Zvezda dogovorila prodaju i sada je na nuli",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298255/mahumudu-badjo-ide-u-spartu-iz-praga/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "31. 12. 2026. у 08:55",
+      "datum": "31. 12. 2026. у 14:31",
       "slika": null
     }
   ]
