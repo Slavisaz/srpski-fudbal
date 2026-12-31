@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-30T20:57:03.518462+00:00",
-  "azurirano_sr": "30. 12. 2026. у 21:57",
+  "azurirano": "2026-12-31T01:28:14.060520+00:00",
+  "azurirano_sr": "31. 12. 2026. у 02:28",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Voši se otvara put do Lijeskića: Radnički pronašao golmana u Smederevu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/vosi-se-otvara-put-do-lijeskica-radnicki-pronasao-golmana-u-smederevu/562528",
+      "izvor": "Мозарт Спорт",
+      "datum": "30. 12. 2026. у 23:01",
+      "slika": null
+    },
     {
       "naslov": "Plzenj letos osramotio Zvezdu, a sad ne pita Engleze za cenu i ruši rekord češkog fudbala",
       "url": "https://www.mozzartsport.com/fudbal/vesti/plzenj-letos-osramotio-zvezdu-a-sad-ne-pita-engleze-za-cenu-i-rusi-rekord-ceskog-fudbala/562512",
@@ -25,10 +32,10 @@
       "slika": null
     },
     {
-      "naslov": "Novi poziv Kostovu iz Serije A: Bolonja bi mogla da ga kupi u januaru, a dovede na leto",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/novi-poziv-kostovu-iz-serije-a-bolonja-bi-mogla-da-ga-kupi-u-januaru-a-dovede-na-leto/562497",
-      "izvor": "Мозарт Спорт",
-      "datum": "30. 12. 2026. у 15:49",
+      "naslov": "Fudbaleri Liverpula preokretom do pobede protiv Aston Vile, Čelsi nadigrao Ipsvič",
+      "url": "https://www.tanjug.rs/sport/fudbal/310832/fudbaleri-liverpula-preokretom-do-pobede-protiv-aston-vile-celsi-nadigrao-ipsvic/vest",
+      "izvor": "Танјуг",
+      "datum": "30. 12. 2026. у 23:24",
       "slika": null
     },
     {
@@ -50,13 +57,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/310764/holandski-fudbalski-trener-alfred-sreder-preuzeo-klub-briz/vest",
       "izvor": "Танјуг",
       "datum": "30. 12. 2026. у 17:27",
-      "slika": null
-    },
-    {
-      "naslov": "Dragan Aničić novi trener fudbalera Mačve",
-      "url": "https://www.tanjug.rs/sport/fudbal/310749/dragan-anicic-novi-trener-fudbalera-macve/vest",
-      "izvor": "Танјуг",
-      "datum": "30. 12. 2026. у 16:39",
       "slika": null
     },
     {
