@@ -1,8 +1,15 @@
 {
-  "azurirano": "2026-12-31T01:28:14.060520+00:00",
-  "azurirano_sr": "31. 12. 2026. у 02:28",
+  "azurirano": "2026-12-31T08:16:28.484717+00:00",
+  "azurirano_sr": "31. 12. 2026. у 09:16",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "NAJAVA DANA (četvrtak, 31. decembar): Godina na izmaku uz fudbal i basket od Gosforda do Solt Lejk Sitija",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-cetvrtak-31-decembar-godina-na-izmaku-uz-fudbal-i-basket-od-gosforda-do-solt-lejk-sitija/562501",
+      "izvor": "Мозарт Спорт",
+      "datum": "31. 12. 2026. у 09:00",
+      "slika": null
+    },
     {
       "naslov": "Voši se otvara put do Lijeskića: Radnički pronašao golmana u Smederevu",
       "url": "https://www.mozzartsport.com/fudbal/vesti/vosi-se-otvara-put-do-lijeskica-radnicki-pronasao-golmana-u-smederevu/562528",
@@ -22,13 +29,6 @@
       "url": "https://www.mozzartsport.com/fudbal/vesti/jedan-gol-za-godinu-dana-premalo-za-otkup-jovan-mijatovic-zavrsio-misiju-u-cvajti/562511",
       "izvor": "Мозарт Спорт",
       "datum": "30. 12. 2026. у 18:51",
-      "slika": null
-    },
-    {
-      "naslov": "Sluti na istorijski transfer BiH fudbala: Deket blizu prelaska u Lacio",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/sluti-na-istorijski-transfer-bih-fudbala-deket-blizu-prelaska-u-lacio/562506",
-      "izvor": "Мозарт Спорт",
-      "datum": "30. 12. 2026. у 18:18",
       "slika": null
     },
     {
@@ -60,17 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Zvezda prodala Kostova za 16 miliona evra?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298060/rusi-tvrde-kostov-ide-u-dinamo-za-16-miliona-evra/vest",
+      "naslov": "Lučić za B92.sport: \"Nije moglo bolje da ispadne\"",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/297432/vladimir-lucic-intervju-za-b92sport-o-zvezdi-rijeri-i-ligi-konferencije/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "30. 12. 2026. у 21:15",
+      "datum": "31. 12. 2026. у 09:08",
       "slika": null
     },
     {
-      "naslov": "Partizan merka štopera iz Mađarske?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298053/partizan-zainteresovan-za-jozeta-perazu/vest",
+      "naslov": "Crvena zvezda prodaje još jednog vezistu",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298118/mahmudu-badzo-blizu-francuske/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "30. 12. 2026. у 20:15",
+      "datum": "31. 12. 2026. у 08:55",
       "slika": null
     }
   ]
