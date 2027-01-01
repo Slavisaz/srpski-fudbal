@@ -1,8 +1,22 @@
 {
-  "azurirano": "2027-01-01T18:05:55.040556+00:00",
-  "azurirano_sr": "1. 01. 2027. у 19:05",
+  "azurirano": "2027-01-01T23:29:05.082637+00:00",
+  "azurirano_sr": "2. 01. 2027. у 00:29",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "Lepi, šarmantni i fudbalski surovi: Ovaj Lids može u Evropu, a Mojes na biro rada",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/lepi-sarmantni-i-fudbalski-surovi-ovaj-lids-moze-u-evropu-a-mojes-na-biro-rada/562601",
+      "izvor": "Мозарт Спорт",
+      "datum": "1. 01. 2027. у 23:54",
+      "slika": null
+    },
+    {
+      "naslov": "Milan hoće Amada Dijaloa, Junajted odgovorio: Spremite 60.000.000 evra",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/milan-hoce-amada-dijaloa-junajted-odgovorio-spremite-60000000-evra/562597",
+      "izvor": "Мозарт Спорт",
+      "datum": "1. 01. 2027. у 21:46",
+      "slika": null
+    },
     {
       "naslov": "Fantom u Premijer ligi: Jakirović ne zna gde mu je igrač, Hal vraća Romi skupoceni paket",
       "url": "https://www.mozzartsport.com/fudbal/vesti/fantom-u-premijer-ligi-jakirovic-ne-zna-gde-mu-je-igrac-hal-vraca-romi-skupoceni-paket/562588",
@@ -18,17 +32,24 @@
       "slika": null
     },
     {
-      "naslov": "Holanđani izabrali: Krojf najveći, Van Basten posle njega",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/holanani-izabrali-krojf-najveci-van-basten-posle-njega/562575",
-      "izvor": "Мозарт Спорт",
-      "datum": "1. 01. 2027. у 12:41",
+      "naslov": "Fudbaleri Lidsa pobedili Everton u prvom meču Premijer lige u 2027. godini",
+      "url": "https://www.tanjug.rs/sport/fudbal/311297/fudbaleri-lidsa-pobedili-everton-u-prvom-mecu-premijer-lige-u-2027-godini/vest",
+      "izvor": "Танјуг",
+      "datum": "1. 01. 2027. у 22:59",
       "slika": null
     },
     {
-      "naslov": "Prvi transfer među velikanima u 2027: Čudo od deteta zvanično u Realu",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/prvi-transfer-meu-velikanima-u-2027-cudo-od-deteta-zvanicno-u-realu/562571",
-      "izvor": "Мозарт Спорт",
-      "datum": "1. 01. 2027. у 12:08",
+      "naslov": "Fudbaleri Al Hilala pobedili Al Nasr u derbiju šampionata Saudijske Arabije",
+      "url": "https://www.tanjug.rs/sport/fudbal/311260/fudbaleri-al-hilala-pobedili-al-nasr-u-derbiju-sampionata-saudijske-arabije/vest",
+      "izvor": "Танјуг",
+      "datum": "1. 01. 2027. у 19:31",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaler Mamelodi Sandaunsa Artur Sales preminuo posle teške povrede glave",
+      "url": "https://www.tanjug.rs/sport/fudbal/311254/fudbaler-mamelodi-sandaunsa-artur-sales-preminuo-posle-teske-povrede-glave/vest",
+      "izvor": "Танјуг",
+      "datum": "1. 01. 2027. у 18:59",
       "slika": null
     },
     {
@@ -39,17 +60,10 @@
       "slika": null
     },
     {
-      "naslov": "FK Vojvodina potpisao dugoročne ugovore sa sedmoricom mladih igrača",
-      "url": "https://www.tanjug.rs/sport/fudbal/311191/fk-vojvodina-potpisao-dugorocne-ugovore-sa-sedmoricom-mladih-igraca/vest",
-      "izvor": "Танјуг",
-      "datum": "1. 01. 2027. у 13:06",
-      "slika": null
-    },
-    {
-      "naslov": "Ismail Maiga prešao iz Čukaričkog u Ostin",
-      "url": "https://www.tanjug.rs/sport/fudbal/311167/ismail-maiga-presao-iz-cukarickog-u-ostin/vest",
-      "izvor": "Танјуг",
-      "datum": "1. 01. 2027. у 10:44",
+      "naslov": "Partizan dobio ozbiljnu konkurenciju",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298528/salke-uz-partizan-zainteresovan-za-kahima-diksona-iz-novog-pazara/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "1. 01. 2027. у 19:52",
       "slika": null
     },
     {
@@ -57,27 +71,6 @@
       "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298511/zeleznicar-odbio-ponudu-za-dejvida-ankeja-od-milion-i-po-evra/vest",
       "izvor": "Б92 Српски фудбал",
       "datum": "1. 01. 2027. у 18:17",
-      "slika": null
-    },
-    {
-      "naslov": "Vojvodina čuva svoje talente – sedam potpisa na \"Karađorđu\"",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298463/fk-vojvodina-potpisao-dugorocne-ugovore-sa-sedmoricom-mladih-igraca/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "1. 01. 2027. у 13:30",
-      "slika": null
-    },
-    {
-      "naslov": "Da li je Zvezda u 2026. pronašla evropski nivo?",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298392/crvena-zvezda-u-2026-godini-sesta-dupla-kruna-smena-trenera-evropski-neuspesi-i-planovi-za-2027/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "1. 01. 2027. у 12:00",
-      "slika": null
-    },
-    {
-      "naslov": "Čelsi nema nameru da proda Denija Velbeka",
-      "url": "https://www.tanjug.rs/sport/fudbal/311055/celsi-nema-nameru-da-proda-denija-velbeka/vest",
-      "izvor": "Танјуг",
-      "datum": "31. 12. 2026. у 16:49",
       "slika": null
     }
   ]
