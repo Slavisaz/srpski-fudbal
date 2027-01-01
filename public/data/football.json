@@ -1,34 +1,76 @@
 {
-  "azurirano": "2027-01-01T10:05:50.128303+00:00",
-  "azurirano_sr": "1. 01. 2027. у 11:05",
+  "azurirano": "2027-01-01T18:05:55.040556+00:00",
+  "azurirano_sr": "1. 01. 2027. у 19:05",
   "vesti_24h": 10,
   "vesti": [
     {
-      "naslov": "U sudijskoj nadoknadi 2026: Mirković stigao na Čika Daču, Maiga u MLS-u",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/u-sudijskoj-nadoknadi-2026-mirkovic-stigao-na-cika-dacu-maiga-u-mlsu/562566",
+      "naslov": "Fantom u Premijer ligi: Jakirović ne zna gde mu je igrač, Hal vraća Romi skupoceni paket",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/fantom-u-premijer-ligi-jakirovic-ne-zna-gde-mu-je-igrac-hal-vraca-romi-skupoceni-paket/562588",
       "izvor": "Мозарт Спорт",
-      "datum": "1. 01. 2027. у 10:10",
+      "datum": "1. 01. 2027. у 18:01",
       "slika": null
     },
     {
-      "naslov": "Pored novogodišnje jelke sa porodicom Tadije Cojića: Deda Mraze, je l’ ostalo još nešto?",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/pored-novogodisnje-jelke-sa-porodicom-tadije-cojica-deda-mraze-je-l-ostalo-jos-nesto/562383",
+      "naslov": "Čavrić precizan sa penala, Kašima osvojila pehar Carskog kupa",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/cavric-precizan-sa-penala-kasima-osvojila-pehar-carskog-kupa/562585",
       "izvor": "Мозарт Спорт",
-      "datum": "1. 01. 2027. у 10:00",
+      "datum": "1. 01. 2027. у 16:06",
       "slika": null
     },
     {
-      "naslov": "Moć Mozzart Relax-a: Vila izgubila 2:5, Njukasl remizirao - došlo 523.261 dinara",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/moc-mozzart-relaxa-vila-izgubila-25-njukasl-remizirao-doslo-523261-dinara/562556",
+      "naslov": "Holanđani izabrali: Krojf najveći, Van Basten posle njega",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/holanani-izabrali-krojf-najveci-van-basten-posle-njega/562575",
       "izvor": "Мозарт Спорт",
-      "datum": "31. 12. 2026. у 14:09",
+      "datum": "1. 01. 2027. у 12:41",
       "slika": null
     },
     {
-      "naslov": "Stanković ipak u Turskoj?",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/stankovic-ipak-u-turskoj/562550",
+      "naslov": "Prvi transfer među velikanima u 2027: Čudo od deteta zvanično u Realu",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/prvi-transfer-meu-velikanima-u-2027-cudo-od-deteta-zvanicno-u-realu/562571",
       "izvor": "Мозарт Спорт",
-      "datum": "31. 12. 2026. у 12:36",
+      "datum": "1. 01. 2027. у 12:08",
+      "slika": null
+    },
+    {
+      "naslov": "Fudbaler Barselone Lamin Jamal vraća se na teren posle oporavka od povrede",
+      "url": "https://www.tanjug.rs/sport/fudbal/311237/fudbaler-barselone-lamin-jamal-vraca-se-na-teren-posle-oporavka-od-povrede/vest",
+      "izvor": "Танјуг",
+      "datum": "1. 01. 2027. у 16:50",
+      "slika": null
+    },
+    {
+      "naslov": "FK Vojvodina potpisao dugoročne ugovore sa sedmoricom mladih igrača",
+      "url": "https://www.tanjug.rs/sport/fudbal/311191/fk-vojvodina-potpisao-dugorocne-ugovore-sa-sedmoricom-mladih-igraca/vest",
+      "izvor": "Танјуг",
+      "datum": "1. 01. 2027. у 13:06",
+      "slika": null
+    },
+    {
+      "naslov": "Ismail Maiga prešao iz Čukaričkog u Ostin",
+      "url": "https://www.tanjug.rs/sport/fudbal/311167/ismail-maiga-presao-iz-cukarickog-u-ostin/vest",
+      "izvor": "Танјуг",
+      "datum": "1. 01. 2027. у 10:44",
+      "slika": null
+    },
+    {
+      "naslov": "Železničar glatko odbio milionske ponude",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298511/zeleznicar-odbio-ponudu-za-dejvida-ankeja-od-milion-i-po-evra/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "1. 01. 2027. у 18:17",
+      "slika": null
+    },
+    {
+      "naslov": "Vojvodina čuva svoje talente – sedam potpisa na \"Karađorđu\"",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298463/fk-vojvodina-potpisao-dugorocne-ugovore-sa-sedmoricom-mladih-igraca/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "1. 01. 2027. у 13:30",
+      "slika": null
+    },
+    {
+      "naslov": "Da li je Zvezda u 2026. pronašla evropski nivo?",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298392/crvena-zvezda-u-2026-godini-sesta-dupla-kruna-smena-trenera-evropski-neuspesi-i-planovi-za-2027/vest",
+      "izvor": "Б92 Српски фудбал",
+      "datum": "1. 01. 2027. у 12:00",
       "slika": null
     },
     {
@@ -36,41 +78,6 @@
       "url": "https://www.tanjug.rs/sport/fudbal/311055/celsi-nema-nameru-da-proda-denija-velbeka/vest",
       "izvor": "Танјуг",
       "datum": "31. 12. 2026. у 16:49",
-      "slika": null
-    },
-    {
-      "naslov": "Nemački trener Danijel Farke produžio ugovor sa Lidsom do 2029. godine",
-      "url": "https://www.tanjug.rs/sport/fudbal/311044/nemacki-trener-danijel-farke-produzio-ugovor-sa-lidsom-do-2029-godine/vest",
-      "izvor": "Танјуг",
-      "datum": "31. 12. 2026. у 16:15",
-      "slika": null
-    },
-    {
-      "naslov": "Arteta: Majls Luis-Skeli ostaje u Arsenalu, imamo veliku konkurenciju u ekipi",
-      "url": "https://www.tanjug.rs/sport/fudbal/311038/arteta-majls-luis-skeli-ostaje-u-arsenalu-imamo-veliku-konkurenciju-u-ekipi/vest",
-      "izvor": "Танјуг",
-      "datum": "31. 12. 2026. у 16:01",
-      "slika": null
-    },
-    {
-      "naslov": "Đoan Laporta: Očekujem pobede i trofeje, nadam se da ćemo u 2027. da osvojimo La Ligu i Ligu šampiona",
-      "url": "https://www.tanjug.rs/sport/fudbal/311018/doan-laporta-ocekujem-pobede-i-trofeje-nadam-se-da-cemo-u-2027-da-osvojimo-la-ligu-i-ligu-sampiona/vest",
-      "izvor": "Танјуг",
-      "datum": "31. 12. 2026. у 14:58",
-      "slika": null
-    },
-    {
-      "naslov": "Deset dana do sudbine Partizana",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298073/sta-ocekuje-fudbalski-klub-partizan-na-pocetku-2027-godine/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "1. 01. 2027. у 11:00",
-      "slika": null
-    },
-    {
-      "naslov": "Zvezda demantuje: Kostov ne pravi problem – ide u Dinamo za 20 miliona",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298415/vasilije-kostov-ne-pravi-problem-oko-transfera-dinamo-i-zvezda-u-pregovorima/vest",
-      "izvor": "Б92 Српски фудбал",
-      "datum": "1. 01. 2027. у 10:45",
       "slika": null
     }
   ]
