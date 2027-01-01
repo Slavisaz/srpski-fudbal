@@ -1,8 +1,22 @@
 {
-  "azurirano": "2027-01-01T02:32:06.386018+00:00",
-  "azurirano_sr": "1. 01. 2027. у 03:32",
+  "azurirano": "2027-01-01T10:05:50.128303+00:00",
+  "azurirano_sr": "1. 01. 2027. у 11:05",
   "vesti_24h": 10,
   "vesti": [
+    {
+      "naslov": "U sudijskoj nadoknadi 2026: Mirković stigao na Čika Daču, Maiga u MLS-u",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/u-sudijskoj-nadoknadi-2026-mirkovic-stigao-na-cika-dacu-maiga-u-mlsu/562566",
+      "izvor": "Мозарт Спорт",
+      "datum": "1. 01. 2027. у 10:10",
+      "slika": null
+    },
+    {
+      "naslov": "Pored novogodišnje jelke sa porodicom Tadije Cojića: Deda Mraze, je l’ ostalo još nešto?",
+      "url": "https://www.mozzartsport.com/fudbal/vesti/pored-novogodisnje-jelke-sa-porodicom-tadije-cojica-deda-mraze-je-l-ostalo-jos-nesto/562383",
+      "izvor": "Мозарт Спорт",
+      "datum": "1. 01. 2027. у 10:00",
+      "slika": null
+    },
     {
       "naslov": "Moć Mozzart Relax-a: Vila izgubila 2:5, Njukasl remizirao - došlo 523.261 dinara",
       "url": "https://www.mozzartsport.com/fudbal/vesti/moc-mozzart-relaxa-vila-izgubila-25-njukasl-remizirao-doslo-523261-dinara/562556",
@@ -15,20 +29,6 @@
       "url": "https://www.mozzartsport.com/fudbal/vesti/stankovic-ipak-u-turskoj/562550",
       "izvor": "Мозарт Спорт",
       "datum": "31. 12. 2026. у 12:36",
-      "slika": null
-    },
-    {
-      "naslov": "Tajno oružje PSŽ-a u pregovorima za Jildiza - Juventusov dug",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/tajno-oruzje-psza-u-pregovorima-za-jildiza-juventusov-dug/562546",
-      "izvor": "Мозарт Спорт",
-      "datum": "31. 12. 2026. у 11:54",
-      "slika": null
-    },
-    {
-      "naslov": "NAJAVA DANA (četvrtak, 31. decembar): Godina na izmaku uz fudbal i basket od Gosforda do Klivlenda",
-      "url": "https://www.mozzartsport.com/fudbal/vesti/najava-dana-cetvrtak-31-decembar-godina-na-izmaku-uz-fudbal-i-basket-od-gosforda-do-klivlenda/562501",
-      "izvor": "Мозарт Спорт",
-      "datum": "31. 12. 2026. у 09:00",
       "slika": null
     },
     {
@@ -60,17 +60,17 @@
       "slika": null
     },
     {
-      "naslov": "Partizan odbio ponudu od 4.000.000 evra",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298288/partizan-odbio-4000000-evra-za-seka-od-hetafea/vest",
+      "naslov": "Deset dana do sudbine Partizana",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298073/sta-ocekuje-fudbalski-klub-partizan-na-pocetku-2027-godine/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "31. 12. 2026. у 16:45",
+      "datum": "1. 01. 2027. у 11:00",
       "slika": null
     },
     {
-      "naslov": "Zvezda dogovorila prodaju i sada je na nuli",
-      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298255/mahumudu-badjo-ide-u-spartu-iz-praga/vest",
+      "naslov": "Zvezda demantuje: Kostov ne pravi problem – ide u Dinamo za 20 miliona",
+      "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298415/vasilije-kostov-ne-pravi-problem-oko-transfera-dinamo-i-zvezda-u-pregovorima/vest",
       "izvor": "Б92 Српски фудбал",
-      "datum": "31. 12. 2026. у 14:31",
+      "datum": "1. 01. 2027. у 10:45",
       "slika": null
     }
   ]
